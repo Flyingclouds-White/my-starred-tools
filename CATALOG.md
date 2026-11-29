@@ -2,8 +2,8 @@
 
 這份目錄由 GitHub Stars 的公開 metadata 自動產生，**基礎版不使用 LLM，也不需要付費 API**。
 
-- Repository 數：**236**
-- 產生時間（UTC）：`2026-11-28T11:38:37.623355Z`
+- Repository 數：**243**
+- 產生時間（UTC）：`2026-11-29T11:49:47.273710Z`
 - 分類器：`metadata-rules-v1`
 - 判斷依據：name、description、topics、language、license、archived/disabled 與 pushed_at
 
@@ -30,16 +30,16 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | 主分類 | Repository 數 |
 |---|---:|
 | [AI Agent 與 Agent Skills](#category-ai-agents) | 40 |
-| [知識、研究與記憶](#category-knowledge-research) | 30 |
+| [知識、研究與記憶](#category-knowledge-research) | 32 |
 | [影片與媒體製作](#category-video-media) | 19 |
 | [設計、UI 與前端](#category-design-ui) | 18 |
 | [簡報與文件](#category-presentation-docs) | 16 |
 | [資安、隱私與稽核](#category-security-privacy) | 16 |
 | [待分類](#category-uncategorized) | 15 |
 | [影像與創意生成](#category-image-creative) | 13 |
-| [資料、機器學習與分析](#category-data-ai) | 10 |
+| [模擬、3D 與機器人](#category-simulation-robotics) | 13 |
+| [資料、機器學習與分析](#category-data-ai) | 11 |
 | [資源清單與參考素材](#category-reference-collection) | 10 |
-| [模擬、3D 與機器人](#category-simulation-robotics) | 9 |
 | [生產力與工作管理](#category-productivity) | 9 |
 | [語音、音訊與轉錄](#category-audio-speech) | 6 |
 | [自動化與整合](#category-automation-integration) | 5 |
@@ -84,7 +84,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [Ming-H/yinyuan-skills](https://github.com/Ming-H/yinyuan-skills) | 主要能力：Agent Skill／提示工作流。依專案描述：yinyuan-skills | Agent Skill／提示工作流 | Agent Skill 安裝 | 4/5（高） | 近期維護 | 中 |
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 主要能力：Agent Skill／提示工作流、程式開發、理解與審查。依專案描述：A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. | 開發與程式碼工具、Agent Skill／提示工作流、程式開發、理解與審查 | Agent Skill 安裝 | 4/5（高） | 近期維護 | 中 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 主要能力：Agent Skill／提示工作流、AI Agent 建構與編排、程式開發、理解與審查。依專案描述：An agentic skills framework & software development methodology that works. | 開發與程式碼工具、Agent Skill／提示工作流、AI Agent 建構與編排、程式開發、理解與審查 | Agent Skill 安裝、Shell 腳本／設定檔 | 4/5（高） | 活躍 | 資訊 |
-| [ollama/ollama](https://github.com/ollama/ollama) | 主要能力：一般工具／待確認。依專案描述：Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 一般工具／待確認 | Go 專案 | 3/5（中等） | 活躍 | 資訊 |
+| [ollama/ollama](https://github.com/ollama/ollama) | 主要能力：一般工具／待確認。依專案描述：Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 一般工具／待確認 | Go 專案 | 3/5（中等） | 活躍 | 資訊 |
 | [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | 主要能力：Agent Skill／提示工作流。依專案描述：Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。 | Agent Skill／提示工作流 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 中 |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 主要能力：AI Agent 建構與編排、程式開發、理解與審查。依專案描述：The best way to control Claude Code, Codex and more from any computer or phone | 開發與程式碼工具、AI Agent 建構與編排、程式開發、理解與審查 | Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [stablyai/orca](https://github.com/stablyai/orca) | 主要能力：AI Agent 建構與編排、工作流程自動化。依專案描述：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. | 開發與程式碼工具、自動化與整合、AI Agent 建構與編排、工作流程自動化 | Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
@@ -204,11 +204,15 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | Repository | 能力摘要 | 多標籤 | 安裝推定 | ChatGPT | 維護 | 最高風險 |
 |---|---|---|---|---:|---|---|
 | [achimala/dream-loop](https://github.com/achimala/dream-loop) | 主要能力：Agent Skill／提示工作流、模擬、3D 與互動視覺。依專案描述：Agent skill for impressive 3D visuals using Blender + image gen + subagent critic | AI Agent 與 Agent Skills、Agent Skill／提示工作流、模擬、3D 與互動視覺 | Agent Skill 安裝、Node.js／JavaScript | 4/5（高） | 活躍 | 資訊 |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | 主要能力：MCP／工具整合、模擬、3D 與互動視覺。依專案描述：Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. | AI Agent 與 Agent Skills、MCP／工具整合、模擬、3D 與互動視覺 | MCP server 設定、Python 環境 | 3/5（中等） | 活躍 | 中 |
 | [Genesis-Embodied-AI/genesis-world](https://github.com/Genesis-Embodied-AI/genesis-world) | 主要能力：模擬、3D 與互動視覺、研究、學習與教學。依專案描述：Simulation platform for general-purpose robotics & embodied AI learning. | 學習與教學、模擬、3D 與互動視覺、研究、學習與教學 | Python 環境 | 3/5（中等） | 活躍 | 中 |
 | [godotengine/godot](https://github.com/godotengine/godot) | 主要能力：模擬、3D 與互動視覺。依專案描述：Godot Engine – Multi-platform 2D and 3D game engine | 模擬、3D 與互動視覺 | 原生編譯／Release | 3/5（中等） | 活躍 | 無明顯提示 |
+| [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | 主要能力：模擬、3D 與互動視覺。依專案描述：Native and Compact Structured Latents for 3D Generation | 模擬、3D 與互動視覺 | Python 環境 | 3/5（中等） | 活躍 | 無明顯提示 |
 | [oso95/scroll-world](https://github.com/oso95/scroll-world) | 主要能力：模擬、3D 與互動視覺。依專案描述：A skill that turn any brand into a scrollable 3D world landing page | AI Agent 與 Agent Skills、模擬、3D 與互動視覺 | Node.js／JavaScript | 3/5（中等） | 活躍 | 無明顯提示 |
 | [pmndrs/react-three-fiber](https://github.com/pmndrs/react-three-fiber) | 主要能力：模擬、3D 與互動視覺。依專案描述：🇨🇭 A React renderer for Three.js | Web、桌面與平台、模擬、3D 與互動視覺 | Node.js／TypeScript | 3/5（中等） | 活躍 | 無明顯提示 |
+| [shefq/blendrelay-mcp](https://github.com/shefq/blendrelay-mcp) | 主要能力：MCP／工具整合、模擬、3D 與互動視覺、範例、模板與資源索引。依專案描述：Open-source Blender AI add-on and MCP server for prompt-based 3D modeling, scene generation, Edit Mode changes, reference images, viewport sketches, and AI agents including Cod… | AI Agent 與 Agent Skills、資源清單與參考素材、MCP／工具整合、模擬、3D 與互動視覺、範例、模板與資源索引 | 直接閱讀／複製範例、MCP server 設定 | 4/5（高） | 活躍 | 中 |
 | [st-tech/ppf-contact-solver](https://github.com/st-tech/ppf-contact-solver) | 主要能力：模擬、3D 與互動視覺。依專案描述：A contact solver for physics-based simulations involving 👚 shells, 🪵 solids, 🪢 rods, 🧱 rigid bodies and ⏳ sand. | 模擬、3D 與互動視覺 | Python 環境 | 3/5（中等） | 活躍 | 中 |
+| [Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | 主要能力：模擬、3D 與互動視覺。依專案描述：High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models. | 模擬、3D 與互動視覺 | Python 環境 | 3/5（中等） | 較久未更新 | 中 |
 | [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu) | 主要能力：模擬、3D 與互動視覺、安全檢查與調查。依專案描述：Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural networks, and math viz | 資安、隱私與稽核、模擬、3D 與互動視覺、安全檢查與調查 | Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 主要能力：Agent Skill／提示工作流、模擬、3D 與互動視覺、圖片生成、編輯與參考。依專案描述：An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shade… | AI Agent 與 Agent Skills、影像與創意生成、Agent Skill／提示工作流、模擬、3D 與互動視覺、圖片生成、編輯與參考 | Agent Skill 安裝、Node.js／JavaScript | 4/5（高） | 活躍 | 資訊 |
 | [yazelin/red-cliffs-3d](https://github.com/yazelin/red-cliffs-3d) | 主要能力：模擬、3D 與互動視覺。依專案描述：赤壁之戰 208 全 3D 戰場重現 — 單一 HTML + Three.js,九幕時間軸、電影運鏡、計策與火攻特效(demo 由 Claude Fable 5 產生) | Web、桌面與平台、模擬、3D 與互動視覺 | 靜態網頁／Web 專案 | 3/5（中等） | 已封存 | 高 |
@@ -257,11 +261,13 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) | 主要能力：AI Agent 建構與編排、研究、學習與教學、本機或自架應用。依專案描述：Hermes WebUI: The best way to use Hermes Agent from the web or from your phone! | AI Agent 與 Agent Skills、Web、桌面與平台、AI Agent 建構與編排、研究、學習與教學、本機或自架應用 | Python 環境 | 3/5（中等） | 活躍 | 資訊 |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 主要能力：AI Agent 建構與編排、研究、學習與教學。依專案描述：The agent that grows with you | AI Agent 與 Agent Skills、AI Agent 建構與編排、研究、學習與教學 | Python 環境 | 3/5（中等） | 活躍 | 中 |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 主要能力：Agent Skill／提示工作流、知識庫、RAG 與記憶。依專案描述：Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. | AI Agent 與 Agent Skills、開發與程式碼工具、Agent Skill／提示工作流、知識庫、RAG 與記憶 | Agent Skill 安裝、Shell 腳本／設定檔 | 4/5（高） | 活躍 | 中 |
-| [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) | 主要能力：程式開發、理解與審查、Agent Skill／提示工作流、簡報與文件生成。依專案描述：Turn complex codebases into clear, navigable architecture diagrams with Claude Code. | 開發與程式碼工具、AI Agent 與 Agent Skills、簡報與文件、資料、機器學習與分析、程式開發、理解與審查 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 近期維護 | 中 |
+| [oh-my-mermaid/oh-my-mermaid](https://github.com/oh-my-mermaid/oh-my-mermaid) | 主要能力：程式開發、理解與審查、Agent Skill／提示工作流、簡報與文件生成。依專案描述：Turn complex codebases into clear, navigable architecture diagrams with Claude Code. | 開發與程式碼工具、AI Agent 與 Agent Skills、簡報與文件、資料、機器學習與分析、程式開發、理解與審查 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 主要能力：本機或自架應用、MCP／工具整合、知識庫、RAG 與記憶。依專案描述：User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | AI Agent 與 Agent Skills、Web、桌面與平台、自動化與整合、本機或自架應用、MCP／工具整合 | MCP server 設定、容器／自架部署 | 2/5（有限） | 活躍 | 高 |
 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 主要能力：Agent Skill／提示工作流、知識庫、RAG 與記憶、範例、模板與資源索引。依專案描述：100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | AI Agent 與 Agent Skills、資源清單與參考素材、Agent Skill／提示工作流、知識庫、RAG 與記憶、範例、模板與資源索引 | 直接閱讀／複製範例、Agent Skill 安裝 | 4/5（高） | 活躍 | 資訊 |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 主要能力：AI Agent 建構與編排、知識庫、RAG 與記憶、Agent Skill／提示工作流。依專案描述：Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back… | AI Agent 與 Agent Skills、AI Agent 建構與編排、知識庫、RAG 與記憶、Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 主要能力：瀏覽器操作與資料蒐集、AI Agent 建構與編排、MCP／工具整合。依專案描述：Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the A… | AI Agent 與 Agent Skills、自動化與整合、資料、機器學習與分析、Web、桌面與平台、瀏覽器操作與資料蒐集 | MCP server 設定、Python 環境 | 3/5（中等） | 活躍 | 高 |
+| [VAST-AI-Research/ShaderAgent](https://github.com/VAST-AI-Research/ShaderAgent) | 主要能力：AI Agent 建構與編排、研究、學習與教學。依專案描述：[SIGGRAPH Asia 26] Official repo for "ShaderAgent: Self-Evolving Agentic Procedural Material Generation" | AI Agent 與 Agent Skills、資料、機器學習與分析、AI Agent 建構與編排、研究、學習與教學 | Python 環境 | 3/5（中等） | 活躍 | 中 |
+| [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) | 主要能力：研究、學習與教學、安全檢查與調查、模擬、3D 與互動視覺。依專案描述：TripoSR: Fast 3D Object Reconstruction from a Single Image | 資安、隱私與稽核、模擬、3D 與機器人、研究、學習與教學、安全檢查與調查、模擬、3D 與互動視覺 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [xr843/Master-skill](https://github.com/xr843/Master-skill) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、知識庫、RAG 與記憶。依專案描述：Source-grounded Buddhist AI skills: master personas, plus reusable capability skills (quote tracing, citation resolution) and an MCP server — fidelity-tested against CBE… | AI Agent 與 Agent Skills、文化、命理與宗教、Agent Skill／提示工作流、MCP／工具整合、知識庫、RAG 與記憶 | Agent Skill 安裝、MCP server 設定 | 4/5（高） | 活躍 | 中 |
 
 <a id="category-social-content"></a>
@@ -373,6 +379,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 主要能力：瀏覽器操作與資料蒐集、MCP／工具整合、工作流程自動化。依專案描述：🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for d… | 自動化與整合、AI Agent 與 Agent Skills、Web、桌面與平台、瀏覽器操作與資料蒐集、MCP／工具整合 | MCP server 設定、Python 環境 | 4/5（高） | 活躍 | 高 |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | 主要能力：資料分析、視覺化與預測、研究、學習與教學。依專案描述：TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. | 知識、研究與記憶、資料分析、視覺化與預測、研究、學習與教學 | Python 環境 | 3/5（中等） | 活躍 | 資訊 |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 主要能力：工作流程自動化、MCP／工具整合、本機或自架應用。依專案描述：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | 自動化與整合、AI Agent 與 Agent Skills、開發與程式碼工具、Web、桌面與平台、工作流程自動化 | MCP server 設定、容器／自架部署 | 4/5（高） | 活躍 | 中 |
+| [nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio) | 主要能力：圖片生成、編輯與參考、研究、學習與教學、資料分析、視覺化與預測。依專案描述：A collaboration friendly studio for NeRFs | 影像與創意生成、資安、隱私與稽核、學習與教學、模擬、3D 與機器人、圖片生成、編輯與參考 | Python 環境 | 2/5（有限） | 較久未更新 | 高 |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 主要能力：本機或自架應用。依專案描述：The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | 本機或自架應用 | Node.js／TypeScript | 3/5（中等） | 活躍 | 資訊 |
 | [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 主要能力：一般工具／待確認。依專案描述：A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks. | Web、桌面與平台、一般工具／待確認 | Node.js／TypeScript | 3/5（中等） | 活躍 | 無明顯提示 |
 | [supabase/supabase](https://github.com/supabase/supabase) | 主要能力：一般工具／待確認。依專案描述：The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. | Web、桌面與平台、自動化與整合、一般工具／待確認 | Node.js／TypeScript | 3/5（中等） | 活躍 | 資訊 |
