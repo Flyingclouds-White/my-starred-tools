@@ -3,7 +3,7 @@
 這份目錄由 GitHub Stars 的公開 metadata 自動產生，**基礎版不使用 LLM，也不需要付費 API**。
 
 - Repository 數：**245**
-- 產生時間（UTC）：`2026-11-30T13:26:53.550364Z`
+- 產生時間（UTC）：`2026-12-01T20:55:24.363391Z`
 - 分類器：`metadata-rules-v1`
 - 判斷依據：name、description、topics、language、license、archived/disabled 與 pushed_at
 
@@ -29,13 +29,13 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 
 | 主分類 | Repository 數 |
 |---|---:|
-| [AI Agent 與 Agent Skills](#category-ai-agents) | 40 |
+| [AI Agent 與 Agent Skills](#category-ai-agents) | 41 |
 | [知識、研究與記憶](#category-knowledge-research) | 32 |
 | [影片與媒體製作](#category-video-media) | 19 |
-| [設計、UI 與前端](#category-design-ui) | 18 |
 | [待分類](#category-uncategorized) | 17 |
+| [設計、UI 與前端](#category-design-ui) | 17 |
 | [簡報與文件](#category-presentation-docs) | 16 |
-| [資安、隱私與稽核](#category-security-privacy) | 16 |
+| [資安、隱私與稽核](#category-security-privacy) | 15 |
 | [影像與創意生成](#category-image-creative) | 13 |
 | [模擬、3D 與機器人](#category-simulation-robotics) | 13 |
 | [資料、機器學習與分析](#category-data-ai) | 11 |
@@ -43,9 +43,9 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [生產力與工作管理](#category-productivity) | 9 |
 | [語音、音訊與轉錄](#category-audio-speech) | 6 |
 | [自動化與整合](#category-automation-integration) | 5 |
+| [金融與交易](#category-finance) | 5 |
 | [Web、桌面與平台](#category-web-platform) | 4 |
 | [文化、命理與宗教](#category-culture-divination) | 4 |
-| [金融與交易](#category-finance) | 4 |
 | [學習與教學](#category-education) | 3 |
 | [社群、行銷與內容](#category-social-content) | 2 |
 | [開發與程式碼工具](#category-developer-tools) | 2 |
@@ -71,8 +71,9 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [dontbesilent2025/dbskill](https://github.com/dontbesilent2025/dbskill) | 主要能力：Agent Skill／提示工作流。依專案描述：dontbesilent 的商业诊断 Skills | Agent Skill／提示工作流 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 中 |
 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | 主要能力：Agent Skill／提示工作流。依專案描述：AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 \| Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & c… | Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／JavaScript | 4/5（高） | 活躍 | 中 |
 | [Felo-Inc/felo-skills](https://github.com/Felo-Inc/felo-skills) | 主要能力：Agent Skill／提示工作流。metadata 描述不足，需閱讀 README 進一步確認。 | Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／JavaScript | 4/5（高） | 活躍 | 中 |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 主要能力：Agent Skill／提示工作流、AI Agent 建構與編排、程式開發、理解與審查。依專案描述：Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. | 開發與程式碼工具、Agent Skill／提示工作流、AI Agent 建構與編排、程式開發、理解與審查 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [google/skills](https://github.com/google/skills) | 主要能力：Agent Skill／提示工作流。依專案描述：Agent Skills for Google products and technologies | Agent Skill／提示工作流 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 資訊 |
-| [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) | 主要能力：Agent Skill／提示工作流、程式開發、理解與審查。依專案描述：Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: six Agent Skills for architecture, technical debt, tests and remediation. | 開發與程式碼工具、Web、桌面與平台、Agent Skill／提示工作流、程式開發、理解與審查 | Agent Skill 安裝、靜態網頁／Web 專案 | 4/5（高） | 活躍 | 中 |
+| [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) | 主要能力：Agent Skill／提示工作流、程式開發、理解與審查。依專案描述：Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and optional Lean 4 proofs a… | 開發與程式碼工具、Web、桌面與平台、Agent Skill／提示工作流、程式開發、理解與審查 | Agent Skill 安裝、靜態網頁／Web 專案 | 4/5（高） | 活躍 | 中 |
 | [icgma/slide-skill](https://github.com/icgma/slide-skill) | 主要能力：一般工具／待確認。依專案描述：SVG-first slide generation toolkit with intelligent content planning and domain-specific layouts | 一般工具／待確認 | Python 環境 | 3/5（中等） | 活躍 | 資訊 |
 | [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 主要能力：Agent Skill／提示工作流。metadata 描述不足，需閱讀 README 進一步確認。 | Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [jjhuangtw/archi-prompt-skill](https://github.com/jjhuangtw/archi-prompt-skill) | 主要能力：一般工具／待確認。metadata 描述不足，需閱讀 README 進一步確認。 | Web、桌面與平台、一般工具／待確認 | 靜態網頁／Web 專案 | 3/5（中等） | 活躍 | 低 |
@@ -247,7 +248,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [beltromatti/get-it](https://github.com/beltromatti/get-it) | 主要能力：知識庫、RAG 與記憶、研究、學習與教學、簡報與文件生成。依專案描述：Read it. See it. Get it. Built at GDG AI Hack Milan 2026 for "Learn Different" track. | 學習與教學、AI Agent 與 Agent Skills、資料、機器學習與分析、Web、桌面與平台、簡報與文件 | Node.js／JavaScript | 4/5（高） | 活躍 | 中 |
 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | 主要能力：程式開發、理解與審查、MCP／工具整合、知識庫、RAG 與記憶。依專案描述：Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware… | 開發與程式碼工具、AI Agent 與 Agent Skills、資料、機器學習與分析、自動化與整合、程式開發、理解與審查 | MCP server 設定、原生編譯／Release | 4/5（高） | 活躍 | 中 |
 | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 主要能力：知識庫、RAG 與記憶、程式開發、理解與審查、Agent Skill／提示工作流。依專案描述：Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Co… | AI Agent 與 Agent Skills、開發與程式碼工具、資料、機器學習與分析、知識庫、RAG 與記憶、程式開發、理解與審查 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 主要能力：瀏覽器操作與資料蒐集、AI Agent 建構與編排、知識庫、RAG 與記憶。依專案描述：Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. | AI Agent 與 Agent Skills、自動化與整合、資料、機器學習與分析、Web、桌面與平台、瀏覽器操作與資料蒐集 | Node.js／TypeScript | 3/5（中等） | 活躍 | 高 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 主要能力：瀏覽器操作與資料蒐集、AI Agent 建構與編排、知識庫、RAG 與記憶。依專案描述：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. | AI Agent 與 Agent Skills、自動化與整合、Web、桌面與平台、資料、機器學習與分析、瀏覽器操作與資料蒐集 | Node.js／TypeScript | 3/5（中等） | 活躍 | 高 |
 | [GoogleCloudPlatform/knowledge-catalog](https://github.com/GoogleCloudPlatform/knowledge-catalog) | 主要能力：知識庫、RAG 與記憶、範例、模板與資源索引。依專案描述：Google Cloud Knowledge Catalog Tools and Samples | 資源清單與參考素材、知識庫、RAG 與記憶、範例、模板與資源索引 | 直接閱讀／複製範例、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 主要能力：程式開發、理解與審查、知識庫、RAG 與記憶、AI Agent 建構與編排。依專案描述：Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: loca… | AI Agent 與 Agent Skills、開發與程式碼工具、資料、機器學習與分析、程式開發、理解與審查、知識庫、RAG 與記憶 | Agent Skill 安裝、MCP server 設定 | 4/5（高） | 活躍 | 中 |
 | [joeseesun/qiaomu-book-reader-legacy](https://github.com/joeseesun/qiaomu-book-reader-legacy) | 主要能力：簡報與文件生成、知識庫、RAG 與記憶。依專案描述：在 Obsidian 中阅读 EPUB、FB2 与 PDF，划线批注、就地问 AI、笔记回到原文 \| Read EPUB/FB2/PDF in Obsidian: highlights, inline AI Q&A, and notes that link back to the source. | 簡報與文件、生產力與工作管理、簡報與文件生成、知識庫、RAG 與記憶 | 依 README 判斷 | 4/5（高） | 活躍 | 資訊 |
@@ -320,7 +321,6 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 |---|---|---|---|---:|---|---|
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 主要能力：Agent Skill／提示工作流、設計系統與原型製作。依專案描述：Skills for Designers and Engineers. | AI Agent 與 Agent Skills、Agent Skill／提示工作流、設計系統與原型製作 | Agent Skill 安裝、文件／Skill 素材 | 4/5（高） | 活躍 | 中 |
 | [frank890417/WebToe](https://github.com/frank890417/WebToe) | 主要能力：模擬、3D 與互動視覺、程式開發、理解與審查、設計系統與原型製作。依專案描述：Web-native dataflow engine for real-time visuals — patch in the browser, TouchDesigner-style, and import your .toe projects. WebGL2 + WebGPU, zero dependencies. | 開發與程式碼工具、模擬、3D 與機器人、影像與創意生成、資料、機器學習與分析、Web、桌面與平台 | Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 主要能力：設計系統與原型製作。依專案描述：Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA | 設計系統與原型製作 | Node.js／TypeScript | 3/5（中等） | 活躍 | 中 |
 | [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | 主要能力：AI Agent 建構與編排、程式開發、理解與審查、Agent Skill／提示工作流。依專案描述：Clone any website with one command using AI coding agents | AI Agent 與 Agent Skills、開發與程式碼工具、Web、桌面與平台、自動化與整合、AI Agent 建構與編排 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 高 |
 | [jinggreen15/ai-design-team](https://github.com/jinggreen15/ai-design-team) | 主要能力：設計系統與原型製作、研究、學習與教學。依專案描述：A multi-role AI design team skill for research, planning, scripting, design, and content production. | AI Agent 與 Agent Skills、知識、研究與記憶、設計系統與原型製作、研究、學習與教學 | 依 README 判斷 | 3/5（中等） | 近期維護 | 中 |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 主要能力：Agent Skill／提示工作流、設計系統與原型製作、AI Agent 建構與編排。依專案描述：Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | AI Agent 與 Agent Skills、開發與程式碼工具、Web、桌面與平台、資源清單與參考素材、Agent Skill／提示工作流 | 直接閱讀／複製範例、Agent Skill 安裝 | 4/5（高） | 活躍 | 中 |
@@ -361,7 +361,6 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [dongmingxuan2012-crypto/ai-copyright-self-check-skill](https://github.com/dongmingxuan2012-crypto/ai-copyright-self-check-skill) | 主要能力：安全檢查與調查。metadata 描述不足，需閱讀 README 進一步確認。 | AI Agent 與 Agent Skills、安全檢查與調查 | Shell 腳本／設定檔 | 3/5（中等） | 活躍 | 中 |
 | [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | 主要能力：程式開發、理解與審查、監控、可觀測性與情報、安全檢查與調查。依專案描述：Automated auditing, performance metrics, and best practices for the web. | 開發與程式碼工具、Web、桌面與平台、程式開發、理解與審查、監控、可觀測性與情報、安全檢查與調查 | Node.js／JavaScript | 3/5（中等） | 活躍 | 高 |
 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 主要能力：安全檢查與調查、監控、可觀測性與情報。依專案描述：Comfortably monitor your network traffic 🕵️‍♂️ | 安全檢查與調查、監控、可觀測性與情報 | Rust 專案 | 2/5（有限） | 活躍 | 高 |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 主要能力：監控、可觀測性與情報、MCP／工具整合、瀏覽器操作與資料蒐集。依專案描述：Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface | AI Agent 與 Agent Skills、監控、可觀測性與情報、MCP／工具整合、瀏覽器操作與資料蒐集 | MCP server 設定、Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 | [laramies/theHarvester](https://github.com/laramies/theHarvester) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：E-mails, subdomains and names Harvester - OSINT | 生產力與工作管理、安全檢查與調查、瀏覽器操作與資料蒐集 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [morluto/rea](https://github.com/morluto/rea) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、安全檢查與調查。依專案描述：Reverse engineer anything with agents, from app behavior down to native binaries. | AI Agent 與 Agent Skills、Web、桌面與平台、開發與程式碼工具、Agent Skill／提示工作流、MCP／工具整合 | Agent Skill 安裝、MCP server 設定 | 3/5（中等） | 活躍 | 高 |
 | [nczz/freego-wp](https://github.com/nczz/freego-wp) | 主要能力：安全檢查與調查、工作流程自動化。依專案描述：WordPress accessibility assistant aligned with Freego checks, with repair, audit workflow, AAA targets, and GitHub updates. | 自動化與整合、安全檢查與調查、工作流程自動化 | PHP／WordPress | 3/5（中等） | 近期維護 | 高 |
@@ -411,6 +410,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 |---|---|---|---|---:|---|---|
 | [anthropics/financial-services](https://github.com/anthropics/financial-services) | 主要能力：金融研究與交易分析。metadata 描述不足，需閱讀 README 進一步確認。 | 金融研究與交易分析 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | 主要能力：金融研究與交易分析、AI Agent 建構與編排、研究、學習與教學。依專案描述：FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and dat… | 資料、機器學習與分析、AI Agent 與 Agent Skills、開發與程式碼工具、設計、UI 與前端、知識、研究與記憶 | 原生編譯／Release | 2/5（有限） | 活躍 | 高 |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 主要能力：監控、可觀測性與情報、MCP／工具整合、瀏覽器操作與資料蒐集。依專案描述：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. | AI Agent 與 Agent Skills、自動化與整合、資安、隱私與稽核、監控、可觀測性與情報、MCP／工具整合 | MCP server 設定、Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 | [microsoft/qlib](https://github.com/microsoft/qlib) | 主要能力：金融研究與交易分析、研究、學習與教學、資料分析、視覺化與預測。依專案描述：Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML m… | 資料、機器學習與分析、知識、研究與記憶、學習與教學、金融研究與交易分析、研究、學習與教學 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 主要能力：AI Agent 建構與編排、金融研究與交易分析、研究、學習與教學。依專案描述：TradingAgents: Towards Agentic Finance Research | AI Agent 與 Agent Skills、知識、研究與記憶、Web、桌面與平台、AI Agent 建構與編排、金融研究與交易分析 | Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 
