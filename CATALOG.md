@@ -3,7 +3,7 @@
 這份目錄由 GitHub Stars 的公開 metadata 自動產生，**基礎版不使用 LLM，也不需要付費 API**。
 
 - Repository 數：**245**
-- 產生時間（UTC）：`2026-12-01T20:55:24.363391Z`
+- 產生時間（UTC）：`2026-12-03T02:03:25.061555Z`
 - 分類器：`metadata-rules-v1`
 - 判斷依據：name、description、topics、language、license、archived/disabled 與 pushed_at
 
@@ -29,8 +29,8 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 
 | 主分類 | Repository 數 |
 |---|---:|
-| [AI Agent 與 Agent Skills](#category-ai-agents) | 41 |
-| [知識、研究與記憶](#category-knowledge-research) | 32 |
+| [AI Agent 與 Agent Skills](#category-ai-agents) | 40 |
+| [知識、研究與記憶](#category-knowledge-research) | 33 |
 | [影片與媒體製作](#category-video-media) | 19 |
 | [待分類](#category-uncategorized) | 17 |
 | [設計、UI 與前端](#category-design-ui) | 17 |
@@ -79,7 +79,6 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [jjhuangtw/archi-prompt-skill](https://github.com/jjhuangtw/archi-prompt-skill) | 主要能力：一般工具／待確認。metadata 描述不足，需閱讀 README 進一步確認。 | Web、桌面與平台、一般工具／待確認 | 靜態網頁／Web 專案 | 3/5（中等） | 活躍 | 低 |
 | [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | 主要能力：Agent Skill／提示工作流。依專案描述：Professional agent skills for screenwriting, television writing and dramaturgy | Agent Skill／提示工作流 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 資訊 |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 主要能力：程式開發、理解與審查。依專案描述：why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. | 開發與程式碼工具、程式開發、理解與審查 | Go 專案 | 4/5（高） | 活躍 | 中 |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、本機或自架應用。依專案描述：Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifa… | 自動化與整合、Web、桌面與平台、Agent Skill／提示工作流、MCP／工具整合、本機或自架應用 | Agent Skill 安裝、MCP server 設定 | 4/5（高） | 活躍 | 中 |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | 主要能力：Agent Skill／提示工作流。依專案描述：Skills for Real Engineers. Straight from my .agents directory. | Agent Skill／提示工作流 | Agent Skill 安裝、Shell 腳本／設定檔 | 4/5（高） | 活躍 | 資訊 |
 | [maylogger/AGI](https://github.com/maylogger/AGI) | 主要能力：AI Agent 建構與編排。依專案描述：Agentic Guideline Intelligence | AI Agent 建構與編排 | 直接閱讀／複製範例、Python 環境 | 3/5（中等） | 活躍 | 資訊 |
 | [Ming-H/yinyuan-skills](https://github.com/Ming-H/yinyuan-skills) | 主要能力：Agent Skill／提示工作流。依專案描述：yinyuan-skills | Agent Skill／提示工作流 | Agent Skill 安裝 | 4/5（高） | 近期維護 | 中 |
@@ -130,7 +129,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | Repository | 能力摘要 | 多標籤 | 安裝推定 | ChatGPT | 維護 | 最高風險 |
 |---|---|---|---|---:|---|---|
 | [ahujasid/camera-to-blender](https://github.com/ahujasid/camera-to-blender) | 主要能力：圖片生成、編輯與參考。依專案描述：Take a photo of real objects, and paste them in Blender | 家庭、自動化與 IoT、圖片生成、編輯與參考 | Node.js／JavaScript | 2/5（有限） | 活躍 | 高 |
-| [Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) | 主要能力：Agent Skill／提示工作流、圖片生成、編輯與參考。依專案描述：Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词配方 + NSFW LoRA + 136 姿势 VNCCS 人偶控制；适用 Claude Code / Codex / Cursor / OpenClaw | AI Agent 與 Agent Skills、Agent Skill／提示工作流、圖片生成、編輯與參考 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 中 |
+| [Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) | 主要能力：Agent Skill／提示工作流、圖片生成、編輯與參考、模擬、3D 與互動視覺。依專案描述：Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词配方 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 1,439 张在线姿势参考图（288 组多角度，按需下载） | AI Agent 與 Agent Skills、模擬、3D 與機器人、資源清單與參考素材、Agent Skill／提示工作流、圖片生成、編輯與參考 | 直接閱讀／複製範例、Agent Skill 安裝 | 4/5（高） | 活躍 | 資訊 |
 | [Diolinux/PhotoGIMP](https://github.com/Diolinux/PhotoGIMP) | 主要能力：圖片生成、編輯與參考。依專案描述：A Patch for GIMP 3+ for Photoshop Users | 圖片生成、編輯與參考 | Python 環境 | 3/5（中等） | 活躍 | 無明顯提示 |
 | [Evolink-AI/awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) | 主要能力：圖片生成、編輯與參考、範例、模板與資源索引。依專案描述：GPT-Image-2 API and Prompts | 資源清單與參考素材、自動化與整合、圖片生成、編輯與參考、範例、模板與資源索引 | 直接閱讀／複製範例、Python 環境 | 4/5（高） | 活躍 | 中 |
 | [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2) | 主要能力：工作流程自動化、圖片生成、編輯與參考、Agent Skill／提示工作流。依專案描述：Prompt as Code \| GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。 | 自動化與整合、AI Agent 與 Agent Skills、資源清單與參考素材、工作流程自動化、圖片生成、編輯與參考 | 直接閱讀／複製範例、Agent Skill 安裝 | 4/5（高） | 活躍 | 資訊 |
@@ -154,7 +153,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [cclank/lanshu-create-ai-presenter-video](https://github.com/cclank/lanshu-create-ai-presenter-video) | 主要能力：影片生成、剪輯與轉檔、Agent Skill／提示工作流。依專案描述：Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image. | AI Agent 與 Agent Skills、Web、桌面與平台、影片生成、剪輯與轉檔、Agent Skill／提示工作流 | Agent Skill 安裝、靜態網頁／Web 專案 | 4/5（高） | 活躍 | 中 |
 | [dexhunter/seedance2-skill](https://github.com/dexhunter/seedance2-skill) | 主要能力：影片生成、剪輯與轉檔。依專案描述：skill to create best prompts for generating videos with seedance2.0 | AI Agent 與 Agent Skills、影片生成、剪輯與轉檔 | 依 README 判斷 | 3/5（中等） | 活躍 | 無明顯提示 |
 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | 主要能力：影片生成、剪輯與轉檔。依專案描述：🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning. | 影片生成、剪輯與轉檔 | 原生編譯／Release | 3/5（中等） | 近期維護 | 中 |
-| [Hao0321/video-autopilot-kit](https://github.com/Hao0321/video-autopilot-kit) | 主要能力：影片生成、剪輯與轉檔、內容企劃與社群發布、工作流程自動化。依專案描述：Fill-in-your-own-data framework for YouTube / short-form video automation: CapCut JSON + ffmpeg tooling + an onboarding questionnaire. Ships with zero private data. | 社群、行銷與內容、自動化與整合、資料、機器學習與分析、影片生成、剪輯與轉檔、內容企劃與社群發布 | Python 環境 | 4/5（高） | 活躍 | 資訊 |
+| [Hao0321/video-autopilot-kit](https://github.com/Hao0321/video-autopilot-kit) | 主要能力：影片生成、剪輯與轉檔、內容企劃與社群發布、工作流程自動化。依專案描述：Retired — use Editkin: https://github.com/Hao0321/Editkin | 社群、行銷與內容、自動化與整合、影片生成、剪輯與轉檔、內容企劃與社群發布、工作流程自動化 | Python 環境 | 4/5（高） | 活躍 | 無明顯提示 |
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 主要能力：影片生成、剪輯與轉檔、內容企劃與社群發布、工作流程自動化。依專案描述：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. | 自動化與整合、語音、音訊與轉錄、社群、行銷與內容、AI Agent 與 Agent Skills、影片生成、剪輯與轉檔 | Python 環境 | 4/5（高） | 活躍 | 資訊 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 主要能力：影片生成、剪輯與轉檔、Agent Skill／提示工作流、AI Agent 建構與編排。依專案描述：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. | AI Agent 與 Agent Skills、資料、機器學習與分析、Web、桌面與平台、影片生成、剪輯與轉檔、Agent Skill／提示工作流 | Agent Skill 安裝、MCP server 設定 | 4/5（高） | 活躍 | 中 |
 | [HKUDS/ViMax](https://github.com/HKUDS/ViMax) | 主要能力：影片生成、剪輯與轉檔、AI Agent 建構與編排。依專案描述："ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)" | AI Agent 與 Agent Skills、影片生成、剪輯與轉檔、AI Agent 建構與編排 | Python 環境 | 3/5（中等） | 活躍 | 中 |
@@ -229,7 +228,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox) | 主要能力：AI Agent 建構與編排、本機或自架應用。依專案描述：A self-hosted email client with an AI agent, running entirely on Cloudflare Workers | Web、桌面與平台、AI Agent 與 Agent Skills、AI Agent 建構與編排、本機或自架應用 | 容器／自架部署、Node.js／TypeScript | 2/5（有限） | 近期維護 | 高 |
 | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 主要能力：AI Agent 建構與編排。依專案描述：Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. | AI Agent 與 Agent Skills、AI Agent 建構與編排 | Python 環境 | 3/5（中等） | 活躍 | 資訊 |
 | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | 主要能力：一般工具／待確認。依專案描述：Virtual whiteboard for sketching hand-drawn like diagrams | 一般工具／待確認 | Node.js／TypeScript | 3/5（中等） | 活躍 | 無明顯提示 |
-| [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 主要能力：工作流程自動化。依專案描述：An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. | 工作流程自動化 | Node.js／JavaScript | 4/5（高） | 近期維護 | 中 |
+| [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 主要能力：工作流程自動化。依專案描述：An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others. | 工作流程自動化 | Node.js／JavaScript | 4/5（高） | 活躍 | 中 |
 | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | 主要能力：研究、學習與教學。依專案描述：An Open Source implementation of Notebook LM with more flexibility and features | 學習與教學、研究、學習與教學 | Node.js／TypeScript | 3/5（中等） | 活躍 | 無明顯提示 |
 | [lijigang/copy-notes](https://github.com/lijigang/copy-notes) | 主要能力：一般工具／待確認。依專案描述：Copy text anywhere on macOS → auto-append it to a single Apple Notes note. A tiny bun/TypeScript launchd clipboard agent. | 一般工具／待確認 | Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | 主要能力：本機或自架應用。依專案描述：Self-hosted AI workspace. | Web、桌面與平台、本機或自架應用 | 容器／自架部署、Python 環境 | 3/5（中等） | 活躍 | 資訊 |
@@ -257,6 +256,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills) | 主要能力：Agent Skill／提示工作流、知識庫、RAG 與記憶。依專案描述：Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex) | AI Agent 與 Agent Skills、Web、桌面與平台、Agent Skill／提示工作流、知識庫、RAG 與記憶 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 中 |
 | [langchain-ai/agents-from-scratch](https://github.com/langchain-ai/agents-from-scratch) | 主要能力：知識庫、RAG 與記憶。依專案描述：Build an email assistant with human-in-the-loop and memory | 生產力與工作管理、知識庫、RAG 與記憶 | Jupyter Notebook | 2/5（有限） | 活躍 | 高 |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | 主要能力：AI Agent 建構與編排、知識庫、RAG 與記憶。依專案描述：Build resilient agents. | AI Agent 與 Agent Skills、資料、機器學習與分析、AI Agent 建構與編排、知識庫、RAG 與記憶 | Python 環境 | 3/5（中等） | 活躍 | 中 |
+| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 主要能力：AI Agent 建構與編排、知識庫、RAG 與記憶、Agent Skill／提示工作流。依專案描述：The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifac… | AI Agent 與 Agent Skills、Web、桌面與平台、語音、音訊與轉錄、AI Agent 建構與編排、知識庫、RAG 與記憶 | Agent Skill 安裝、MCP server 設定 | 4/5（高） | 活躍 | 中 |
 | [lokikill123/codex-token-skills](https://github.com/lokikill123/codex-token-skills) | 主要能力：Agent Skill／提示工作流、程式開發、理解與審查、知識庫、RAG 與記憶。依專案描述：⚡ Cut 60-80% token cost for DeepSeek V4 Pro on Codex CLI. token-saver + memory skills with prefix-cache optimization. | AI Agent 與 Agent Skills、開發與程式碼工具、Agent Skill／提示工作流、程式開發、理解與審查、知識庫、RAG 與記憶 | Agent Skill 安裝 | 4/5（高） | 活躍 | 資訊 |
 | [mcncarl/agent-memory-vault](https://github.com/mcncarl/agent-memory-vault) | 主要能力：知識庫、RAG 與記憶、安全檢查與調查。依專案描述：Markdown-first shared memory vault for Claude Code and Codex with SQLite, Zvec, Git, closeout, and audit | AI Agent 與 Agent Skills、資安、隱私與稽核、知識庫、RAG 與記憶、安全檢查與調查 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | 主要能力：MCP／工具整合、知識庫、RAG 與記憶。依專案描述：The best-benchmarked open-source AI memory system. And it's free. | AI Agent 與 Agent Skills、MCP／工具整合、知識庫、RAG 與記憶 | MCP server 設定、Python 環境 | 3/5（中等） | 活躍 | 資訊 |
@@ -270,7 +270,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 主要能力：AI Agent 建構與編排、知識庫、RAG 與記憶、Agent Skill／提示工作流。依專案描述：Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back… | AI Agent 與 Agent Skills、AI Agent 建構與編排、知識庫、RAG 與記憶、Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 主要能力：瀏覽器操作與資料蒐集、AI Agent 建構與編排、MCP／工具整合。依專案描述：Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the A… | AI Agent 與 Agent Skills、自動化與整合、資料、機器學習與分析、Web、桌面與平台、瀏覽器操作與資料蒐集 | MCP server 設定、Python 環境 | 3/5（中等） | 活躍 | 高 |
 | [VAST-AI-Research/ShaderAgent](https://github.com/VAST-AI-Research/ShaderAgent) | 主要能力：AI Agent 建構與編排、研究、學習與教學。依專案描述：[SIGGRAPH Asia 26] Official repo for "ShaderAgent: Self-Evolving Agentic Procedural Material Generation" | AI Agent 與 Agent Skills、資料、機器學習與分析、AI Agent 建構與編排、研究、學習與教學 | Python 環境 | 3/5（中等） | 活躍 | 中 |
-| [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) | 主要能力：研究、學習與教學、安全檢查與調查、模擬、3D 與互動視覺。依專案描述：TripoSR: Fast 3D Object Reconstruction from a Single Image | 資安、隱私與稽核、模擬、3D 與機器人、研究、學習與教學、安全檢查與調查、模擬、3D 與互動視覺 | Python 環境 | 2/5（有限） | 活躍 | 高 |
+| [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) | 主要能力：研究、學習與教學、安全檢查與調查、模擬、3D 與互動視覺。依專案描述：TripoSR: Fast 3D Object Reconstruction from a Single Image | 資安、隱私與稽核、模擬、3D 與機器人、研究、學習與教學、安全檢查與調查、模擬、3D 與互動視覺 | Python 環境 | 2/5（有限） | 近期維護 | 高 |
 | [xr843/Master-skill](https://github.com/xr843/Master-skill) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、知識庫、RAG 與記憶。依專案描述：Source-grounded Buddhist AI skills: master personas, plus reusable capability skills (quote tracing, citation resolution) and an MCP server — fidelity-tested against CBE… | AI Agent 與 Agent Skills、文化、命理與宗教、Agent Skill／提示工作流、MCP／工具整合、知識庫、RAG 與記憶 | Agent Skill 安裝、MCP server 設定 | 4/5（高） | 活躍 | 中 |
 
 <a id="category-social-content"></a>
@@ -375,7 +375,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 
 | Repository | 能力摘要 | 多標籤 | 安裝推定 | ChatGPT | 維護 | 最高風險 |
 |---|---|---|---|---:|---|---|
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 主要能力：Agent Skill／提示工作流、資料分析、視覺化與預測、設計系統與原型製作。依專案描述：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Merma… | AI Agent 與 Agent Skills、設計、UI 與前端、Web、桌面與平台、Agent Skill／提示工作流、資料分析、視覺化與預測 | Agent Skill 安裝、靜態網頁／Web 專案 | 4/5（高） | 活躍 | 中 |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 主要能力：Agent Skill／提示工作流、資料分析、視覺化與預測、設計系統與原型製作。依專案描述：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Merma… | AI Agent 與 Agent Skills、設計、UI 與前端、Web、桌面與平台、Agent Skill／提示工作流、資料分析、視覺化與預測 | Agent Skill 安裝、靜態網頁／Web 專案 | 4/5（高） | 活躍 | 中 |
 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 主要能力：一般工具／待確認。依專案描述：The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. | 自動化與整合、一般工具／待確認 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 主要能力：瀏覽器操作與資料蒐集、MCP／工具整合、工作流程自動化。依專案描述：🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for d… | 自動化與整合、AI Agent 與 Agent Skills、Web、桌面與平台、瀏覽器操作與資料蒐集、MCP／工具整合 | MCP server 設定、Python 環境 | 4/5（高） | 活躍 | 高 |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | 主要能力：資料分析、視覺化與預測、研究、學習與教學。依專案描述：TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. | 知識、研究與記憶、資料分析、視覺化與預測、研究、學習與教學 | Python 環境 | 3/5（中等） | 活躍 | 資訊 |

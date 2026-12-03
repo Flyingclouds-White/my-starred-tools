@@ -4,7 +4,7 @@ Automatically synchronized from GitHub Stars.
 
 Total repositories: **245**
 
-Last sync: 2026-12-01T20:55:24.308881+00:00
+Last sync: 2026-12-03T02:03:24.997165+00:00
 
 ---
 
@@ -12,7 +12,7 @@ Last sync: 2026-12-01T20:55:24.308881+00:00
 
 LINEJS is a JavaScript library for creating a LINE SelfBot. 
 
-Language: TypeScript | GitHub Stars: 495 | Starred at: 2026-11-29T22:28:13Z
+Language: TypeScript | GitHub Stars: 497 | Starred at: 2026-11-29T22:28:13Z
 
 Topics: javascript, line, linejs, selfbot-line
 
@@ -26,7 +26,7 @@ GitHub Stars: 37 | Starred at: 2026-11-29T13:27:52Z
 
 A collaboration friendly studio for NeRFs
 
-Language: Python | GitHub Stars: 12288 | Starred at: 2026-11-29T11:29:20Z
+Language: Python | GitHub Stars: 12295 | Starred at: 2026-11-29T11:29:20Z
 
 Topics: 3d, 3d-graphics, 3d-reconstruction, computer-vision, deep-learning, gaussian-splatting, machine-learning, nerf, photogrammetry, pytorch
 
@@ -34,7 +34,7 @@ Topics: 3d, 3d-graphics, 3d-reconstruction, computer-vision, deep-learning, gaus
 
 [SIGGRAPH Asia 26] Official repo for "ShaderAgent: Self-Evolving Agentic Procedural Material Generation"
 
-Language: Python | GitHub Stars: 83 | Starred at: 2026-11-29T11:29:11Z
+Language: Python | GitHub Stars: 87 | Starred at: 2026-11-29T11:29:11Z
 
 Topics: agentic, ai-agents, blender, procedural-materials, shader-generation, siggraph-asia-2026
 
@@ -42,7 +42,7 @@ Topics: agentic, ai-agents, blender, procedural-materials, shader-generation, si
 
 TripoSR: Fast 3D Object Reconstruction from a Single Image
 
-Language: Python | GitHub Stars: 7537 | Starred at: 2026-11-29T11:29:00Z
+Language: Python | GitHub Stars: 7551 | Starred at: 2026-11-29T11:29:00Z
 
 Topics: 3d-assets, 3d-reconstruction, feed-forward-3d, generative-3d, tripo
 
@@ -50,7 +50,7 @@ Topics: 3d-assets, 3d-reconstruction, feed-forward-3d, generative-3d, tripo
 
 High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models.
 
-Language: Python | GitHub Stars: 15635 | Starred at: 2026-11-29T11:28:51Z
+Language: Python | GitHub Stars: 15647 | Starred at: 2026-11-29T11:28:51Z
 
 Topics: 3d, 3d-aigc, 3d-generation, diffusion-models, hunyuan3d, image-to-3d, shape, shape-generation, text-to-3d, texture-generation
 
@@ -58,13 +58,13 @@ Topics: 3d, 3d-aigc, 3d-generation, diffusion-models, hunyuan3d, image-to-3d, sh
 
 Native and Compact Structured Latents for 3D Generation
 
-Language: Python | GitHub Stars: 13339 | Starred at: 2026-11-29T11:28:42Z
+Language: Python | GitHub Stars: 13376 | Starred at: 2026-11-29T11:28:42Z
 
 ## [shefq/blendrelay-mcp](https://github.com/shefq/blendrelay-mcp)
 
 Open-source Blender AI add-on and MCP server for prompt-based 3D modeling, scene generation, Edit Mode changes, reference images, viewport sketches, and AI agents including Codex, Claude Code, and Antigravity.
 
-Language: Python | GitHub Stars: 60 | Starred at: 2026-11-29T11:28:31Z
+Language: Python | GitHub Stars: 63 | Starred at: 2026-11-29T11:28:31Z
 
 Topics: 3d-modeling, ai-3d, ai-3d-generator, blender, blender-addon, blender-mcp, claude, codex, generative-ai, geometry-nodes, mcp-server, model-context-protocol, python
 
@@ -72,7 +72,7 @@ Topics: 3d-modeling, ai-3d, ai-3d-generator, blender, blender-addon, blender-mcp
 
 Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
 
-Language: Python | GitHub Stars: 36640 | Starred at: 2026-11-29T11:28:21Z
+Language: Python | GitHub Stars: 36837 | Starred at: 2026-11-29T11:28:21Z
 
 Topics: 3d-modeling, ai, blender, blender-addon, blender-mcp, claude, generative-ai, llm, mcp, model-context-protocol, python
 
@@ -80,13 +80,13 @@ Topics: 3d-modeling, ai, blender, blender-addon, blender-mcp, claude, generative
 
 A Claude Code skill that turns one picture into a 3D object that takes itself apart: built in three.js from code, checked against the picture, filmed at 60 fps with a synced score.
 
-Language: JavaScript | GitHub Stars: 530 | Starred at: 2026-11-20T18:38:36Z
+Language: JavaScript | GitHub Stars: 537 | Starred at: 2026-11-20T18:38:36Z
 
 ## [chaitin/SafeLine](https://github.com/chaitin/SafeLine)
 
 SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits.
 
-Language: Go | GitHub Stars: 23509 | Starred at: 2026-11-20T07:31:36Z
+Language: Go | GitHub Stars: 23523 | Starred at: 2026-11-20T07:31:36Z
 
 Topics: api-gateway, application-security, appsec, blueteam, bruteforce, captcha, cve, cybersecurity, firewall, hackers, http-flood, security, self-hosted, sql-injection, vulnerability, waf, web-application-firewall, web-security, websecurity, xss
 
@@ -94,13 +94,13 @@ Topics: api-gateway, application-security, appsec, blueteam, bruteforce, captcha
 
 堪舆子 · 传统风水顾问 Claude Code Skill —— 三元玄空飞星、八宅明镜、择日学
 
-Language: Python | GitHub Stars: 633 | Starred at: 2026-11-18T18:57:15Z
+Language: Python | GitHub Stars: 636 | Starred at: 2026-11-18T18:57:15Z
 
 ## [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop)
 
 Computer use CLI for AI agents
 
-Language: Rust | GitHub Stars: 27668 | Starred at: 2026-11-17T19:40:19Z
+Language: Rust | GitHub Stars: 27805 | Starred at: 2026-11-17T19:40:19Z
 
 Topics: accessibility, accessibility-api, ai-agents, automation, cli, computer-use, computer-use-agent, computer-use-agents, desktop-automation, macos, mcp, rust
 
@@ -108,13 +108,13 @@ Topics: accessibility, accessibility-api, ai-agents, automation, cli, computer-u
 
 Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
 
-Language: CSS | GitHub Stars: 64289 | Starred at: 2026-11-17T19:39:56Z
+Language: CSS | GitHub Stars: 65305 | Starred at: 2026-11-17T19:39:56Z
 
 ## [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
 
 The best way to control Claude Code, Codex and more from any computer or phone
 
-Language: TypeScript | GitHub Stars: 86102 | Starred at: 2026-11-17T19:39:37Z
+Language: TypeScript | GitHub Stars: 87458 | Starred at: 2026-11-17T19:39:37Z
 
 Topics: agent-orchestration, agents, ai, chatgpt, claude, claude-code, code, vibe-coding
 
@@ -122,7 +122,7 @@ Topics: agent-orchestration, agents, ai, chatgpt, claude, claude-code, code, vib
 
 The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
 
-Language: Rust | GitHub Stars: 120259 | Starred at: 2026-11-17T19:38:11Z
+Language: Rust | GitHub Stars: 121003 | Starred at: 2026-11-17T19:38:11Z
 
 Topics: agent-skills, ai, anti-slop, design, slop
 
@@ -130,7 +130,7 @@ Topics: agent-skills, ai, anti-slop, design, slop
 
 Plug-in media player
 
-Language: Rust | GitHub Stars: 12556 | Starred at: 2026-11-08T18:45:28Z
+Language: Rust | GitHub Stars: 12697 | Starred at: 2026-11-08T18:45:28Z
 
 Topics: android, drama, free, movie-web-app, reels, windows
 
@@ -138,7 +138,7 @@ Topics: android, drama, free, movie-web-app, reels, windows
 
 中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊
 
-Language: TypeScript | GitHub Stars: 9848 | Starred at: 2026-10-31T16:23:06Z
+Language: TypeScript | GitHub Stars: 9984 | Starred at: 2026-10-31T16:23:06Z
 
 Topics: ai-art, chinese, cloudflare-pages, gallery, i18n, pose, reference-images, static-site
 
@@ -146,7 +146,7 @@ Topics: ai-art, chinese, cloudflare-pages, gallery, i18n, pose, reference-images
 
 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘
 
-Language: JavaScript | GitHub Stars: 42011 | Starred at: 2026-10-28T18:56:21Z
+Language: JavaScript | GitHub Stars: 42165 | Starred at: 2026-10-28T18:56:21Z
 
 Topics: 123pan, aliyun-drive, aliyunpan, aria2, baidu, baidu-netdisk, baidunetdisk, baidupan, baiduyun, guangya-netdisk, motrix, quark-netdisk, tampermonkey, tampermonkey-script, tampermonkey-userscript, tianyi-netdisk, uc-netdisk, userscript, xunlei-netdisk, yidong-netdisk
 
@@ -162,23 +162,23 @@ Topics: claude-code, generative-art, glsl, procedural-generation, shaders, webgl
 
 An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
 
-Language: JavaScript | GitHub Stars: 30024 | Starred at: 2026-10-17T20:09:22Z
+Language: JavaScript | GitHub Stars: 30220 | Starred at: 2026-10-17T20:09:22Z
 
 Topics: agent-skill, open-source, svg, vizualization
 
 ## [Arekejoker/qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill)
 
-Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词配方 + NSFW LoRA + 136 姿势 VNCCS 人偶控制；适用 Claude Code / Codex / Cursor / OpenClaw
+Qwen-Image 2.1 NSFW/姿势出图 skill：作者级提示词配方 + NSFW LoRA + 136 个 VNCCS 3D 姿势 + 1,439 张在线姿势参考图（288 组多角度，按需下载）
 
-Language: Python | GitHub Stars: 4798 | Starred at: 2026-10-15T03:13:00Z
+Language: Python | GitHub Stars: 4818 | Starred at: 2026-10-15T03:13:00Z
 
-Topics: agent-skill, comfyui, image-generation, openclaw, pose-control, qwen-image
+Topics: agent-skill, comfyui, image-generation, openclaw, pose-control, pose-reference, qwen-image
 
 ## [morluto/rea](https://github.com/morluto/rea)
 
 Reverse engineer anything with agents, from app behavior down to native binaries.
 
-Language: TypeScript | GitHub Stars: 485974 | Starred at: 2026-10-13T19:28:43Z
+Language: TypeScript | GitHub Stars: 487400 | Starred at: 2026-10-13T19:28:43Z
 
 Topics: agent-skills, ai, android, claude-code, cli, cpp, dsh-plugin, html, java, javascript, linux, mcp, nodejs, python, rea, react, rust, security, touhou, typescript
 
@@ -186,7 +186,7 @@ Topics: agent-skills, ai, android, claude-code, cli, cpp, dsh-plugin, html, java
 
 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev
 
-Language: Python | GitHub Stars: 107464 | Starred at: 2026-10-02T15:27:15Z
+Language: Python | GitHub Stars: 107697 | Starred at: 2026-10-02T15:27:15Z
 
 Topics: ai, ai-scraping, automation, crawler, crawling, crawling-python, data, data-extraction, mcp, mcp-server, playwright, python, scraping, selectors, stealth, web-scraper, web-scraping, web-scraping-python, webscraping, xpath
 
@@ -200,7 +200,7 @@ Language: TypeScript | GitHub Stars: 519 | Starred at: 2026-10-02T15:26:27Z
 
 Provider-neutral Codex Skill for producing verified AI presenter videos from a script and an authorized presenter image.
 
-Language: HTML | GitHub Stars: 3098 | Starred at: 2026-09-27T20:08:53Z
+Language: HTML | GitHub Stars: 3101 | Starred at: 2026-09-27T20:08:53Z
 
 Topics: ai-video, codex, codex-skill, digital-human, video-generation
 
@@ -208,13 +208,13 @@ Topics: ai-video, codex, codex-skill, digital-human, video-generation
 
 The official Python library for Shodan
 
-Language: Python | GitHub Stars: 3534 | Starred at: 2026-09-25T20:53:35Z
+Language: Python | GitHub Stars: 3536 | Starred at: 2026-09-25T20:53:35Z
 
 ## [laramies/theHarvester](https://github.com/laramies/theHarvester)
 
 E-mails, subdomains and names Harvester - OSINT 
 
-Language: Python | GitHub Stars: 18510 | Starred at: 2026-09-25T20:52:53Z
+Language: Python | GitHub Stars: 18526 | Starred at: 2026-09-25T20:52:53Z
 
 Topics: blueteam, discovery, emails, information-gathering, osint, python, recon, reconnaissance, redteam, subdomain-enumeration
 
@@ -222,7 +222,7 @@ Topics: blueteam, discovery, emails, information-gathering, osint, python, recon
 
 SpiderFoot automates OSINT for threat intelligence and mapping your attack surface.
 
-Language: Python | GitHub Stars: 25165 | Starred at: 2026-09-25T20:52:33Z
+Language: Python | GitHub Stars: 25201 | Starred at: 2026-09-25T20:52:33Z
 
 Topics: attacksurface, cti, cybersecurity, footprinting, hacking, information-gathering, information-security, infosec, intelligence-gathering, osint, osint-framework, osint-reconnaissance, osint-tool, pentesting, python, recon, security-tools, threat-intelligence, threatintel
 
@@ -230,7 +230,7 @@ Topics: attacksurface, cti, cybersecurity, footprinting, hacking, information-ga
 
 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
 
-Language: Python | GitHub Stars: 41495 | Starred at: 2026-09-25T20:52:03Z
+Language: Python | GitHub Stars: 41531 | Starred at: 2026-09-25T20:52:03Z
 
 Topics: cli, cybersecurity, identification, information-gathering, infosec, investigation, open-source, osint, osint-framework, osint-python, pentesting, python, python3, reconnaissance, redteam, scraping, sherlock, social-network, socmint, username
 
@@ -238,7 +238,7 @@ Topics: cli, cybersecurity, identification, information-gathering, infosec, inve
 
 An OSINT tool to search for accounts by username and email in social networks.
 
-Language: Python | GitHub Stars: 10375 | Starred at: 2026-09-25T20:51:44Z
+Language: Python | GitHub Stars: 10385 | Starred at: 2026-09-25T20:51:44Z
 
 Topics: cybersecurity, osint, pentesting, python
 
@@ -246,7 +246,7 @@ Topics: cybersecurity, osint, pentesting, python
 
 AI powered OSINT engine to discover and map  7,700+ social media identities across the web
 
-Language: Python | GitHub Stars: 5016 | Starred at: 2026-09-25T20:51:13Z
+Language: Python | GitHub Stars: 5066 | Starred at: 2026-09-25T20:51:13Z
 
 Topics: account-enumeration, cli, information-gathering, machine-learning, mcp-server, osint, osint-tool, python, reconnaissance, social-media, social-media-osint, termux, username-lookup, username-search
 
@@ -254,7 +254,7 @@ Topics: account-enumeration, cli, information-gathering, machine-learning, mcp-s
 
 A verified, community-maintained catalog of 997 open-source projects built with Jev.
 
-Language: Astro | GitHub Stars: 1116 | Starred at: 2026-09-22T22:15:39Z
+Language: Astro | GitHub Stars: 1117 | Starred at: 2026-09-22T22:15:39Z
 
 Topics: astro, awesome, awesome-jev, awesome-list, jev, typesafe
 
@@ -262,7 +262,7 @@ Topics: astro, awesome, awesome-jev, awesome-list, jev, typesafe
 
 The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 
-Language: TypeScript | GitHub Stars: 14354 | Starred at: 2026-09-22T21:38:04Z
+Language: TypeScript | GitHub Stars: 14545 | Starred at: 2026-09-22T21:38:04Z
 
 Topics: ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, generative-ui, mcp
 
@@ -270,19 +270,19 @@ Topics: ag-ui, agent-governance, ai-agents, browser-automation, copilotkit, gene
 
 Agent skills for building with TypeSafe's System One API
 
-GitHub Stars: 2933 | Starred at: 2026-09-22T21:37:10Z
+GitHub Stars: 2936 | Starred at: 2026-09-22T21:37:10Z
 
 ## [kerpopule/hermes-jev-skills](https://github.com/kerpopule/hermes-jev-skills)
 
 Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)
 
-Language: Python | GitHub Stars: 1373 | Starred at: 2026-09-22T21:36:59Z
+Language: Python | GitHub Stars: 1376 | Starred at: 2026-09-22T21:36:59Z
 
 ## [browser-use/video-use](https://github.com/browser-use/video-use)
 
 Edit videos with coding agents
 
-Language: Python | GitHub Stars: 31810 | Starred at: 2026-09-20T21:16:31Z
+Language: Python | GitHub Stars: 31868 | Starred at: 2026-09-20T21:16:31Z
 
 ## [Sac-Y/Jev-cu](https://github.com/Sac-Y/Jev-cu)
 
@@ -292,7 +292,7 @@ Language: JavaScript | GitHub Stars: 633 | Starred at: 2026-09-20T21:15:11Z
 
 The open-source CapCut alternative
 
-Language: TypeScript | GitHub Stars: 99721 | Starred at: 2026-09-20T21:10:19Z
+Language: TypeScript | GitHub Stars: 99778 | Starred at: 2026-09-20T21:10:19Z
 
 Topics: editor, oss, videoeditor
 
@@ -300,19 +300,19 @@ Topics: editor, oss, videoeditor
 
 An awesome collection of Jev use cases, workflows, and agent skills.
 
-Language: Python | GitHub Stars: 687 | Starred at: 2026-09-20T21:08:09Z
+Language: Python | GitHub Stars: 688 | Starred at: 2026-09-20T21:08:09Z
 
 ## [Nutlope/logocreator](https://github.com/Nutlope/logocreator)
 
 A free + OSS logo generator powered by Flux on Together AI
 
-Language: TypeScript | GitHub Stars: 9012 | Starred at: 2026-09-17T05:46:16Z
+Language: TypeScript | GitHub Stars: 9014 | Starred at: 2026-09-17T05:46:16Z
 
 ## [supabase/supabase](https://github.com/supabase/supabase)
 
 The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
 
-Language: TypeScript | GitHub Stars: 115729 | Starred at: 2026-09-15T21:20:18Z
+Language: TypeScript | GitHub Stars: 115785 | Starred at: 2026-09-15T21:20:18Z
 
 Topics: ai, alternative, auth, database, deno, embeddings, example, firebase, nextjs, oauth2, pgvector, postgis, postgres, postgresql, postgrest, realtime, supabase, vectors, websockets
 
@@ -320,7 +320,7 @@ Topics: ai, alternative, auth, database, deno, embeddings, example, firebase, ne
 
 Godot Engine – Multi-platform 2D and 3D game engine
 
-Language: C++ | GitHub Stars: 121288 | Starred at: 2026-09-15T21:19:43Z
+Language: C++ | GitHub Stars: 121361 | Starred at: 2026-09-15T21:19:43Z
 
 Topics: game-development, game-engine, gamedev, godot, godotengine, multi-platform, open-source
 
@@ -328,7 +328,7 @@ Topics: game-development, game-engine, gamedev, godot, godotengine, multi-platfo
 
 An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
 
-Language: Rust | GitHub Stars: 132508 | Starred at: 2026-09-15T21:18:51Z
+Language: Rust | GitHub Stars: 132818 | Starred at: 2026-09-15T21:18:51Z
 
 Topics: android, anydesk, dart, flatpak, flutter, flutter-apps, ios, linux, macos, p2p, rdp, remote-control, remote-desktop, rust, rust-lang, teamviewer, vnc, wayland, windows
 
@@ -336,7 +336,7 @@ Topics: android, anydesk, dart, flatpak, flutter, flutter-apps, ios, linux, maco
 
 User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 
-Language: Svelte | GitHub Stars: 159987 | Starred at: 2026-09-15T21:18:18Z
+Language: Svelte | GitHub Stars: 160088 | Starred at: 2026-09-15T21:18:18Z
 
 Topics: ai, llm, llm-ui, llm-webui, llms, mcp, ollama, ollama-webui, open-webui, openai, openapi, rag, self-hosted, ui, webui
 
@@ -344,7 +344,7 @@ Topics: ai, llm, llm-ui, llm-webui, llms, mcp, ollama, ollama-webui, open-webui,
 
 Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 
-Language: Go | GitHub Stars: 188753 | Starred at: 2026-09-15T21:18:03Z
+Language: Go | GitHub Stars: 188902 | Starred at: 2026-09-15T21:18:03Z
 
 Topics: deepseek, gemma, glm, go, golang, gpt-oss, llama, llm, llms, minimax, mistral, muse, ollama, qwen
 
@@ -352,7 +352,7 @@ Topics: deepseek, gemma, glm, go, golang, gpt-oss, llama, llm, llms, minimax, mi
 
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
 
-Language: Python | GitHub Stars: 149505 | Starred at: 2026-09-15T21:17:27Z
+Language: Python | GitHub Stars: 149673 | Starred at: 2026-09-15T21:17:27Z
 
 Topics: ai, comfy, comfyui, python, pytorch, stable-diffusion
 
@@ -360,13 +360,13 @@ Topics: ai, comfy, comfyui, python, pytorch, stable-diffusion
 
 A hive mind communication platform
 
-Language: Rust | GitHub Stars: 37863 | Starred at: 2026-09-15T21:13:17Z
+Language: Rust | GitHub Stars: 37890 | Starred at: 2026-09-15T21:13:17Z
 
 ## [vibe-motion/skills](https://github.com/vibe-motion/skills)
 
 agent skills for vibe motion
 
-Language: HTML | GitHub Stars: 2228 | Starred at: 2026-09-15T21:11:49Z
+Language: HTML | GitHub Stars: 2317 | Starred at: 2026-09-15T21:11:49Z
 
 Topics: agent, skills, vibe-coding, vibe-motion
 
@@ -374,13 +374,13 @@ Topics: agent, skills, vibe-coding, vibe-motion
 
 Agent skill for impressive 3D visuals using Blender + image gen + subagent critic
 
-Language: JavaScript | GitHub Stars: 2620 | Starred at: 2026-09-15T20:38:04Z
+Language: JavaScript | GitHub Stars: 2631 | Starred at: 2026-09-15T20:38:04Z
 
 ## [hypit-ai/hypit](https://github.com/hypit-ai/hypit)
 
 Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
 
-Language: TypeScript | GitHub Stars: 32033 | Starred at: 2026-09-15T07:25:08Z
+Language: TypeScript | GitHub Stars: 32185 | Starred at: 2026-09-15T07:25:08Z
 
 Topics: agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-ai, llm, markup-language, monorepo, plugin-system, programming-language, text-to-video, typescript, video, video-automation, video-clone, video-editing, video-generation
 
@@ -388,7 +388,7 @@ Topics: agentic-ai, ai, ai-agents, ai-video, compiler, dsl, ffmpeg, generative-a
 
 Generate production-quality SVG+PNG technical diagrams from natural language. 7 styles, UML support, and AI/Agent workflow patterns.
 
-Language: Python | GitHub Stars: 12111 | Starred at: 2026-09-15T07:23:07Z
+Language: Python | GitHub Stars: 12115 | Starred at: 2026-09-15T07:23:07Z
 
 Topics: agent-workflows, ai, claude-code, developer-tools, diagrams, svg
 
@@ -396,7 +396,7 @@ Topics: agent-workflows, ai, claude-code, developer-tools, diagrams, svg
 
 Virtual whiteboard for sketching hand-drawn like diagrams
 
-Language: TypeScript | GitHub Stars: 136699 | Starred at: 2026-09-14T20:39:10Z
+Language: TypeScript | GitHub Stars: 136776 | Starred at: 2026-09-14T20:39:10Z
 
 Topics: canvas, collaboration, diagrams, drawing, hacktoberfest, productivity, whiteboard
 
@@ -404,7 +404,7 @@ Topics: canvas, collaboration, diagrams, drawing, hacktoberfest, productivity, w
 
 An Open Source implementation of Notebook LM with more flexibility and features
 
-Language: TypeScript | GitHub Stars: 42394 | Starred at: 2026-09-14T20:38:01Z
+Language: TypeScript | GitHub Stars: 42422 | Starred at: 2026-09-14T20:38:01Z
 
 Topics: assistant, learning, note-taking, notebook, notes-app, self-learning
 
@@ -418,7 +418,7 @@ Language: Python | GitHub Stars: 18604 | Starred at: 2026-09-14T20:37:52Z
 
 #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
 
-Language: TypeScript | GitHub Stars: 97862 | Starred at: 2026-09-14T20:37:23Z
+Language: TypeScript | GitHub Stars: 97943 | Starred at: 2026-09-14T20:37:23Z
 
 Topics: docker, hacktoberfest, java, pdf, pdf-converter, pdf-editor, pdf-manipulation, pdf-merger, pdf-ocr, pdf-tools, pdf-web-apps, pdfmerger, self-hosted
 
@@ -426,7 +426,7 @@ Topics: docker, hacktoberfest, java, pdf, pdf-converter, pdf-editor, pdf-manipul
 
 Create polished demo videos without editing skills. Mac/Windows/Linux
 
-Language: TypeScript | GitHub Stars: 37786 | Starred at: 2026-09-14T20:37:08Z
+Language: TypeScript | GitHub Stars: 37834 | Starred at: 2026-09-14T20:37:08Z
 
 Topics: electron, free, linux, macos, open-source, screen-recorder, screen-studio, windows
 
@@ -438,7 +438,7 @@ Language: Python | GitHub Stars: 3 | Starred at: 2026-09-14T09:33:00Z
 
 🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.
 
-Language: C | GitHub Stars: 16520 | Starred at: 2026-09-13T08:03:55Z
+Language: C | GitHub Stars: 16538 | Starred at: 2026-09-13T08:03:55Z
 
 Topics: ai-avatar, ai-avatars, cloning, cloning-tool, digital-human, multimodal-ai, video-generation, video-synthesis
 
@@ -450,7 +450,7 @@ Language: Python | GitHub Stars: 8 | Starred at: 2026-09-12T13:32:14Z
 
 Professional agent skills for screenwriting, television writing and dramaturgy
 
-Language: Python | GitHub Stars: 2233 | Starred at: 2026-09-10T19:20:11Z
+Language: Python | GitHub Stars: 2243 | Starred at: 2026-09-10T19:20:11Z
 
 Topics: ai, skills
 
@@ -458,13 +458,13 @@ Topics: ai, skills
 
 手绘风格编号画廊与双语提示词 Skill
 
-Language: HTML | GitHub Stars: 8428 | Starred at: 2026-09-10T17:37:36Z
+Language: HTML | GitHub Stars: 8486 | Starred at: 2026-09-10T17:37:36Z
 
 ## [YIAN6557/eian-collage-broll](https://github.com/YIAN6557/eian-collage-broll)
 
 网点纸张拼贴风 B-roll 工作流：配音 → 视觉隐喻 → 动画素材包 · Editorial paper-collage B-roll workflow for AI agents
 
-GitHub Stars: 56 | Starred at: 2026-09-10T17:36:59Z
+GitHub Stars: 57 | Starred at: 2026-09-10T17:36:59Z
 
 Topics: b-roll, claude-code-skill, codex-skill, motion-graphics
 
@@ -472,13 +472,13 @@ Topics: b-roll, claude-code-skill, codex-skill, motion-graphics
 
 High-Quality Voice Cloning TTS for 600+ Languages
 
-Language: Python | GitHub Stars: 17631 | Starred at: 2026-09-08T19:00:18Z
+Language: Python | GitHub Stars: 17679 | Starred at: 2026-09-08T19:00:18Z
 
 ## [microsoft/markitdown](https://github.com/microsoft/markitdown)
 
 Python tool for converting files and office documents to Markdown.
 
-Language: Python | GitHub Stars: 199305 | Starred at: 2026-09-08T16:42:51Z
+Language: Python | GitHub Stars: 199519 | Starred at: 2026-09-08T16:42:51Z
 
 Topics: autogen, autogen-extension, langchain, markdown, microsoft-office, openai, pdf
 
@@ -486,7 +486,7 @@ Topics: autogen, autogen-extension, langchain, markdown, microsoft-office, opena
 
 Prompt as Code | GPT Image 2 / 2.5 提示词与案例库，530+ 个案例、20+ 套工业级模板与可复用 Skills，新增 2.5 同提示词对比专区，附完整提示词与生成记录，持续更新。
 
-Language: JavaScript | GitHub Stars: 36335 | Starred at: 2026-09-08T05:59:58Z
+Language: JavaScript | GitHub Stars: 36372 | Starred at: 2026-09-08T05:59:58Z
 
 Topics: agents, ai-image-generation, chatgpt, dsh-plugin, gpt-image-2, image-prompts, prompt-as-code, prompt-engineering, skills, workflow-automation
 
@@ -494,7 +494,7 @@ Topics: agents, ai-image-generation, chatgpt, dsh-plugin, gpt-image-2, image-pro
 
 f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
 
-Language: MDX | GitHub Stars: 179033 | Starred at: 2026-09-07T22:52:14Z
+Language: MDX | GitHub Stars: 179131 | Starred at: 2026-09-07T22:52:14Z
 
 Topics: ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts, claude, gemini, gpt, gpt-4, llm, machine-learning, nextjs, open-source, openai, prompt-engineering, prompts, prompts-chat, typescript
 
@@ -502,7 +502,7 @@ Topics: ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts, cla
 
 A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.
 
-Language: TypeScript | GitHub Stars: 9189 | Starred at: 2026-09-07T15:52:20Z
+Language: TypeScript | GitHub Stars: 9201 | Starred at: 2026-09-07T15:52:20Z
 
 Topics: cesium, data-science, duckdb, geolibre, geospatial, gis, mapbox, maplibre, maplibre-gl-js, tauri-app
 
@@ -510,13 +510,13 @@ Topics: cesium, data-science, duckdb, geolibre, geospatial, gis, mapbox, maplibr
 
 Take a photo of real objects, and paste them in Blender
 
-Language: JavaScript | GitHub Stars: 1497 | Starred at: 2026-09-07T15:44:28Z
+Language: JavaScript | GitHub Stars: 1500 | Starred at: 2026-09-07T15:44:28Z
 
 ## [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu)
 
 Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural networks, and math viz
 
-Language: TypeScript | GitHub Stars: 2811 | Starred at: 2026-09-06T16:43:24Z
+Language: TypeScript | GitHub Stars: 2820 | Starred at: 2026-09-06T16:43:24Z
 
 ## [TanShilongMario/clipshot](https://github.com/TanShilongMario/clipshot)
 
@@ -532,13 +532,13 @@ Language: HTML | GitHub Stars: 17 | Starred at: 2026-09-06T07:55:32Z
 
 Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.
 
-Language: HTML | GitHub Stars: 11281 | Starred at: 2026-09-06T07:45:37Z
+Language: HTML | GitHub Stars: 11284 | Starred at: 2026-09-06T07:45:37Z
 
 ## [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
-Language: TypeScript | GitHub Stars: 214404 | Starred at: 2026-09-06T07:10:44Z
+Language: TypeScript | GitHub Stars: 215484 | Starred at: 2026-09-06T07:10:44Z
 
 Topics: ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping
 
@@ -546,7 +546,7 @@ Topics: ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extract
 
 The full-stack Vue framework.
 
-Language: TypeScript | GitHub Stars: 61161 | Starred at: 2026-09-06T07:10:38Z
+Language: TypeScript | GitHub Stars: 61183 | Starred at: 2026-09-06T07:10:38Z
 
 Topics: csr, framework, full-stack, hacktoberfest, hybrid, node, nuxt, server-rendering, ssg, ssr, static-site-generator, universal, vue
 
@@ -554,7 +554,7 @@ Topics: csr, framework, full-stack, hacktoberfest, hybrid, node, nuxt, server-re
 
 🇨🇭 A React renderer for Three.js
 
-Language: TypeScript | GitHub Stars: 34076 | Starred at: 2026-09-06T07:10:31Z
+Language: TypeScript | GitHub Stars: 34103 | Starred at: 2026-09-06T07:10:31Z
 
 Topics: 3d, animation, fiber, react, renderer, threejs
 
@@ -562,7 +562,7 @@ Topics: 3d, animation, fiber, react, renderer, threejs
 
 WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com
 
-Language: Ruby | GitHub Stars: 9876 | Starred at: 2026-09-06T07:10:24Z
+Language: Ruby | GitHub Stars: 9877 | Starred at: 2026-09-06T07:10:24Z
 
 Topics: hacking-tool, scan, scanner, security, security-scanner, wordpress, wpscan, wpvulndb
 
@@ -570,7 +570,7 @@ Topics: hacking-tool, scan, scanner, security, security-scanner, wordpress, wpsc
 
 The web framework for content-driven websites.
 
-Language: TypeScript | GitHub Stars: 64392 | Starred at: 2026-09-06T07:09:49Z
+Language: TypeScript | GitHub Stars: 64428 | Starred at: 2026-09-06T07:09:49Z
 
 Topics: astro, blog, browser, components, hybrid, islands, node, server, static, static-site-generator, universal
 
@@ -586,7 +586,7 @@ Topics: composable-architecture, hacktoberfest, headless, headless-cms, headless
 
 Automated auditing, performance metrics, and best practices for the web.
 
-Language: JavaScript | GitHub Stars: 31260 | Starred at: 2026-09-06T07:09:19Z
+Language: JavaScript | GitHub Stars: 31276 | Starred at: 2026-09-06T07:09:19Z
 
 Topics: audit, best-practices, chrome-devtools, developer-tools, performance-analysis, performance-metrics, pwa, web
 
@@ -594,7 +594,7 @@ Topics: audit, best-practices, chrome-devtools, developer-tools, performance-ana
 
 Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
 
-Language: TypeScript | GitHub Stars: 12110 | Starred at: 2026-09-06T06:42:18Z
+Language: TypeScript | GitHub Stars: 12125 | Starred at: 2026-09-06T06:42:18Z
 
 Topics: ai-agent, ai-presentation, api, gamma, powerpoint-agent, powerpoint-ai, powerpoint-generation, presentation, presentation-agent
 
@@ -602,7 +602,7 @@ Topics: ai-agent, ai-presentation, api, gamma, powerpoint-agent, powerpoint-ai, 
 
 🎨 Open-source AI slide studio inside Codex: image-native decks, every slide a full visual canvas. ⚡ 10+ high-quality slides in ~4–5 minutes — Fast mode renders every page in parallel. 🔍 Watch the whole chain live: research → outline → style → render → edit → present → export PDF/PPTX. 🖥️ Browser-first · zero API keys · durable projects.
 
-Language: TypeScript | GitHub Stars: 1003 | Starred at: 2026-09-06T06:42:07Z
+Language: TypeScript | GitHub Stars: 1004 | Starred at: 2026-09-06T06:42:07Z
 
 Topics: agent-skills, ai-ppt, ai-presentation, ai-slides, codex, codex-plugin, coding-agents, deep-research, design-system, gamma-alternative, generative-ai, image-generation, mcp, nextjs, open-design, powerpoint, pptx, presentation-generator, slides, typescript
 
@@ -618,19 +618,19 @@ Topics: ai-powerpoint, ai-ppt, ai-to-ppt, aippt, document-to-ppt, editable-ppt, 
 
 AI PPT赛道终结者，史上最最最强 PPT Skill！！！  使用GPT生成豪华的图片格式PPT，然后转换为完全可编辑的PPTX文件。
 
-Language: Python | GitHub Stars: 2341 | Starred at: 2026-09-06T06:41:45Z
+Language: Python | GitHub Stars: 2346 | Starred at: 2026-09-06T06:41:45Z
 
 ## [icip-cas/PPTAgent](https://github.com/icip-cas/PPTAgent)
 
 An Agentic Framework for Reflective PowerPoint Generation
 
-Language: Python | GitHub Stars: 5293 | Starred at: 2026-09-06T06:41:34Z
+Language: Python | GitHub Stars: 5295 | Starred at: 2026-09-06T06:41:34Z
 
 Topics: agent, agentic-ai, llm, mcp, openclaw, presentation, slide
 
 ## [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)
 
-Language: TypeScript | GitHub Stars: 28126 | Starred at: 2026-09-06T06:41:16Z
+Language: TypeScript | GitHub Stars: 28164 | Starred at: 2026-09-06T06:41:16Z
 
 Topics: agent-skills, claude-skills, codex-skills, openclaw-skills
 
@@ -644,7 +644,7 @@ GitHub Stars: 49 | Starred at: 2026-09-06T06:41:01Z
 
 Create beautiful slides on the web using a coding agent's frontend skills
 
-Language: JavaScript | GitHub Stars: 33381 | Starred at: 2026-09-06T06:40:48Z
+Language: JavaScript | GitHub Stars: 33541 | Starred at: 2026-09-06T06:40:48Z
 
 Topics: ai-slides, anthropic, claude, claude-code, claude-skill, generative-ui, html, presentation, slides, vibe-coding
 
@@ -652,7 +652,7 @@ Topics: ai-slides, anthropic, claude, claude-code, claude-skill, generative-ui, 
 
 A CLI interface for Marp and Marpit based converters
 
-Language: TypeScript | GitHub Stars: 3957 | Starred at: 2026-09-06T06:40:28Z
+Language: TypeScript | GitHub Stars: 3960 | Starred at: 2026-09-06T06:40:28Z
 
 Topics: cli, deck, markdown, marp, marpit, presentation, slides
 
@@ -666,7 +666,7 @@ Language: Python | GitHub Stars: 18 | Starred at: 2026-09-06T06:39:44Z
 
 🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.
 
-Language: TypeScript | GitHub Stars: 7808 | Starred at: 2026-09-06T06:28:59Z
+Language: TypeScript | GitHub Stars: 7826 | Starred at: 2026-09-06T06:28:59Z
 
 Topics: 3d, 3d-models, awesome, awesome-list, blender, blender-addon, blender-extension, blender-python, blender-scripts, blender3d, gamedev, list
 
@@ -674,13 +674,13 @@ Topics: 3d, 3d-models, awesome, awesome-list, blender, blender-addon, blender-ex
 
 AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.
 
-Language: JavaScript | GitHub Stars: 7402 | Starred at: 2026-09-06T06:21:35Z
+Language: JavaScript | GitHub Stars: 7445 | Starred at: 2026-09-06T06:21:35Z
 
 ## [joeseesun/qiaomu-book-reader-legacy](https://github.com/joeseesun/qiaomu-book-reader-legacy)
 
 在 Obsidian 中阅读 EPUB、FB2 与 PDF，划线批注、就地问 AI、笔记回到原文 | Read EPUB/FB2/PDF in Obsidian: highlights, inline AI Q&A, and notes that link back to the source.
 
-Language: CSS | GitHub Stars: 242 | Starred at: 2026-09-05T20:31:29Z
+Language: CSS | GitHub Stars: 241 | Starred at: 2026-09-05T20:31:29Z
 
 Topics: ai-assistant, brat, chinese, ebook-reader, epub, fb2, obsidian, obsidian-plugin, pdf, reading-notes
 
@@ -688,7 +688,7 @@ Topics: ai-assistant, brat, chinese, ebook-reader, epub, fb2, obsidian, obsidian
 
 Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
 
-Language: TypeScript | GitHub Stars: 121166 | Starred at: 2026-09-05T20:09:27Z
+Language: TypeScript | GitHub Stars: 121412 | Starred at: 2026-09-05T20:09:27Z
 
 Topics: ai, ai-agents, ai-memory, anthropic, artificial-intelligence, chromadb, claude, claude-agent-sdk, claude-agents, claude-code, claude-code-plugin, claude-skills, embeddings, long-term-memory, mem0, memory-engine, openmemory, rag, sqlite, supermemory
 
@@ -696,7 +696,7 @@ Topics: ai, ai-agents, ai-memory, anthropic, artificial-intelligence, chromadb, 
 
 Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.
 
-Language: TypeScript | GitHub Stars: 11019 | Starred at: 2026-09-05T19:47:07Z
+Language: TypeScript | GitHub Stars: 11043 | Starred at: 2026-09-05T19:47:07Z
 
 Topics: design-tool, material-3-expressive, material-design, material3, nextjs, prompt, react, vibe-coding
 
@@ -704,15 +704,15 @@ Topics: design-tool, material-3-expressive, material-design, material3, nextjs, 
 
 Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
 
-Language: Python | GitHub Stars: 88301 | Starred at: 2026-09-05T19:41:47Z
+Language: Python | GitHub Stars: 88410 | Starred at: 2026-09-05T19:41:47Z
 
 Topics: ai, ai-agents, crawl4ai-cloud, crawler, data-extraction, llm, markdown, mcp, open-source, playwright, python, rag, scraper, web-crawler, web-crawling, web-scraping
 
 ## [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
 
-Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
-Language: HTML | GitHub Stars: 77085 | Starred at: 2026-09-03T03:05:14Z
+Language: HTML | GitHub Stars: 77928 | Starred at: 2026-09-03T03:05:14Z
 
 Topics: agent-skills, claude-code, codex, data-visualization, diagrams, drawio, mermaid, svg
 
@@ -720,13 +720,13 @@ Topics: agent-skills, claude-code, codex, data-visualization, diagrams, drawio, 
 
 AI 塔罗占卜 Agent Skill — 78 牌完整牌义、6 种牌阵、牌间关系理论体系、真随机抽牌脚本
 
-Language: Python | GitHub Stars: 519 | Starred at: 2026-08-25T06:28:14Z
+Language: Python | GitHub Stars: 522 | Starred at: 2026-08-25T06:28:14Z
 
 ## [xr843/Master-skill](https://github.com/xr843/Master-skill)
 
 Source-grounded Buddhist AI skills: master personas, plus reusable capability skills (quote tracing, citation resolution) and an MCP server — fidelity-tested against CBETA, SuttaCentral and BDRC.
 
-Language: Python | GitHub Stars: 610 | Starred at: 2026-08-25T06:28:04Z
+Language: Python | GitHub Stars: 611 | Starred at: 2026-08-25T06:28:04Z
 
 Topics: agent-skills, ai-persona, bdrc, buddhism, chinese-buddhism, claude-skills, digital-humanities, fojin, llm, mahamudra, mcp-server, model-context-protocol, rag, suttacentral, thai-forest-tradition, theravada, tibetan-buddhism
 
@@ -734,19 +734,19 @@ Topics: agent-skills, ai-persona, bdrc, buddhism, chinese-buddhism, claude-skill
 
 yinyuan-skills
 
-GitHub Stars: 665 | Starred at: 2026-08-25T06:27:55Z
+GitHub Stars: 667 | Starred at: 2026-08-25T06:27:55Z
 
 ## [jinchenma94/bazi-skill](https://github.com/jinchenma94/bazi-skill)
 
 四柱八字命理分析
 
-Language: Python | GitHub Stars: 4328 | Starred at: 2026-08-25T06:27:47Z
+Language: Python | GitHub Stars: 4339 | Starred at: 2026-08-25T06:27:47Z
 
 ## [FANzR-arch/Numerologist_skills](https://github.com/FANzR-arch/Numerologist_skills)
 
 🔮 An engineering framework to stop LLM hallucinations in Chinese astrology. / 给“赛博半仙”戴上紧箍咒：减少幻觉、固定排盘步骤的奇门遁甲与紫微斗数 AI skills。
 
-Language: Python | GitHub Stars: 2260 | Starred at: 2026-08-25T06:27:36Z
+Language: Python | GitHub Stars: 2268 | Starred at: 2026-08-25T06:27:36Z
 
 Topics: agent-skills, chinese-astrology, claude-code, codex, llm, qimen-dunjia, ziwei-doushu
 
@@ -754,13 +754,13 @@ Topics: agent-skills, chinese-astrology, claude-code, codex, llm, qimen-dunjia, 
 
 Open-Source Frontier Voice AI
 
-Language: Python | GitHub Stars: 57659 | Starred at: 2026-07-28T16:53:38Z
+Language: Python | GitHub Stars: 57674 | Starred at: 2026-07-28T16:53:38Z
 
 ## [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search)
 
 The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.
 
-Language: Python | GitHub Stars: 74168 | Starred at: 2026-07-10T19:31:19Z
+Language: Python | GitHub Stars: 74346 | Starred at: 2026-07-10T19:31:19Z
 
 Topics: ai, ai-agents, career, claude-code, cover-letter, cv, interview-preparation, job-application, job-hunting, job-search, latex, resume
 
@@ -768,13 +768,13 @@ Topics: ai, ai-agents, career, claude-code, cover-letter, cv, interview-preparat
 
 Turn complex codebases into clear, navigable architecture diagrams with Claude Code.
 
-Language: TypeScript | GitHub Stars: 3405 | Starred at: 2026-07-10T14:59:45Z
+Language: TypeScript | GitHub Stars: 3419 | Starred at: 2026-07-10T14:59:45Z
 
 Topics: ai, architecture, claude-code, claude-code-skill, cli, codebase-visualization, developer-tools, diagrams, documentation, mermaid
 
 ## [Hao0321/video-autopilot-kit](https://github.com/Hao0321/video-autopilot-kit)
 
-Fill-in-your-own-data framework for YouTube / short-form video automation: CapCut JSON + ffmpeg tooling + an onboarding questionnaire. Ships with zero private data.
+Retired — use Editkin: https://github.com/Hao0321/Editkin
 
 Language: Python | GitHub Stars: 2384 | Starred at: 2026-07-10T11:05:49Z
 
@@ -784,7 +784,7 @@ Topics: capcut, content-creation, creator-tools, ffmpeg, python, shorts, video-a
 
 Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 
-Language: Python | GitHub Stars: 155839 | Starred at: 2026-07-10T06:49:34Z
+Language: Python | GitHub Stars: 156335 | Starred at: 2026-07-10T06:49:34Z
 
 Topics: ai-agents, antigravity, ast, claude-code, code-analysis, code-search, codex, cursor, developer-tools, gemini, graphify, graphrag, knowledge-graph, leiden, llm, mcp, openclaw, rag, skills, tree-sitter
 
@@ -792,7 +792,7 @@ Topics: ai-agents, antigravity, ast, claude-code, code-analysis, code-search, co
 
 why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 
-Language: Go | GitHub Stars: 124210 | Starred at: 2026-07-10T06:49:22Z
+Language: Go | GitHub Stars: 124478 | Starred at: 2026-07-10T06:49:22Z
 
 Topics: ai, anthropic, caveman, claude, claude-code, llm, meme, prompt-engineering, skill, tokens
 
@@ -800,7 +800,7 @@ Topics: ai, anthropic, caveman, claude, claude-code, llm, meme, prompt-engineeri
 
 An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 
-Language: Python | GitHub Stars: 156908 | Starred at: 2026-07-10T06:48:53Z
+Language: Python | GitHub Stars: 157650 | Starred at: 2026-07-10T06:48:53Z
 
 Topics: ai-skills, antigravity, claude, claude-code, codex, command-line, copilot, cursor-ai, html5, kiro, landing-page, mobile-ui, qoder, react, tailwindcss, trae, ui-design, uikit, windsurf-ai
 
@@ -808,7 +808,7 @@ Topics: ai-skills, antigravity, claude, claude-code, codex, command-line, copilo
 
 Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 
-Language: TypeScript | GitHub Stars: 143186 | Starred at: 2026-07-10T06:48:41Z
+Language: TypeScript | GitHub Stars: 143286 | Starred at: 2026-07-10T06:48:41Z
 
 Topics: agent-skills, ai-agents, claude-code, code-review, codex
 
@@ -816,13 +816,13 @@ Topics: agent-skills, ai-agents, claude-code, code-review, codex
 
 Skills for Real Engineers. Straight from my .agents directory.
 
-Language: Shell | GitHub Stars: 337088 | Starred at: 2026-07-10T06:47:47Z
+Language: Shell | GitHub Stars: 337942 | Starred at: 2026-07-10T06:47:47Z
 
 ## [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
-Language: JavaScript | GitHub Stars: 314449 | Starred at: 2026-07-10T06:47:34Z
+Language: JavaScript | GitHub Stars: 315352 | Starred at: 2026-07-10T06:47:34Z
 
 Topics: ai-agents, anthropic, claude, claude-code, developer-tools, llm, mcp, productivity
 
@@ -830,7 +830,7 @@ Topics: ai-agents, anthropic, claude, claude-code, developer-tools, llm, mcp, pr
 
 归藏的材质插画 skill：生成带字解释图、图表美化和参考辅助配图。
 
-GitHub Stars: 1283 | Starred at: 2026-07-09T03:58:38Z
+GitHub Stars: 1284 | Starred at: 2026-07-09T03:58:38Z
 
 Topics: agent, chart-visualization, chinese, claude-code, codex, data-visualization, explainer, illustration, image-generation, material-illustration, skill, social-media
 
@@ -838,7 +838,7 @@ Topics: agent, chart-visualization, chinese, claude-code, codex, data-visualizat
 
 An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.
 
-Language: JavaScript | GitHub Stars: 11434 | Starred at: 2026-07-08T21:04:35Z
+Language: JavaScript | GitHub Stars: 11461 | Starred at: 2026-07-08T21:04:35Z
 
 Topics: agent-skill, ai-agent, ai-ppt, claude, claude-code, dashial, html-presentation, ppt, pptx, presentation, presentation-generator, skill, slide-generator, slides
 
@@ -846,13 +846,13 @@ Topics: agent-skill, ai-agent, ai-ppt, claude, claude-code, dashial, html-presen
 
 A skill that turn any brand into a scrollable 3D world landing page
 
-Language: JavaScript | GitHub Stars: 11236 | Starred at: 2026-07-08T08:18:54Z
+Language: JavaScript | GitHub Stars: 11343 | Starred at: 2026-07-08T08:18:54Z
 
 ## [stablyai/orca](https://github.com/stablyai/orca)
 
 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
-Language: TypeScript | GitHub Stars: 149276 | Starred at: 2026-07-07T20:13:43Z
+Language: TypeScript | GitHub Stars: 151838 | Starred at: 2026-07-07T20:13:43Z
 
 Topics: agent-ide, ai-agents, automation, bot, claude-code, codex, ghostty, grok-bot, hermes-agent, mobile-app, muse, openclaw, opencode, orchestration, pi, runtime, swarm, terminal, worktrees, yc-backed
 
@@ -860,7 +860,7 @@ Topics: agent-ide, ai-agents, automation, bot, claude-code, codex, ghostty, grok
 
 World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
 
-Language: Python | GitHub Stars: 84898 | Starred at: 2026-07-07T20:13:04Z
+Language: Python | GitHub Stars: 85125 | Starred at: 2026-07-07T20:13:04Z
 
 Topics: agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg, flux, image-generation, open-source, openai, python, remotion, stable-diffusion, text-to-speech, text-to-video, video-generation, video-production
 
@@ -868,7 +868,7 @@ Topics: agent, agentic-ai, ai, claude, copilot, cursor, elevenlabs, ffmpeg, flux
 
 Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
 
-Language: C | GitHub Stars: 49449 | Starred at: 2026-07-07T20:12:47Z
+Language: C | GitHub Stars: 49527 | Starred at: 2026-07-07T20:12:47Z
 
 Topics: aider, ast, claude-code, code-analysis, code-intelligence, codex, cursor, cypher, developer-tools, gemini-cli, graph-visualization, kilocode, knowledge-graph, mcp, mcp-server, model-context-protocol, opencode, sqlite, tree-sitter, windsurf
 
@@ -876,7 +876,7 @@ Topics: aider, ast, claude-code, code-analysis, code-intelligence, codex, cursor
 
 A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 
-GitHub Stars: 130221 | Starred at: 2026-07-07T20:05:59Z
+GitHub Stars: 131386 | Starred at: 2026-07-07T20:05:59Z
 
 Topics: awesome-list, design-md, design-system, design-tokens, figma, landing-page, vibe-coding, vibe-design, vibecoding
 
@@ -884,13 +884,13 @@ Topics: awesome-list, design-md, design-system, design-tokens, figma, landing-pa
 
 Convert any official website to design.md document
 
-Language: JavaScript | GitHub Stars: 450 | Starred at: 2026-07-04T18:54:00Z
+Language: JavaScript | GitHub Stars: 448 | Starred at: 2026-07-04T18:54:00Z
 
 ## [emilkowalski/skills](https://github.com/emilkowalski/skills)
 
 Skills for Designers and Engineers.
 
-Language: Markdown | GitHub Stars: 61859 | Starred at: 2026-07-04T02:19:55Z
+Language: Markdown | GitHub Stars: 62213 | Starred at: 2026-07-04T02:19:55Z
 
 Topics: agent-skills, animation, claude-code, codex, cursor, design-engineering
 
@@ -906,7 +906,7 @@ Topics: agents, memory
 
 Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.
 
-Language: Shell | GitHub Stars: 4936 | Starred at: 2026-07-02T22:05:24Z
+Language: Shell | GitHub Stars: 4939 | Starred at: 2026-07-02T22:05:24Z
 
 Topics: agent-skill, ai-agents, claude-code, codex, decision-making, deliberation, gemini-cli, llm-routing, multi-agent-systems, multi-llm, open-source, opencode, prompt-engineering, structured-debate
 
@@ -914,7 +914,7 @@ Topics: agent-skill, ai-agents, claude-code, codex, decision-making, deliberatio
 
 YAO = Yielding AI Outcomes. A rigorous engineering, evaluation, governance, and portability system for reusable agent skills.
 
-Language: Python | GitHub Stars: 2743 | Starred at: 2026-07-02T14:53:20Z
+Language: Python | GitHub Stars: 2744 | Starred at: 2026-07-02T14:53:20Z
 
 Topics: agent-skills, ai-agents, evaluation, governance, meta-skill, portability, skill-engineering, workflow-automation
 
@@ -922,7 +922,7 @@ Topics: agent-skills, ai-agents, evaluation, governance, meta-skill, portability
 
 Make a Castles EZ100PU smart-card reader work on Apple Silicon macOS (incl. Taiwan 自然人憑證 / HiPKI). Prebuilt arm64 driver + one-command installer.
 
-Language: Shell | GitHub Stars: 92 | Starred at: 2026-07-01T12:51:39Z
+Language: Shell | GitHub Stars: 93 | Starred at: 2026-07-01T12:51:39Z
 
 ## [DavidBB-L/cinema-manager](https://github.com/DavidBB-L/cinema-manager)
 
@@ -934,13 +934,13 @@ Language: Python | GitHub Stars: 276 | Starred at: 2026-06-30T18:13:50Z
 
 A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 
-Language: JavaScript | GitHub Stars: 81135 | Starred at: 2026-06-29T19:34:23Z
+Language: JavaScript | GitHub Stars: 81684 | Starred at: 2026-06-29T19:34:23Z
 
 ## [Hao0321/claude-skill-social-post](https://github.com/Hao0321/claude-skill-social-post)
 
 A Claude Code skill by Hao (駱君昊) that learns your Facebook voice and auto-posts to FB / IG / Threads / X with a 14-day content calendar. Mega-viral validated: 80K reach / 448 likes / 500 comments on first post. Includes Day 2 flop postmortem.
 
-Language: JavaScript | GitHub Stars: 915 | Starred at: 2026-06-26T19:52:55Z
+Language: JavaScript | GitHub Stars: 917 | Starred at: 2026-06-26T19:52:55Z
 
 Topics: ai-agent, aigc, anthropic, chrome-mcp, claude-code, claude-skill, content-calendar, facebook-automation, instagram, social-media, taiwan, threads, twitter, viral-content
 
@@ -948,7 +948,7 @@ Topics: ai-agent, aigc, anthropic, chrome-mcp, claude-code, claude-skill, conten
 
 Clone any website with one command using AI coding agents
 
-Language: TypeScript | GitHub Stars: 40198 | Starred at: 2026-06-25T13:45:06Z
+Language: TypeScript | GitHub Stars: 40358 | Starred at: 2026-06-25T13:45:06Z
 
 Topics: ai, ai-agents, ai-tools, automation, boilerplate, claude, claude-code, clone, developer-tools, nextjs, react, reverse-engineering, shadcn-ui, skills, tailwindcss, template, typescript, web-scraping, website-clone
 
@@ -966,19 +966,19 @@ Language: Shell | GitHub Stars: 7 | Starred at: 2026-06-24T18:58:56Z
 
 小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫
 
-Language: Python | GitHub Stars: 72043 | Starred at: 2026-06-24T18:53:44Z
+Language: Python | GitHub Stars: 72096 | Starred at: 2026-06-24T18:53:44Z
 
 ## [Agentchengfeng/chengfeng-videocut-skills](https://github.com/Agentchengfeng/chengfeng-videocut-skills)
 
 用 Claude Code Skills 做的视频剪辑 Agent
 
-Language: JavaScript | GitHub Stars: 3290 | Starred at: 2026-06-24T18:47:33Z
+Language: JavaScript | GitHub Stars: 3292 | Starred at: 2026-06-24T18:47:33Z
 
 ## [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 
 Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 
-Language: Shell | GitHub Stars: 55582 | Starred at: 2026-06-24T18:43:28Z
+Language: Shell | GitHub Stars: 55876 | Starred at: 2026-06-24T18:43:28Z
 
 Topics: agents, agentskills, bases, chatgpt, claude, claude-code, claude-skills, cli, codex, defuddle, grok-bot, hermes, jsoncanvas, knap, markdown, md, obsidian, openclaw, opencode, skills
 
@@ -986,7 +986,7 @@ Topics: agents, agentskills, bases, chatgpt, claude, claude-code, claude-skills,
 
 Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
-Language: TypeScript | GitHub Stars: 91393 | Starred at: 2026-06-24T17:31:42Z
+Language: TypeScript | GitHub Stars: 91422 | Starred at: 2026-06-24T17:31:42Z
 
 Topics: agent, ai, dashboard, gemini-cli-extension, geopolitics, mcp, mcp-server, monitoring, news, opensource, osint, palantir, situation
 
@@ -994,7 +994,7 @@ Topics: agent, ai, dashboard, gemini-cli-extension, geopolitics, mcp, mcp-server
 
 Codex 橙皮书：从安装到实战案例的全链路 Codex 使用指南（非官方开源，含可下载 PDF）
 
-Language: HTML | GitHub Stars: 3628 | Starred at: 2026-06-23T16:22:53Z
+Language: HTML | GitHub Stars: 3626 | Starred at: 2026-06-23T16:22:53Z
 
 ## [maylogger/AGI](https://github.com/maylogger/AGI)
 
@@ -1006,7 +1006,7 @@ Language: Python | GitHub Stars: 12 | Starred at: 2026-06-22T04:58:53Z
 
 Google Cloud Knowledge Catalog Tools and Samples
 
-Language: TypeScript | GitHub Stars: 9774 | Starred at: 2026-06-21T21:50:09Z
+Language: TypeScript | GitHub Stars: 9780 | Starred at: 2026-06-21T21:50:09Z
 
 ## [binghe1980/AI-Canvas](https://github.com/binghe1980/AI-Canvas)
 
@@ -1020,19 +1020,19 @@ Language: TypeScript | GitHub Stars: 235 | Starred at: 2026-06-21T15:19:15Z
 
 ## [zhongerxin/Cowart](https://github.com/zhongerxin/Cowart)
 
-Language: JavaScript | GitHub Stars: 6087 | Starred at: 2026-06-21T05:28:52Z
+Language: JavaScript | GitHub Stars: 6089 | Starred at: 2026-06-21T05:28:52Z
 
 ## [b-nnett/codex-plusplus](https://github.com/b-nnett/codex-plusplus)
 
 Codex++ tweak system for the Codex desktop app
 
-Language: JavaScript | GitHub Stars: 3771 | Starred at: 2026-06-20T17:47:20Z
+Language: JavaScript | GitHub Stars: 3773 | Starred at: 2026-06-20T17:47:20Z
 
 ## [mcncarl/agent-memory-vault](https://github.com/mcncarl/agent-memory-vault)
 
 Markdown-first shared memory vault for Claude Code and Codex with SQLite, Zvec, Git, closeout, and audit
 
-Language: Python | GitHub Stars: 367 | Starred at: 2026-06-20T14:12:12Z
+Language: Python | GitHub Stars: 370 | Starred at: 2026-06-20T14:12:12Z
 
 Topics: agent-memory, claude-code, codex, obsidian, sqlite, vector-search
 
@@ -1040,13 +1040,13 @@ Topics: agent-memory, claude-code, codex, obsidian, sqlite, vector-search
 
 Twitter Trend Radar
 
-Language: HTML | GitHub Stars: 238 | Starred at: 2026-06-18T18:05:30Z
+Language: HTML | GitHub Stars: 239 | Starred at: 2026-06-18T18:05:30Z
 
 ## [lokikill123/codex-token-skills](https://github.com/lokikill123/codex-token-skills)
 
 ⚡ Cut 60-80% token cost for DeepSeek V4 Pro on Codex CLI. token-saver + memory skills with prefix-cache optimization.
 
-GitHub Stars: 117 | Starred at: 2026-06-18T13:17:10Z
+GitHub Stars: 118 | Starred at: 2026-06-18T13:17:10Z
 
 Topics: ai-coding, cache-optimization, codex, codex-cli, codex-skill, deepseek, llm, token-optimization
 
@@ -1060,7 +1060,7 @@ Language: TypeScript | GitHub Stars: 25 | Starred at: 2026-06-17T18:09:51Z
 
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 
-Language: JavaScript | GitHub Stars: 202871 | Starred at: 2026-06-17T17:45:03Z
+Language: JavaScript | GitHub Stars: 203696 | Starred at: 2026-06-17T17:45:03Z
 
 Topics: agent-skills, ai-agents, claude, claude-code, claude-code-plugin, cursor-rules, developer-tools, llm, prompt-engineering, yagni
 
@@ -1068,7 +1068,7 @@ Topics: agent-skills, ai-agents, claude, claude-code, claude-code-plugin, cursor
 
 Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process.
 
-Language: Python | GitHub Stars: 50753 | Starred at: 2026-06-17T07:25:57Z
+Language: Python | GitHub Stars: 50787 | Starred at: 2026-06-17T07:25:57Z
 
 Topics: algorithmic-trading, auto-quant, deep-learning, finance, fintech, investment, machine-learning, paper, platform, python, quant, quant-dataset, quant-models, quantitative-finance, quantitative-trading, research, research-paper, stock-data
 
@@ -1076,7 +1076,7 @@ Topics: algorithmic-trading, auto-quant, deep-learning, finance, fintech, invest
 
 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 
-Language: Python | GitHub Stars: 146505 | Starred at: 2026-06-17T07:25:36Z
+Language: Python | GitHub Stars: 146637 | Starred at: 2026-06-17T07:25:36Z
 
 Topics: agents, llms, python, rag
 
@@ -1084,7 +1084,7 @@ Topics: agents, llms, python, rag
 
 18 Lessons to Get Started Building AI Agents
 
-Language: Jupyter Notebook | GitHub Stars: 81393 | Starred at: 2026-06-17T07:25:26Z
+Language: Jupyter Notebook | GitHub Stars: 81568 | Starred at: 2026-06-17T07:25:26Z
 
 Topics: agentic-ai, agentic-framework, agentic-rag, ai-agents, ai-agents-framework, autogen, foundry, foundry-local, generative-ai, microsoft-foundry, semantic-kernel
 
@@ -1092,13 +1092,13 @@ Topics: agentic-ai, agentic-framework, agentic-rag, ai-agents, ai-agents-framewo
 
 AI agents running research on single-GPU nanochat training automatically
 
-Language: Python | GitHub Stars: 100891 | Starred at: 2026-06-17T07:25:07Z
+Language: Python | GitHub Stars: 100961 | Starred at: 2026-06-17T07:25:07Z
 
 ## [openclaw/openclaw](https://github.com/openclaw/openclaw)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
-Language: TypeScript | GitHub Stars: 395525 | Starred at: 2026-06-17T07:24:57Z
+Language: TypeScript | GitHub Stars: 395586 | Starred at: 2026-06-17T07:24:57Z
 
 Topics: ai, assistant, crustacean, molty, openclaw, own-your-data, personal
 
@@ -1106,7 +1106,7 @@ Topics: ai, assistant, crustacean, molty, openclaw, own-your-data, personal
 
 The best-benchmarked open-source AI memory system. And it's free.
 
-Language: Python | GitHub Stars: 60782 | Starred at: 2026-06-17T07:24:47Z
+Language: Python | GitHub Stars: 60800 | Starred at: 2026-06-17T07:24:47Z
 
 Topics: ai, chromadb, llm, mcp, memory, python
 
@@ -1114,19 +1114,19 @@ Topics: ai, chromadb, llm, mcp, memory, python
 
 A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
 
-GitHub Stars: 237797 | Starred at: 2026-06-17T07:24:39Z
+GitHub Stars: 238082 | Starred at: 2026-06-17T07:24:39Z
 
 ## [OpenBMB/PilotDeck](https://github.com/OpenBMB/PilotDeck)
 
 Task-oriented AI Agent productivity platform
 
-Language: TypeScript | GitHub Stars: 5052 | Starred at: 2026-06-17T07:24:30Z
+Language: TypeScript | GitHub Stars: 5055 | Starred at: 2026-06-17T07:24:30Z
 
 ## [nevertoday/350-layout-compositions](https://github.com/nevertoday/350-layout-compositions)
 
 350 layout composition references across visual principles, editorial design, typography, grids, web UI, film, Chinese art, and presentations.
 
-Language: JavaScript | GitHub Stars: 915 | Starred at: 2026-06-17T05:19:34Z
+Language: JavaScript | GitHub Stars: 919 | Starred at: 2026-06-17T05:19:34Z
 
 Topics: composition, design, design-resources, editorial-design, graphic-design, layout, presentation-design, typography, ui-design, visual-design, web-design
 
@@ -1134,13 +1134,13 @@ Topics: composition, design, design-resources, editorial-design, graphic-design,
 
 TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
 
-Language: Python | GitHub Stars: 35917 | Starred at: 2026-06-16T18:45:07Z
+Language: Python | GitHub Stars: 35945 | Starred at: 2026-06-16T18:45:07Z
 
 ## [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope)
 
 Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.
 
-Language: Haskell | GitHub Stars: 2160 | Starred at: 2026-06-16T18:33:42Z
+Language: Haskell | GitHub Stars: 2162 | Starred at: 2026-06-16T18:33:42Z
 
 Topics: haskell, logs, metrics, monitoring, observability, opentelemetry, s3, self-hosted, timescaledb, tracing
 
@@ -1148,7 +1148,7 @@ Topics: haskell, logs, metrics, monitoring, observability, opentelemetry, s3, se
 
 The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
 
-Language: TypeScript | GitHub Stars: 39593 | Starred at: 2026-06-16T18:20:12Z
+Language: TypeScript | GitHub Stars: 39595 | Starred at: 2026-06-16T18:20:12Z
 
 Topics: agent, agent-tars, browser-use, computer-use, cowork, gui-agent, gui-operator, mcp, mcp-server, multimodal, tars, ui-tars, vision, vlm
 
@@ -1156,7 +1156,7 @@ Topics: agent, agent-tars, browser-use, computer-use, cowork, gui-agent, gui-ope
 
 The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 
-Language: TypeScript | GitHub Stars: 110579 | Starred at: 2026-06-16T17:33:45Z
+Language: TypeScript | GitHub Stars: 110770 | Starred at: 2026-06-16T17:33:45Z
 
 Topics: agent-skills, ai-design, byok, claude-code-for-design, claude-design, codex-design, cursor-design, deepseek, deepseek-harness, design-systems, desktop-app, desktop-apps, dsh, dsh-plugin, figma-alternative, hermes-agent, local-first, prototyping, ui-generator, vibe-coding
 
@@ -1164,13 +1164,13 @@ Topics: agent-skills, ai-design, byok, claude-code-for-design, claude-design, co
 
 A lightweight gallery of mathematical curve based loading animations with modal previews, formulas, and copyable code snippets.
 
-Language: JavaScript | GitHub Stars: 2084 | Starred at: 2026-06-16T17:15:43Z
+Language: JavaScript | GitHub Stars: 2085 | Starred at: 2026-06-16T17:15:43Z
 
 ## [anthropics/skills](https://github.com/anthropics/skills)
 
 Public repository for Agent Skills
 
-Language: Python | GitHub Stars: 203202 | Starred at: 2026-06-16T07:18:42Z
+Language: Python | GitHub Stars: 203672 | Starred at: 2026-06-16T07:18:42Z
 
 Topics: agent-skills
 
@@ -1186,25 +1186,25 @@ Topics: agentic-ai, agentic-workflow, ai-agents, course, system-design, tutorial
 
 My Codex Skills
 
-Language: Shell | GitHub Stars: 4047 | Starred at: 2026-06-16T07:04:14Z
+Language: Shell | GitHub Stars: 4050 | Starred at: 2026-06-16T07:04:14Z
 
 ## [openai/skills](https://github.com/openai/skills)
 
 Skills Catalog for Codex
 
-Language: Python | GitHub Stars: 29259 | Starred at: 2026-06-16T07:03:34Z
+Language: Python | GitHub Stars: 29284 | Starred at: 2026-06-16T07:03:34Z
 
 ## [Salomondiei08/oh-my-hermes](https://github.com/Salomondiei08/oh-my-hermes)
 
 An opinionated workflow layer for building, shipping, and operating apps with Hermes Agent
 
-Language: Shell | GitHub Stars: 888 | Starred at: 2026-06-16T07:01:57Z
+Language: Shell | GitHub Stars: 895 | Starred at: 2026-06-16T07:01:57Z
 
 ## [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)
 
 Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
 
-Language: Python | GitHub Stars: 81190 | Starred at: 2026-06-16T06:57:58Z
+Language: Python | GitHub Stars: 81242 | Starred at: 2026-06-16T06:57:58Z
 
 Topics: agent, agent-development, ai-agent, claude, claude-code, educational, llm, python, teaching, tutorial
 
@@ -1212,7 +1212,7 @@ Topics: agent, agent-development, ai-agent, claude, claude-code, educational, ll
 
 Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
 
-Language: Python | GitHub Stars: 3842 | Starred at: 2026-06-16T06:54:14Z
+Language: Python | GitHub Stars: 3845 | Starred at: 2026-06-16T06:54:14Z
 
 Topics: agent-memory, agent-skills, brain, claude-code, claude-skills, codex, karpathy, knowledge-base, knowledge-graph, llm-tools, llm-wiki, mcp, memory, obsidian, obsidian-brain, pkm, second-brain, wiki
 
@@ -1226,7 +1226,7 @@ GitHub Stars: 242 | Starred at: 2026-06-16T06:53:38Z
 
 Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
 
-Language: Python | GitHub Stars: 19693 | Starred at: 2026-06-16T06:52:16Z
+Language: Python | GitHub Stars: 19711 | Starred at: 2026-06-16T06:52:16Z
 
 Topics: agent, ai-agents, hermes, hermes-agent, nous-research
 
@@ -1234,7 +1234,7 @@ Topics: agent, ai-agents, hermes, hermes-agent, nous-research
 
 Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
 
-GitHub Stars: 6102 | Starred at: 2026-06-16T06:52:14Z
+GitHub Stars: 6105 | Starred at: 2026-06-16T06:52:14Z
 
 Topics: agent-skills, ai-agents, ai-tools, awesome, awesome-list, hermes-agent, mcp, memory, nous-research, skills
 
@@ -1250,7 +1250,7 @@ Language: Python | GitHub Stars: 54 | Starred at: 2026-06-16T06:52:10Z
 
 Hivemind turns your traces into reusable skills across agents
 
-Language: TypeScript | GitHub Stars: 1664 | Starred at: 2026-06-16T06:49:42Z
+Language: TypeScript | GitHub Stars: 1665 | Starred at: 2026-06-16T06:49:42Z
 
 Topics: ai, ai-agents, ai-memory, anthropic, artificial-intelligence, claude, claude-agent-sdk, claude-agents, claude-code-plugin, claude-skills, codex, embeddings, long-term-memory, memory-engine, openclaw, openclaw-skills, postgres, rag
 
@@ -1258,7 +1258,7 @@ Topics: ai, ai-agents, ai-memory, anthropic, artificial-intelligence, claude, cl
 
 An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.
 
-Language: JavaScript | GitHub Stars: 28587 | Starred at: 2026-06-16T06:47:33Z
+Language: JavaScript | GitHub Stars: 28597 | Starred at: 2026-06-16T06:47:33Z
 
 Topics: ai, cursor, cursor-ai, cursorai, lovable, lovable-dev, roocode, task-manager, tasks, tasks-list, windsurf, windsurf-ai
 
@@ -1266,7 +1266,7 @@ Topics: ai, cursor, cursor-ai, cursorai, lovable, lovable-dev, roocode, task-man
 
 A collection of MCP servers.
 
-GitHub Stars: 98708 | Starred at: 2026-06-16T06:47:21Z
+GitHub Stars: 98752 | Starred at: 2026-06-16T06:47:21Z
 
 Topics: ai, mcp
 
@@ -1274,7 +1274,7 @@ Topics: ai, mcp
 
 Browser Use: open source browser agent infrastructure
 
-Language: Python | GitHub Stars: 122505 | Starred at: 2026-06-16T06:47:11Z
+Language: Python | GitHub Stars: 122608 | Starred at: 2026-06-16T06:47:11Z
 
 Topics: ai-agents, ai-tools, browser-agent, browser-automation, browser-use, cdp, cloud-browser, computer-use, headless-browser, llm, mcp, playwright, python, remote-browser, stealth-browser, web-automation, web-scraping
 
@@ -1282,7 +1282,7 @@ Topics: ai-agents, ai-tools, browser-agent, browser-automation, browser-use, cdp
 
 Build resilient agents.
 
-Language: Python | GitHub Stars: 45672 | Starred at: 2026-06-16T06:47:06Z
+Language: Python | GitHub Stars: 45731 | Starred at: 2026-06-16T06:47:06Z
 
 Topics: agents, ai, ai-agents, chatgpt, deepagents, enterprise, framework, gemini, generative-ai, langchain, langgraph, llm, multiagent, open-source, openai, pydantic, python, rag
 
@@ -1290,7 +1290,7 @@ Topics: agents, ai, ai-agents, chatgpt, deepagents, enterprise, framework, gemin
 
 Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 
-Language: TypeScript | GitHub Stars: 212768 | Starred at: 2026-06-16T06:47:04Z
+Language: TypeScript | GitHub Stars: 212897 | Starred at: 2026-06-16T06:47:04Z
 
 Topics: ai, apis, automation, cli, data-flow, development, integration-framework, integrations, ipaas, low-code, low-code-platform, mcp, mcp-client, mcp-server, n8n, no-code, self-hosted, typescript, workflow, workflow-automation
 
@@ -1306,7 +1306,7 @@ Topics: anthropic, chatgpt, claude-3, cli, command-line, gemini, gpt-3, gpt-35-t
 
 Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 
-Language: Python | GitHub Stars: 61412 | Starred at: 2026-06-16T06:46:59Z
+Language: Python | GitHub Stars: 61450 | Starred at: 2026-06-16T06:46:59Z
 
 Topics: agents, ai, ai-agents, aiagentframework, llms
 
@@ -1314,7 +1314,7 @@ Topics: agents, ai, ai-agents, aiagentframework, llms
 
 The agent that grows with you
 
-Language: Python | GitHub Stars: 267510 | Starred at: 2026-06-16T06:46:58Z
+Language: Python | GitHub Stars: 267821 | Starred at: 2026-06-16T06:46:58Z
 
 Topics: ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex, hermes, hermes-agent, llm, nous-research, openai
 
@@ -1322,7 +1322,7 @@ Topics: ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, codex,
 
 🙌 OpenHands: AI-Driven Development
 
-Language: TypeScript | GitHub Stars: 94693 | Starred at: 2026-06-16T06:46:56Z
+Language: TypeScript | GitHub Stars: 94771 | Starred at: 2026-06-16T06:46:56Z
 
 Topics: agent, artificial-intelligence, chatgpt, claude-ai, cli, developer-tools, gpt, llm, openai
 
@@ -1330,7 +1330,7 @@ Topics: agent, artificial-intelligence, chatgpt, claude-ai, cli, developer-tools
 
 Memory that AI Agents Love!
 
-Language: Python | GitHub Stars: 2428 | Starred at: 2026-06-15T18:12:25Z
+Language: Python | GitHub Stars: 2429 | Starred at: 2026-06-15T18:12:25Z
 
 Topics: agent-memory, ai-agents, ai-memory, ai-memory-system, hermes-agent, long-term-memory, memanto, memory, memory-management, moorcheh, multi-agent, semantic-memory, stateful-ai
 
@@ -1338,7 +1338,7 @@ Topics: agent-memory, ai-agents, ai-memory, ai-memory-system, hermes-agent, long
 
 Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 
-Language: TypeScript | GitHub Stars: 95094 | Starred at: 2026-06-15T18:08:34Z
+Language: TypeScript | GitHub Stars: 95210 | Starred at: 2026-06-15T18:08:34Z
 
 Topics: antigravity-skills, business-knowledge, claude-code, claude-skills, codebase-analysis, codex, codex-skills, developer-tools-ai-agent, gemini-cli-skills, karpathy-llm-wiki, knowledge-base, knowledge-graph, memory, opencode-skills, pi-agent, understandcode, vibe-coding
 
@@ -1346,7 +1346,7 @@ Topics: antigravity-skills, business-knowledge, claude-code, claude-skills, code
 
 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
 
-Language: Python | GitHub Stars: 15502 | Starred at: 2026-06-13T13:51:56Z
+Language: Python | GitHub Stars: 15607 | Starred at: 2026-06-13T13:51:56Z
 
 Topics: aggregator, feishu-bot, llm, mcp, news, openclaw, python, webhook
 
@@ -1354,7 +1354,7 @@ Topics: aggregator, feishu-bot, llm, mcp, news, openclaw, python, webhook
 
 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
-Language: Python | GitHub Stars: 116446 | Starred at: 2026-06-13T13:39:45Z
+Language: Python | GitHub Stars: 116732 | Starred at: 2026-06-13T13:39:45Z
 
 Topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code, cli, cursor, free-api, llm-tools, mcp, python, reddit-scraper, twitter-scraper, web-scraper, xiaohongshu, youtube-transcript
 
@@ -1376,7 +1376,7 @@ Topics: creative-coding, dataflow, generative-art, node-editor, touchdesigner, t
 
 GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing
 
-Language: Python | GitHub Stars: 6237 | Starred at: 2026-06-10T17:01:32Z
+Language: Python | GitHub Stars: 6253 | Starred at: 2026-06-10T17:01:32Z
 
 Topics: agent-skills, ai-image-prompts, claude-code-skill, cli, codex-skill, gpt-image, gpt-image-2, gpt-image-2-prompts, image-editing, image-generation, image-prompt, openai, prompt-library, prompt-templates, research-figures, text-to-image
 
@@ -1388,7 +1388,7 @@ Language: Python | GitHub Stars: 905 | Starred at: 2026-06-10T16:51:09Z
 
 A modular Codex Skill for directing and expanding detailed AI female portrait prompts.
 
-GitHub Stars: 1803 | Starred at: 2026-06-09T19:02:54Z
+GitHub Stars: 1806 | Starred at: 2026-06-09T19:02:54Z
 
 Topics: ai-image-generation, codex, codex-skill, open-source, prompt-engineering
 
@@ -1396,7 +1396,7 @@ Topics: ai-image-generation, codex, codex-skill, open-source, prompt-engineering
 
 "ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)"
 
-Language: Python | GitHub Stars: 13079 | Starred at: 2026-06-09T16:06:22Z
+Language: Python | GitHub Stars: 13093 | Starred at: 2026-06-09T16:06:22Z
 
 Topics: agentic-aigc, video-generation
 
@@ -1410,7 +1410,7 @@ Language: Python | GitHub Stars: 674 | Starred at: 2026-06-08T16:56:25Z
 
 Connect your agents to 1,600+ APIs.
 
-Language: TypeScript | GitHub Stars: 13361 | Starred at: 2026-06-08T16:32:02Z
+Language: TypeScript | GitHub Stars: 13370 | Starred at: 2026-06-08T16:32:02Z
 
 Topics: access-token, agent-tool, agent-tooling, agent-tools, agents, api, api-client, api-integrations, integrations, oauth, oauth2, product-integration, refresh-token, tool-calling, tool-calling-agent, tool-calling-llm, tool-calls
 
@@ -1418,7 +1418,7 @@ Topics: access-token, agent-tool, agent-tooling, agent-tools, agents, api, api-c
 
 Production-grade engineering skills for AI coding agents.
 
-Language: JavaScript | GitHub Stars: 121830 | Starred at: 2026-06-08T16:31:39Z
+Language: JavaScript | GitHub Stars: 122158 | Starred at: 2026-06-08T16:31:39Z
 
 Topics: agent-skills, antigravity, claude-code, codex, cursor, skills
 
@@ -1426,7 +1426,7 @@ Topics: agent-skills, antigravity, claude-code, codex, cursor, skills
 
 Build and deploy AI Agents on Cloudflare 
 
-Language: TypeScript | GitHub Stars: 6205 | Starred at: 2026-06-08T16:31:08Z
+Language: TypeScript | GitHub Stars: 6209 | Starred at: 2026-06-08T16:31:08Z
 
 Topics: agents, ai, cloudflare, durable-objects, workflows
 
@@ -1434,13 +1434,13 @@ Topics: agents, ai, cloudflare, durable-objects, workflows
 
 A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 
-Language: Shell | GitHub Stars: 172542 | Starred at: 2026-06-08T09:19:33Z
+Language: Shell | GitHub Stars: 172802 | Starred at: 2026-06-08T09:19:33Z
 
 ## [NarratorAI-Studio/narrator-ai-cli-skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill)
 
 AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用
 
-GitHub Stars: 3370 | Starred at: 2026-06-08T04:46:23Z
+GitHub Stars: 3381 | Starred at: 2026-06-08T04:46:23Z
 
 Topics: agent-skills, ai-agent, ai-video, claude-code, claude-code-skill, content-creation, cursor, film-commentary, narrator-ai, openclaw, openclaw-skill, short-drama, skill-md, video-narration, windsurf
 
@@ -1448,13 +1448,13 @@ Topics: agent-skills, ai-agent, ai-video, claude-code, claude-code-skill, conten
 
 Self-hosted AI workspace. 
 
-Language: Python | GitHub Stars: 96116 | Starred at: 2026-06-08T04:28:29Z
+Language: Python | GitHub Stars: 96130 | Starred at: 2026-06-08T04:28:29Z
 
 ## [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)
 
 Comfortably monitor your network traffic 🕵️‍♂️
 
-Language: Rust | GitHub Stars: 43455 | Starred at: 2026-06-08T04:12:45Z
+Language: Rust | GitHub Stars: 43476 | Starred at: 2026-06-08T04:12:45Z
 
 Topics: app, application, cybersecurity, gui, iced, ip-geolocation, ipfix, linux, macos, network, network-monitoring, networking, packet-capture, packet-sniffer, pcap, rust, security, tool, utility, windows
 
@@ -1462,7 +1462,7 @@ Topics: app, application, cybersecurity, gui, iced, ip-geolocation, ipfix, linux
 
 An agentic skills framework & software development methodology that works.
 
-Language: Shell | GitHub Stars: 330474 | Starred at: 2026-06-08T04:11:27Z
+Language: Shell | GitHub Stars: 331488 | Starred at: 2026-06-08T04:11:27Z
 
 Topics: ai, brainstorming, coding, obra, sdlc, skills, subagent-driven-development, superpowers
 
@@ -1470,7 +1470,7 @@ Topics: ai, brainstorming, coding, obra, sdlc, skills, subagent-driven-developme
 
 Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation.
 
-Language: Python | GitHub Stars: 13490 | Starred at: 2026-06-07T16:30:20Z
+Language: Python | GitHub Stars: 13498 | Starred at: 2026-06-07T16:30:20Z
 
 Topics: audiobook, faster-whisper, gradio, karaoke, podcasts, speech-recognition, speech-synthesis, speech-to-text, subtitles, text-to-speech, transcription, translator, tts, voice-cloning, voice-conversion, webui, whisper, whisperx, yt-dlp
 
@@ -1482,7 +1482,7 @@ GitHub Stars: 2 | Starred at: 2026-06-07T14:13:10Z
 
 Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and optional Lean 4 proofs and counterexamples for supported contracts.
 
-Language: HTML | GitHub Stars: 1596 | Starred at: 2026-06-07T10:22:24Z
+Language: HTML | GitHub Stars: 1599 | Starred at: 2026-06-07T10:22:24Z
 
 Topics: agent-skills, ai-code-review, architecture-review, claude-code-plugin, clean-architecture, code-quality, code-review, codex-cli-plugin, coding-agents, cursor, deepseek-harness, formal-verification, gemini-cli-extension, github-actions, github-copilot, lean4, opencode, refactoring, technical-debt, test-quality
 
@@ -1490,31 +1490,31 @@ Topics: agent-skills, ai-code-review, architecture-review, claude-code-plugin, c
 
 dontbesilent 的商业诊断 Skills
 
-Language: Python | GitHub Stars: 11637 | Starred at: 2026-06-07T10:15:42Z
+Language: Python | GitHub Stars: 11647 | Starred at: 2026-06-07T10:15:42Z
 
 ## [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh)
 
 Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
 
-Language: Python | GitHub Stars: 24158 | Starred at: 2026-06-07T10:15:33Z
+Language: Python | GitHub Stars: 24244 | Starred at: 2026-06-07T10:15:33Z
 
 ## [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu)
 
 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据
 
-Language: TypeScript | GitHub Stars: 20535 | Starred at: 2026-06-07T07:26:14Z
+Language: TypeScript | GitHub Stars: 20672 | Starred at: 2026-06-07T07:26:14Z
 
 Topics: bazi, chinese-astrology, divination, fortune-telling, nextjs, open-source, purple-star-astrology, typescript, zi-wei-dou-shu, ziwei-doushu
 
 ## [baojie/shiji-kb](https://github.com/baojie/shiji-kb)
 
-Language: HTML | GitHub Stars: 3873 | Starred at: 2026-06-06T22:10:25Z
+Language: HTML | GitHub Stars: 3878 | Starred at: 2026-06-06T22:10:25Z
 
 ## [nexu-io/html-video](https://github.com/nexu-io/html-video)
 
 Programmatic video for coding agents — HTML to video on your laptop. Turn HTML, CSS & data into real MP4s with pluggable render engines, 21 templates, AI soundtrack. Apache-2.0, no per-render fees. An official project by the Open Design team.
 
-Language: HTML | GitHub Stars: 4965 | Starred at: 2026-06-06T22:08:26Z
+Language: HTML | GitHub Stars: 4970 | Starred at: 2026-06-06T22:08:26Z
 
 Topics: ai-agent, apache-2, coding-agent, css, ffmpeg, html, html-to-video, hyperframes, mp4, open-design, open-source, programmatic-video, video, video-as-code, video-generation
 
@@ -1530,7 +1530,7 @@ Topics: ai, clipboard, desktop-app, knowledge-management, macos, react, rust, sq
 
 Agent Skills for Google products and technologies
 
-Language: Python | GitHub Stars: 25389 | Starred at: 2026-06-06T20:34:56Z
+Language: Python | GitHub Stars: 25485 | Starred at: 2026-06-06T20:34:56Z
 
 Topics: google, googlecloud, skills
 
@@ -1538,7 +1538,7 @@ Topics: google, googlecloud, skills
 
 中华传统色演示、色卡浏览与颜色知识科普开源项目
 
-Language: HTML | GitHub Stars: 1250 | Starred at: 2026-06-06T20:31:57Z
+Language: HTML | GitHub Stars: 1252 | Starred at: 2026-06-06T20:31:57Z
 
 Topics: chinese-colors, chinese-traditional-colors, color-palette, color-reference, color-scheme, design-tools, hex-colors, palette-generator, static-site, traditional-colors
 
@@ -1546,7 +1546,7 @@ Topics: chinese-colors, chinese-traditional-colors, color-palette, color-referen
 
 VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
-Language: Python | GitHub Stars: 121392 | Starred at: 2026-06-06T20:29:45Z
+Language: Python | GitHub Stars: 121857 | Starred at: 2026-06-06T20:29:45Z
 
 Topics: ai, audiobook, cuda, dubbing, elevenlabs-alternative, huggingface, local-first, mlx, omnivoice-studio, speech-to-text, text-to-speech, transcription, translate, tts, voice-ai, voice-cloning, voice-generation, voicestudio, workflow
 
@@ -1554,7 +1554,7 @@ Topics: ai, audiobook, cuda, dubbing, elevenlabs-alternative, huggingface, local
 
 Read it. See it. Get it. Built at GDG AI Hack Milan 2026 for "Learn Different" track.
 
-Language: JavaScript | GitHub Stars: 1179 | Starred at: 2026-06-06T17:42:48Z
+Language: JavaScript | GitHub Stars: 1180 | Starred at: 2026-06-06T17:42:48Z
 
 Topics: agents, ai, codex, edtech, feynman-technique, flashcards, gdg-ai-hack-2026, hackathon, knowledge-graph, learning, llm, nextjs, openai, pdf, react, spaced-repetition, study-tools, threejs, typescript, visualization
 
@@ -1562,7 +1562,7 @@ Topics: agents, ai, codex, edtech, feynman-technique, flashcards, gdg-ai-hack-20
 
 AI-Powered Photos App 🌈💎✨
 
-Language: Go | GitHub Stars: 40503 | Starred at: 2026-06-06T17:36:22Z
+Language: Go | GitHub Stars: 40510 | Starred at: 2026-06-06T17:36:22Z
 
 Topics: ai, golang, google-photos, machine-learning, photography, private-cloud, self-hosted, tensorflow
 
@@ -1570,7 +1570,7 @@ Topics: ai, golang, google-photos, machine-learning, photography, private-cloud,
 
 A contact solver for physics-based simulations involving 👚 shells, 🪵 solids, 🪢 rods, 🧱 rigid bodies and ⏳ sand.
 
-Language: Python | GitHub Stars: 4631 | Starred at: 2026-06-06T17:36:10Z
+Language: Python | GitHub Stars: 4632 | Starred at: 2026-06-06T17:36:10Z
 
 Topics: cloth, collision, contact, physics, simulation
 
@@ -1578,13 +1578,13 @@ Topics: cloth, collision, contact, physics, simulation
 
 Simulation platform for general-purpose robotics & embodied AI learning.
 
-Language: Python | GitHub Stars: 30342 | Starred at: 2026-06-06T17:35:51Z
+Language: Python | GitHub Stars: 30349 | Starred at: 2026-06-06T17:35:51Z
 
 ## [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate)
 
 NVR with realtime local object detection for IP cameras
 
-Language: Python | GitHub Stars: 38106 | Starred at: 2026-06-06T17:35:34Z
+Language: Python | GitHub Stars: 38166 | Starred at: 2026-06-06T17:35:34Z
 
 Topics: ai, camera, google-coral, home-assistant, home-automation, homeautomation, mqtt, nvr, object-detection, realtime, rtsp, tensorflow
 
@@ -1592,7 +1592,7 @@ Topics: ai, camera, google-coral, home-assistant, home-automation, homeautomatio
 
 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.
 
-Language: TypeScript | GitHub Stars: 51977 | Starred at: 2026-06-06T17:35:16Z
+Language: TypeScript | GitHub Stars: 52030 | Starred at: 2026-06-06T17:35:16Z
 
 Topics: ai-companion, ai-vtuber, airi, digital-life, grok-companion, live2d, neuro-sama, neurosama, openclaw, vrm, vtuber
 
@@ -1604,7 +1604,7 @@ Language: Python | GitHub Stars: 234 | Starred at: 2026-06-06T17:34:09Z
 
 Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
 
-Language: TypeScript | GitHub Stars: 37284 | Starred at: 2026-06-06T17:23:08Z
+Language: TypeScript | GitHub Stars: 37318 | Starred at: 2026-06-06T17:23:08Z
 
 Topics: ai, architecture-diagram, claude-code, deepseek-harness, diagram-generator, diagrams, draw-io, drawio, dsh-plugin, electron, flowchart, gemini-cli-extension, llm, mcp, mcp-server, nextjs
 
@@ -1612,13 +1612,13 @@ Topics: ai, architecture-diagram, claude-code, deepseek-harness, diagram-generat
 
 本仓库包含三个面向学术科研人员的Skills，覆盖从文献阅读、论文写作到科学计算的完整研究工作流。office-academic-skill 负责论文阅读报告与学术 PPT/Word 文档生成；research-writing-skill 提供论文写作、润色与审稿回复辅助；scientific-toolkit-skill 整合 MATLAB/Python 科学计算与期刊级图表生成。三个 Skill 专为中文科研用户设计，可在 Claude Code 和 codex 中一键调用。
 
-Language: Python | GitHub Stars: 6428 | Starred at: 2026-06-06T17:11:23Z
+Language: Python | GitHub Stars: 6462 | Starred at: 2026-06-06T17:11:23Z
 
 ## [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm)
 
 Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.
 
-Language: Python | GitHub Stars: 6577 | Starred at: 2026-06-06T17:07:40Z
+Language: Python | GitHub Stars: 6609 | Starred at: 2026-06-06T17:07:40Z
 
 Topics: automation, claude, mcp, notebooklm, skill
 
@@ -1626,7 +1626,7 @@ Topics: automation, claude, mcp, notebooklm, skill
 
 A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.
 
-Language: TypeScript | GitHub Stars: 10285 | Starred at: 2026-06-06T17:05:44Z
+Language: TypeScript | GitHub Stars: 10292 | Starred at: 2026-06-06T17:05:44Z
 
 Topics: investigation, osint, python, recon
 
@@ -1634,7 +1634,7 @@ Topics: investigation, osint, python, recon
 
 VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
 
-Language: Python | GitHub Stars: 43452 | Starred at: 2026-06-06T17:05:27Z
+Language: Python | GitHub Stars: 43508 | Starred at: 2026-06-06T17:05:27Z
 
 Topics: audio, deeplearning, minicpm, multilingual, python, pytorch, speech, speech-synthesis, text-to-speech, tts, tts-model, voice-cloning, voice-design, voxcpm
 
@@ -1642,13 +1642,13 @@ Topics: audio, deeplearning, minicpm, multilingual, python, pytorch, speech, spe
 
 A self-hosted email client with an AI agent, running entirely on Cloudflare Workers
 
-Language: TypeScript | GitHub Stars: 8890 | Starred at: 2026-06-06T17:04:49Z
+Language: TypeScript | GitHub Stars: 8917 | Starred at: 2026-06-06T17:04:49Z
 
 ## [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal)
 
 FinceptTerminal is a modern finance application offering advanced market analytics, investment research, and economic data tools, designed for interactive exploration and data-driven decision-making in a user-friendly environment.
 
-Language: C++ | GitHub Stars: 34427 | Starred at: 2026-06-06T17:04:35Z
+Language: C++ | GitHub Stars: 34465 | Starred at: 2026-06-06T17:04:35Z
 
 Topics: agent, agents, ai-agents, algorithmic-trading, bloomberg-terminal, finance, financial-markets, fintech, harness, harness-ai, investment, investment-research, machine-learning, opensource, quantitative-finance, stock-market, trading
 
@@ -1656,7 +1656,7 @@ Topics: agent, agents, ai-agents, algorithmic-trading, bloomberg-terminal, finan
 
 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
 
-Language: Python | GitHub Stars: 147084 | Starred at: 2026-06-06T17:04:18Z
+Language: Python | GitHub Stars: 147299 | Starred at: 2026-06-06T17:04:18Z
 
 Topics: ai-video-generator, content-creation, ffmpeg, instagram-reels, llm, python, short-video, subtitles, text-to-speech, tiktok, video-automation, video-workflow, workflow-automation, youtube-shorts
 
@@ -1664,23 +1664,23 @@ Topics: ai-video-generator, content-creation, ffmpeg, instagram-reels, llm, pyth
 
 Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
-Language: TypeScript | GitHub Stars: 94044 | Starred at: 2026-06-06T17:04:08Z
+Language: TypeScript | GitHub Stars: 94816 | Starred at: 2026-06-06T17:04:08Z
 
 Topics: agent-skills, ai, ai-agents, ai-video, ai-video-editor, animation, claude-code, ffmpeg, gsap, html, html-to-video, mcp, motion-graphics, puppeteer, remotion-alternative, rendering, typescript, video-editing, video-editor, video-generation
 
 ## [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)
 
-Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active
+The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
 
-Language: TypeScript | GitHub Stars: 47736 | Starred at: 2026-06-06T17:03:57Z
+Language: TypeScript | GitHub Stars: 47770 | Starred at: 2026-06-06T17:03:57Z
 
-Topics: ai, anthropic, artifacts, aws, azure, chatgpt, chatgpt-clone, claude, clone, deepseek, gemini, google, gpt-5, librechat, mcp, o1, openai, responses-api, vision, webui
+Topics: agentic-ai, ai, ai-agents, anthropic, artificial-intelligence, claude, deepseek, gemini, generative-ai, librechat, llm, llm-ui, mcp, mcp-client, multi-agent, ollama, openai, rag, self-hosted, skills
 
 ## [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
 TradingAgents: Towards Agentic Finance Research
 
-Language: TypeScript | GitHub Stars: 124311 | Starred at: 2026-06-06T17:03:37Z
+Language: TypeScript | GitHub Stars: 124452 | Starred at: 2026-06-06T17:03:37Z
 
 Topics: agent, finance, llm, multiagent, trading
 
@@ -1694,7 +1694,7 @@ GitHub Stars: 59 | Starred at: 2026-06-06T17:02:22Z
 
 AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.
 
-Language: HTML | GitHub Stars: 30717 | Starred at: 2026-06-06T14:02:37Z
+Language: HTML | GitHub Stars: 30778 | Starred at: 2026-06-06T14:02:37Z
 
 Topics: ai-agent, claude-code, codex, html-deck, image-generation, ppt, presentation, skill, skills, swiss-design, web-ppt
 
@@ -1708,7 +1708,7 @@ GitHub Stars: 196 | Starred at: 2026-06-06T14:00:56Z
 
 🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages. OpenAI's next-gen image model with pixel-perfect text rendering, cross-image consistency, and commercial-grade illustration. Free & open source.
 
-Language: TypeScript | GitHub Stars: 10353 | Starred at: 2026-06-06T14:00:41Z
+Language: TypeScript | GitHub Stars: 10359 | Starred at: 2026-06-06T14:00:41Z
 
 Topics: ai-image-generation, ai-prompts, awesome, awesome-list, commercial-illustration, duct-tape, gpt, gpt-image, gpt-image-2, image-generation, multilingual, openai, openai-image, prompt-engineering, prompts, text-rendering
 
@@ -1716,7 +1716,7 @@ Topics: ai-image-generation, ai-prompts, awesome, awesome-list, commercial-illus
 
 GPT-Image-2 API and Prompts
 
-Language: Python | GitHub Stars: 17441 | Starred at: 2026-06-06T14:00:32Z
+Language: Python | GitHub Stars: 17442 | Starred at: 2026-06-06T14:00:32Z
 
 Topics: ai-art, api, awesome-list, awesome-lists, chatgpt, creative-tools, generative-ai, gpt-image-2, gpt-image-2-api, gpt-image-2-prompts, gptimage2, image-generation, image-models, image-prompt, image-to-image, openai, prompt-collection, prompt-engineering, text-to-image, visual-ai
 
@@ -1730,23 +1730,23 @@ Language: PHP | GitHub Stars: 7 | Starred at: 2026-06-06T14:00:18Z
 
 HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations
 
-Language: HTML | GitHub Stars: 9288 | Starred at: 2026-06-06T14:00:04Z
+Language: HTML | GitHub Stars: 9304 | Starred at: 2026-06-06T14:00:04Z
 
 ## [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks)
 
 A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 
-Language: Jupyter Notebook | GitHub Stars: 55517 | Starred at: 2026-06-06T13:59:51Z
+Language: Jupyter Notebook | GitHub Stars: 55577 | Starred at: 2026-06-06T13:59:51Z
 
 ## [anthropics/financial-services](https://github.com/anthropics/financial-services)
 
-Language: Python | GitHub Stars: 41627 | Starred at: 2026-06-06T13:59:44Z
+Language: Python | GitHub Stars: 41651 | Starred at: 2026-06-06T13:59:44Z
 
 ## [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
 
 Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 
-Language: JavaScript | GitHub Stars: 124109 | Starred at: 2026-06-06T13:59:35Z
+Language: JavaScript | GitHub Stars: 124732 | Starred at: 2026-06-06T13:59:35Z
 
 Topics: agent-skills, ai-agents, anti-slop, claude-code, codex, cursor, design-system, frontend, landing-page, ui-design, web-design
 
@@ -1754,7 +1754,7 @@ Topics: agent-skills, ai-agents, anti-slop, claude-code, codex, cursor, design-s
 
 A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
 
-Language: Python | GitHub Stars: 17486 | Starred at: 2026-06-06T13:58:18Z
+Language: Python | GitHub Stars: 17497 | Starred at: 2026-06-06T13:58:18Z
 
 Topics: awesome, awesome-lists, awesome-resources, codex, codex-cli, codex-skills, coding-agent-skills, coding-agents, gpt-5-1-codex, gpt-5-codex, llm, skills
 
@@ -1762,7 +1762,7 @@ Topics: awesome, awesome-lists, awesome-resources, codex, codex-cli, codex-skill
 
 AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
 
-Language: Python | GitHub Stars: 81722 | Starred at: 2026-06-06T13:57:47Z
+Language: Python | GitHub Stars: 82012 | Starred at: 2026-06-06T13:57:47Z
 
 Topics: ai-agent, aippt, office, powerpoint, powerpoint-generation, ppt, pptx, presentation, slide, slides
 
@@ -1770,6 +1770,6 @@ Topics: ai-agent, aippt, office, powerpoint, powerpoint-generation, ppt, pptx, p
 
 skill to create best prompts for generating videos with seedance2.0
 
-GitHub Stars: 4617 | Starred at: 2026-06-06T13:55:51Z
+GitHub Stars: 4627 | Starred at: 2026-06-06T13:55:51Z
 
 Topics: prompt, seedance, seedance-2, video-prompt
