@@ -3,7 +3,7 @@
 這份目錄由 GitHub Stars 的公開 metadata 自動產生，**基礎版不使用 LLM，也不需要付費 API**。
 
 - Repository 數：**245**
-- 產生時間（UTC）：`2026-12-04T04:08:59.003832Z`
+- 產生時間（UTC）：`2026-12-05T11:49:25.395049Z`
 - 分類器：`metadata-rules-v1`
 - 判斷依據：name、description、topics、language、license、archived/disabled 與 pushed_at
 
@@ -310,7 +310,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 |---|---|---|---|---:|---|---|
 | [cloudflare/agents](https://github.com/cloudflare/agents) | 主要能力：工作流程自動化。依專案描述：Build and deploy AI Agents on Cloudflare | Web、桌面與平台、工作流程自動化 | Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [NangoHQ/nango](https://github.com/NangoHQ/nango) | 主要能力：工作流程自動化。依專案描述：Connect your agents to 1,600+ APIs. | 工作流程自動化 | Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
-| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 主要能力：瀏覽器操作與資料蒐集。依專案描述：小红书笔记 \| 评论爬虫、抖音视频 \| 评论爬虫、快手视频 \| 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫 \| 知乎问答文章｜评论爬虫 | 瀏覽器操作與資料蒐集 | Python 環境 | 3/5（中等） | 活躍 | 高 |
+| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 主要能力：瀏覽器操作與資料蒐集。依專案描述：该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. | 瀏覽器操作與資料蒐集 | 依 README 判斷 | 3/5（中等） | 已封存 | 高 |
 | [Salomondiei08/oh-my-hermes](https://github.com/Salomondiei08/oh-my-hermes) | 主要能力：工作流程自動化。依專案描述：An opinionated workflow layer for building, shipping, and operating apps with Hermes Agent | 工作流程自動化 | Shell 腳本／設定檔 | 4/5（高） | 活躍 | 資訊 |
 | [whaleyxbt/patchright-enhanced](https://github.com/whaleyxbt/patchright-enhanced) | 主要能力：工作流程自動化、監控、可觀測性與情報。依專案描述：Browser automation toolkit for QA, monitoring and internal workflows | Web、桌面與平台、工作流程自動化、監控、可觀測性與情報 | Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 
@@ -327,7 +327,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas) | 主要能力：程式開發、理解與審查、設計系統與原型製作。依專案描述：Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts. | Web、桌面與平台、開發與程式碼工具、程式開發、理解與審查、設計系統與原型製作 | Node.js／TypeScript | 4/5（高） | 活躍 | 資訊 |
 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 主要能力：設計系統與原型製作。依專案描述：A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes,… | 設計系統與原型製作 | Shell 腳本／設定檔 | 3/5（中等） | 活躍 | 資訊 |
 | [nevertoday/350-layout-compositions](https://github.com/nevertoday/350-layout-compositions) | 主要能力：設計系統與原型製作、影片生成、剪輯與轉檔、簡報與文件生成。依專案描述：350 layout composition references across visual principles, editorial design, typography, grids, web UI, film, Chinese art, and presentations. | 影片與媒體製作、簡報與文件、資料、機器學習與分析、Web、桌面與平台、資源清單與參考素材 | 直接閱讀／複製範例、Node.js／JavaScript | 4/5（高） | 活躍 | 中 |
-| [nevertoday/zhongguo-traditional-colors](https://github.com/nevertoday/zhongguo-traditional-colors) | 主要能力：設計系統與原型製作、範例、模板與資源索引。依專案描述：中华传统色演示、色卡浏览与颜色知识科普开源项目 | Web、桌面與平台、資源清單與參考素材、設計系統與原型製作、範例、模板與資源索引 | 直接閱讀／複製範例、靜態網頁／Web 專案 | 4/5（高） | 活躍 | 無明顯提示 |
+| [nevertoday/world-traditional-colors](https://github.com/nevertoday/world-traditional-colors) | 主要能力：設計系統與原型製作、範例、模板與資源索引。依專案描述：世界传统色：世界各地有名有姓的传统色和配色工具，第一套是中国传统色 742 色 · World Traditional Colors | Web、桌面與平台、資源清單與參考素材、設計系統與原型製作、範例、模板與資源索引 | 直接閱讀／複製範例、靜態網頁／Web 專案 | 4/5（高） | 活躍 | 無明顯提示 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 主要能力：設計系統與原型製作、Agent Skill／提示工作流。依專案描述：An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | AI Agent 與 Agent Skills、Web、桌面與平台、設計系統與原型製作、Agent Skill／提示工作流 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 中 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) | 主要能力：設計系統與原型製作、Agent Skill／提示工作流、本機或自架應用。依專案描述：The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with… | AI Agent 與 Agent Skills、開發與程式碼工具、影片與媒體製作、簡報與文件、生產力與工作管理 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | 主要能力：設計系統與原型製作。依專案描述：Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | AI Agent 與 Agent Skills、設計系統與原型製作 | 依 README 判斷 | 3/5（中等） | 活躍 | 中 |
@@ -362,7 +362,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | 主要能力：程式開發、理解與審查、監控、可觀測性與情報、安全檢查與調查。依專案描述：Automated auditing, performance metrics, and best practices for the web. | 開發與程式碼工具、Web、桌面與平台、程式開發、理解與審查、監控、可觀測性與情報、安全檢查與調查 | Node.js／JavaScript | 3/5（中等） | 活躍 | 高 |
 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 主要能力：安全檢查與調查、監控、可觀測性與情報。依專案描述：Comfortably monitor your network traffic 🕵️‍♂️ | 安全檢查與調查、監控、可觀測性與情報 | Rust 專案 | 2/5（有限） | 活躍 | 高 |
 | [laramies/theHarvester](https://github.com/laramies/theHarvester) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：E-mails, subdomains and names Harvester - OSINT | 生產力與工作管理、安全檢查與調查、瀏覽器操作與資料蒐集 | Python 環境 | 2/5（有限） | 活躍 | 高 |
-| [morluto/rea](https://github.com/morluto/rea) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、安全檢查與調查。依專案描述：Reverse engineer anything with agents, from app behavior down to native binaries. | AI Agent 與 Agent Skills、Web、桌面與平台、開發與程式碼工具、Agent Skill／提示工作流、MCP／工具整合 | Agent Skill 安裝、MCP server 設定 | 3/5（中等） | 活躍 | 高 |
+| [morluto/rea](https://github.com/morluto/rea) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、安全檢查與調查。依專案描述：Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/GkcryMnJDM | AI Agent 與 Agent Skills、Web、桌面與平台、開發與程式碼工具、Agent Skill／提示工作流、MCP／工具整合 | Agent Skill 安裝、MCP server 設定 | 3/5（中等） | 活躍 | 高 |
 | [nczz/freego-wp](https://github.com/nczz/freego-wp) | 主要能力：安全檢查與調查、工作流程自動化。依專案描述：WordPress accessibility assistant aligned with Freego checks, with repair, audit workflow, AAA targets, and GitHub updates. | 自動化與整合、安全檢查與調查、工作流程自動化 | PHP／WordPress | 3/5（中等） | 近期維護 | 高 |
 | [reconurge/flowsint](https://github.com/reconurge/flowsint) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators. | 資料、機器學習與分析、安全檢查與調查、瀏覽器操作與資料蒐集 | Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 | [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. | 安全檢查與調查、瀏覽器操作與資料蒐集 | Python 環境 | 2/5（有限） | 近期維護 | 高 |
