@@ -3,7 +3,7 @@
 這份目錄由 GitHub Stars 的公開 metadata 自動產生，**基礎版不使用 LLM，也不需要付費 API**。
 
 - Repository 數：**245**
-- 產生時間（UTC）：`2026-12-05T11:49:25.395049Z`
+- 產生時間（UTC）：`2026-12-06T11:45:56.373194Z`
 - 分類器：`metadata-rules-v1`
 - 判斷依據：name、description、topics、language、license、archived/disabled 與 pushed_at
 
@@ -165,7 +165,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 主要能力：影片生成、剪輯與轉檔、語音生成、辨識與轉錄、Agent Skill／提示工作流。依專案描述：World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding as… | AI Agent 與 Agent Skills、語音、音訊與轉錄、開發與程式碼工具、影像與創意生成、知識、研究與記憶 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 中 |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 主要能力：內容企劃與社群發布、AI Agent 建構與編排、MCP／工具整合。依專案描述：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. | AI Agent 與 Agent Skills、自動化與整合、開發與程式碼工具、社群、行銷與內容、內容企劃與社群發布 | MCP server 設定、Python 環境 | 4/5（高） | 活躍 | 高 |
 | [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) | 主要能力：Agent Skill／提示工作流、影片生成、剪輯與轉檔。依專案描述：Create polished demo videos without editing skills. Mac/Windows/Linux | AI Agent 與 Agent Skills、Agent Skill／提示工作流、影片生成、剪輯與轉檔 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 無明顯提示 |
-| [xiaohuailabs/xiaohu-video-translate](https://github.com/xiaohuailabs/xiaohu-video-translate) | 主要能力：影片生成、剪輯與轉檔。依專案描述：对 AI 说一句话，把外语视频自动配上中文字幕 —— 下载/转写/翻译/润色/烧录一条龙，全程本地，转写零 API 费 | 自動化與整合、影片生成、剪輯與轉檔 | Python 環境 | 3/5（中等） | 活躍 | 中 |
+| [xiaohuailabs/xiaohu-video-translate](https://github.com/xiaohuailabs/xiaohu-video-translate) | 主要能力：影片生成、剪輯與轉檔。依專案描述：对 AI 说一句话，把外语视频自动配上中文字幕 —— 下载/转写/翻译/润色/烧录一条龙，全程本地，转写零 API 费 | 自動化與整合、影片生成、剪輯與轉檔 | Python 環境 | 3/5（中等） | 近期維護 | 中 |
 
 <a id="category-uncategorized"></a>
 ## 待分類
@@ -174,7 +174,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 |---|---|---|---|---:|---|---|
 | [achillean/shodan-python](https://github.com/achillean/shodan-python) | 主要能力：一般工具／待確認。依專案描述：The official Python library for Shodan | 一般工具／待確認 | Python 環境 | 3/5（中等） | 長期未更新 | 中 |
 | [andrew54068/ez100pu-apple-silicon](https://github.com/andrew54068/ez100pu-apple-silicon) | 主要能力：一般工具／待確認。依專案描述：Make a Castles EZ100PU smart-card reader work on Apple Silicon macOS (incl. Taiwan 自然人憑證 / HiPKI). Prebuilt arm64 driver + one-command installer. | 一般工具／待確認 | Shell 腳本／設定檔 | 3/5（中等） | 活躍 | 中 |
-| [ayuhamaro/Startup-Contradictions](https://github.com/ayuhamaro/Startup-Contradictions) | 主要能力：一般工具／待確認。metadata 描述不足，需閱讀 README 進一步確認。 | 一般工具／待確認 | 依 README 判斷 | 3/5（中等） | 活躍 | 中 |
+| [ayuhamaro/Startup-Contradictions](https://github.com/ayuhamaro/Startup-Contradictions) | 主要能力：一般工具／待確認。metadata 描述不足，需閱讀 README 進一步確認。 | 一般工具／待確認 | 依 README 判斷 | 3/5（中等） | 近期維護 | 中 |
 | [block/buzz](https://github.com/block/buzz) | 主要能力：一般工具／待確認。依專案描述：A hive mind communication platform | 一般工具／待確認 | Rust 專案 | 3/5（中等） | 活躍 | 無明顯提示 |
 | [evex-dev/linejs](https://github.com/evex-dev/linejs) | 主要能力：一般工具／待確認。依專案描述：LINEJS is a JavaScript library for creating a LINE SelfBot. | 一般工具／待確認 | Node.js／TypeScript | 3/5（中等） | 活躍 | 無明顯提示 |
 | [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | 主要能力：一般工具／待確認。依專案描述：一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘 | 一般工具／待確認 | Node.js／JavaScript | 3/5（中等） | 活躍 | 資訊 |
@@ -288,7 +288,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 |---|---|---|---|---:|---|---|
 | [bozhouDev/codex-orange-book](https://github.com/bozhouDev/codex-orange-book) | 主要能力：簡報與文件生成。依專案描述：Codex 橙皮书：从安装到实战案例的全链路 Codex 使用指南（非官方开源，含可下载 PDF） | AI Agent 與 Agent Skills、知識、研究與記憶、Web、桌面與平台、簡報與文件生成 | 靜態網頁／Web 專案 | 4/5（高） | 活躍 | 無明顯提示 |
 | [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | 主要能力：簡報與文件生成、Agent Skill／提示工作流、AI Agent 建構與編排。依專案描述：An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX. | AI Agent 與 Agent Skills、Web、桌面與平台、知識、研究與記憶、簡報與文件生成、Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／JavaScript | 4/5（高） | 活躍 | 中 |
-| [GordenSun/GordenSuperPPTSkills](https://github.com/GordenSun/GordenSuperPPTSkills) | 主要能力：簡報與文件生成、Agent Skill／提示工作流。依專案描述：AI PPT赛道终结者，史上最最最强 PPT Skill！！！ 使用GPT生成豪华的图片格式PPT，然后转换为完全可编辑的PPTX文件。 | AI Agent 與 Agent Skills、簡報與文件生成、Agent Skill／提示工作流 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 中 |
+| [GordenSun/GordenSuperPPTSkills](https://github.com/GordenSun/GordenSuperPPTSkills) | 主要能力：簡報與文件生成、Agent Skill／提示工作流。依專案描述：AI PPT赛道终结者，史上最最最强 PPT Skill！！！ 使用GPT生成豪华的图片格式PPT，然后转换为完全可编辑的PPTX文件。 | AI Agent 與 Agent Skills、簡報與文件生成、Agent Skill／提示工作流 | Agent Skill 安裝、Python 環境 | 4/5（高） | 近期維護 | 中 |
 | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | 主要能力：簡報與文件生成、AI Agent 建構與編排、語音生成、辨識與轉錄。依專案描述：AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from… | AI Agent 與 Agent Skills、語音、音訊與轉錄、知識、研究與記憶、資料、機器學習與分析、生產力與工作管理 | 直接閱讀／複製範例、Python 環境 | 4/5（高） | 活躍 | 資訊 |
 | [icip-cas/PPTAgent](https://github.com/icip-cas/PPTAgent) | 主要能力：簡報與文件生成、AI Agent 建構與編排、MCP／工具整合。依專案描述：An Agentic Framework for Reflective PowerPoint Generation | AI Agent 與 Agent Skills、簡報與文件生成、AI Agent 建構與編排、MCP／工具整合 | MCP server 設定、Python 環境 | 4/5（高） | 活躍 | 資訊 |
 | [joeseesun/qiaomu-anything-to-notebooklm](https://github.com/joeseesun/qiaomu-anything-to-notebooklm) | 主要能力：簡報與文件生成、MCP／工具整合、工作流程自動化。依專案描述：Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc. | AI Agent 與 Agent Skills、知識、研究與記憶、自動化與整合、影片與媒體製作、語音、音訊與轉錄 | MCP server 設定、Python 環境 | 4/5（高） | 活躍 | 中 |
@@ -362,7 +362,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | 主要能力：程式開發、理解與審查、監控、可觀測性與情報、安全檢查與調查。依專案描述：Automated auditing, performance metrics, and best practices for the web. | 開發與程式碼工具、Web、桌面與平台、程式開發、理解與審查、監控、可觀測性與情報、安全檢查與調查 | Node.js／JavaScript | 3/5（中等） | 活躍 | 高 |
 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 主要能力：安全檢查與調查、監控、可觀測性與情報。依專案描述：Comfortably monitor your network traffic 🕵️‍♂️ | 安全檢查與調查、監控、可觀測性與情報 | Rust 專案 | 2/5（有限） | 活躍 | 高 |
 | [laramies/theHarvester](https://github.com/laramies/theHarvester) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：E-mails, subdomains and names Harvester - OSINT | 生產力與工作管理、安全檢查與調查、瀏覽器操作與資料蒐集 | Python 環境 | 2/5（有限） | 活躍 | 高 |
-| [morluto/rea](https://github.com/morluto/rea) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、安全檢查與調查。依專案描述：Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/GkcryMnJDM | AI Agent 與 Agent Skills、Web、桌面與平台、開發與程式碼工具、Agent Skill／提示工作流、MCP／工具整合 | Agent Skill 安裝、MCP server 設定 | 3/5（中等） | 活躍 | 高 |
+| [morluto/rea](https://github.com/morluto/rea) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、安全檢查與調查。依專案描述：Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | AI Agent 與 Agent Skills、Web、桌面與平台、開發與程式碼工具、Agent Skill／提示工作流、MCP／工具整合 | Agent Skill 安裝、MCP server 設定 | 3/5（中等） | 活躍 | 高 |
 | [nczz/freego-wp](https://github.com/nczz/freego-wp) | 主要能力：安全檢查與調查、工作流程自動化。依專案描述：WordPress accessibility assistant aligned with Freego checks, with repair, audit workflow, AAA targets, and GitHub updates. | 自動化與整合、安全檢查與調查、工作流程自動化 | PHP／WordPress | 3/5（中等） | 近期維護 | 高 |
 | [reconurge/flowsint](https://github.com/reconurge/flowsint) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators. | 資料、機器學習與分析、安全檢查與調查、瀏覽器操作與資料蒐集 | Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 | [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. | 安全檢查與調查、瀏覽器操作與資料蒐集 | Python 環境 | 2/5（有限） | 近期維護 | 高 |
