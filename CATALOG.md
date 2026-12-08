@@ -2,8 +2,8 @@
 
 這份目錄由 GitHub Stars 的公開 metadata 自動產生，**基礎版不使用 LLM，也不需要付費 API**。
 
-- Repository 數：**244**
-- 產生時間（UTC）：`2026-12-07T13:09:30.823659Z`
+- Repository 數：**245**
+- 產生時間（UTC）：`2026-12-08T14:15:13.907357Z`
 - 分類器：`metadata-rules-v1`
 - 判斷依據：name、description、topics、language、license、archived/disabled 與 pushed_at
 
@@ -41,8 +41,8 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [資料、機器學習與分析](#category-data-ai) | 11 |
 | [資源清單與參考素材](#category-reference-collection) | 10 |
 | [生產力與工作管理](#category-productivity) | 9 |
+| [語音、音訊與轉錄](#category-audio-speech) | 6 |
 | [自動化與整合](#category-automation-integration) | 5 |
-| [語音、音訊與轉錄](#category-audio-speech) | 5 |
 | [金融與交易](#category-finance) | 5 |
 | [Web、桌面與平台](#category-web-platform) | 4 |
 | [文化、命理與宗教](#category-culture-divination) | 4 |
@@ -343,6 +343,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | Repository | 能力摘要 | 多標籤 | 安裝推定 | ChatGPT | 維護 | 最高風險 |
 |---|---|---|---|---:|---|---|
 | [abus-aikorea/voice-pro](https://github.com/abus-aikorea/voice-pro) | 主要能力：語音生成、辨識與轉錄、影片生成、剪輯與轉檔、內容企劃與社群發布。依專案描述：Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube down… | 影片與媒體製作、Web、桌面與平台、語音生成、辨識與轉錄、影片生成、剪輯與轉檔、內容企劃與社群發布 | Python 環境 | 2/5（有限） | 活躍 | 高 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 主要能力：語音生成、辨識與轉錄、工作流程自動化、設計系統與原型製作。依專案描述：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. | 自動化與整合、設計、UI 與前端、影片與媒體製作、語音生成、辨識與轉錄、工作流程自動化 | Python 環境 | 3/5（中等） | 活躍 | 高 |
 | [k2-fsa/OmniVoice](https://github.com/k2-fsa/OmniVoice) | 主要能力：語音生成、辨識與轉錄。依專案描述：High-Quality Voice Cloning TTS for 600+ Languages | 語音生成、辨識與轉錄 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | 主要能力：語音生成、辨識與轉錄。依專案描述：Open-Source Frontier Voice AI | 語音生成、辨識與轉錄 | Python 環境 | 3/5（中等） | 活躍 | 資訊 |
 | [moeru-ai/airi](https://github.com/moeru-ai/airi) | 主要能力：語音生成、辨識與轉錄。依專案描述：💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minec… | Web、桌面與平台、語音生成、辨識與轉錄 | Node.js／TypeScript | 3/5（中等） | 活躍 | 資訊 |
@@ -358,12 +359,12 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [chaitin/SafeLine](https://github.com/chaitin/SafeLine) | 主要能力：安全檢查與調查、本機或自架應用。依專案描述：SafeLine is a self-hosted WAF(Web Application Firewall) / reverse proxy to protect your web apps from attacks and exploits. | Web、桌面與平台、安全檢查與調查、本機或自架應用 | 容器／自架部署、Go 專案 | 2/5（有限） | 活躍 | 高 |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 主要能力：安全檢查與調查、Agent Skill／提示工作流、程式開發、理解與審查。依專案描述：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | AI Agent 與 Agent Skills、開發與程式碼工具、Web、桌面與平台、安全檢查與調查、Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／JavaScript | 3/5（中等） | 活躍 | 高 |
 | [dongmingxuan2012-crypto/ai-copyright-self-check-skill](https://github.com/dongmingxuan2012-crypto/ai-copyright-self-check-skill) | 主要能力：安全檢查與調查。metadata 描述不足，需閱讀 README 進一步確認。 | AI Agent 與 Agent Skills、安全檢查與調查 | Shell 腳本／設定檔 | 3/5（中等） | 活躍 | 中 |
+| [flowsint/flowsint](https://github.com/flowsint/flowsint) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators. | 資料、機器學習與分析、安全檢查與調查、瀏覽器操作與資料蒐集 | Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 | [GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) | 主要能力：程式開發、理解與審查、監控、可觀測性與情報、安全檢查與調查。依專案描述：Automated auditing, performance metrics, and best practices for the web. | 開發與程式碼工具、Web、桌面與平台、程式開發、理解與審查、監控、可觀測性與情報、安全檢查與調查 | Node.js／JavaScript | 3/5（中等） | 活躍 | 高 |
 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 主要能力：安全檢查與調查、監控、可觀測性與情報。依專案描述：Comfortably monitor your network traffic 🕵️‍♂️ | 安全檢查與調查、監控、可觀測性與情報 | Rust 專案 | 2/5（有限） | 活躍 | 高 |
 | [laramies/theHarvester](https://github.com/laramies/theHarvester) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：E-mails, subdomains and names Harvester - OSINT | 生產力與工作管理、安全檢查與調查、瀏覽器操作與資料蒐集 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [morluto/rea](https://github.com/morluto/rea) | 主要能力：Agent Skill／提示工作流、MCP／工具整合、安全檢查與調查。依專案描述：Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools | AI Agent 與 Agent Skills、Web、桌面與平台、開發與程式碼工具、Agent Skill／提示工作流、MCP／工具整合 | Agent Skill 安裝、MCP server 設定 | 3/5（中等） | 活躍 | 高 |
 | [nczz/freego-wp](https://github.com/nczz/freego-wp) | 主要能力：安全檢查與調查、工作流程自動化。依專案描述：WordPress accessibility assistant aligned with Freego checks, with repair, audit workflow, AAA targets, and GitHub updates. | 自動化與整合、安全檢查與調查、工作流程自動化 | PHP／WordPress | 3/5（中等） | 近期維護 | 高 |
-| [reconurge/flowsint](https://github.com/reconurge/flowsint) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators. | 資料、機器學習與分析、安全檢查與調查、瀏覽器操作與資料蒐集 | Node.js／TypeScript | 2/5（有限） | 活躍 | 高 |
 | [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：SpiderFoot automates OSINT for threat intelligence and mapping your attack surface. | 安全檢查與調查、瀏覽器操作與資料蒐集 | Python 環境 | 2/5（有限） | 近期維護 | 高 |
 | [soxoj/maigret](https://github.com/soxoj/maigret) | 主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：🕵️‍♂️ Collect a dossier on a person by username from 6K websites | 開發與程式碼工具、安全檢查與調查、瀏覽器操作與資料蒐集 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | 主要能力：AI Agent 建構與編排、MCP／工具整合、工作流程自動化。依專案描述：Computer use CLI for AI agents | AI Agent 與 Agent Skills、開發與程式碼工具、自動化與整合、AI Agent 建構與編排、MCP／工具整合 | MCP server 設定、Rust 專案 | 4/5（高） | 活躍 | 中 |

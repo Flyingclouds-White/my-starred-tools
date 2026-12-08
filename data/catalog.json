@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T13:09:30.823659Z",
+  "generated_at": "2026-12-08T14:15:13.907357Z",
   "source": {
     "file": "data/starred-repositories.json",
-    "repository_count": 244,
+    "repository_count": 245,
     "classifier": "metadata-rules-v1",
     "llm_used": false,
     "basis": [
@@ -28,19 +28,19 @@
       "web-platform": 66,
       "knowledge-research": 51,
       "developer-tools": 46,
-      "automation-integration": 42,
+      "automation-integration": 43,
       "data-ai": 33,
+      "design-ui": 26,
       "reference-collection": 26,
-      "design-ui": 25,
+      "video-media": 24,
       "presentation-docs": 23,
       "security-privacy": 23,
-      "video-media": 23,
       "simulation-robotics": 21,
       "image-creative": 19,
       "productivity": 18,
       "uncategorized": 17,
       "education": 14,
-      "audio-speech": 11,
+      "audio-speech": 12,
       "social-content": 9,
       "finance": 6,
       "culture-divination": 5,
@@ -53,26 +53,26 @@
       "code-quality": 32,
       "knowledge-memory": 31,
       "mcp-integration": 30,
-      "workflow-automation": 29,
+      "workflow-automation": 30,
       "research-learning": 27,
       "reference-resource": 26,
-      "design-prototyping": 24,
+      "design-prototyping": 25,
       "presentation-docs": 23,
       "security-audit": 22,
+      "video-production": 22,
       "simulation-3d": 21,
-      "video-production": 21,
       "browser-data-collection": 17,
       "image-generation": 17,
-      "self-hosted-app": 15,
+      "self-hosted-app": 16,
       "data-analysis": 12,
+      "audio-speech": 11,
       "content-publishing": 11,
-      "audio-speech": 10,
       "monitoring-observability": 9,
       "culture-divination": 5,
       "finance-trading": 4
     },
     "languages": {
-      "Python": 85,
+      "Python": 86,
       "TypeScript": 57,
       "JavaScript": 30,
       "Unknown": 20,
@@ -93,7 +93,7 @@
       "Svelte": 1
     },
     "maintenance": {
-      "active": 217,
+      "active": 218,
       "maintained": 21,
       "archived": 3,
       "stale": 2,
@@ -101,13 +101,13 @@
     },
     "chatgpt_assistance_scores": {
       "4": 117,
-      "3": 99,
+      "3": 100,
       "2": 28
     },
     "highest_risk_levels": {
       "medium": 115,
       "info": 52,
-      "high": 50,
+      "high": 51,
       "none": 23,
       "low": 4
     }
@@ -261,6 +261,7 @@
       ],
       "audio-speech": [
         "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio",
         "Hao0321/claude-skill-social-post",
         "harry0703/MoneyPrinterTurbo",
         "hugohe3/ppt-master",
@@ -283,6 +284,7 @@
         "composio-community/awesome-codex-skills",
         "CopilotKit/OpenBot",
         "D4Vinci/Scrapling",
+        "debpalash/VoiceStudio",
         "DeusData/codebase-memory-mcp",
         "Evolink-AI/awesome-gpt-image-2-API-Prompts",
         "firecrawl/firecrawl",
@@ -335,6 +337,7 @@
         "f/prompts.chat",
         "Fincept-Corporation/FinceptTerminal",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "frank890417/WebToe",
         "google-research/timesfm",
         "Graphify-Labs/graphify",
@@ -351,7 +354,6 @@
         "openclaw/openclaw",
         "opengeos/GeoLibre",
         "photoprism/photoprism",
-        "reconurge/flowsint",
         "supabase/supabase",
         "unclecode/crawl4ai",
         "VAST-AI-Research/ShaderAgent",
@@ -361,6 +363,7 @@
       "design-ui": [
         "bryanyzhu/agentic-ai-system-course",
         "cathrynlavery/diagram-design",
+        "debpalash/VoiceStudio",
         "emilkowalski/skills",
         "Fincept-Corporation/FinceptTerminal",
         "frank890417/WebToe",
@@ -616,6 +619,7 @@
         "cloudflare/security-audit-skill",
         "dongmingxuan2012-crypto/ai-copyright-self-check-skill",
         "f/prompts.chat",
+        "flowsint/flowsint",
         "GoogleChrome/lighthouse",
         "GyulyVGC/sniffnet",
         "koala73/worldmonitor",
@@ -625,7 +629,6 @@
         "nczz/freego-wp",
         "nerfstudio-project/nerfstudio",
         "pbakaus/impeccable",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "VAST-AI-Research/TripoSR",
@@ -692,6 +695,7 @@
         "averygan/reclip",
         "browser-use/video-use",
         "cclank/lanshu-create-ai-presenter-video",
+        "debpalash/VoiceStudio",
         "dexhunter/seedance2-skill",
         "duixcom/Duix-Avatar",
         "Hao0321/video-autopilot-kit",
@@ -906,6 +910,7 @@
       ],
       "audio-speech": [
         "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio",
         "Hao0321/claude-skill-social-post",
         "harry0703/MoneyPrinterTurbo",
         "hugohe3/ppt-master",
@@ -925,12 +930,12 @@
         "CopilotKit/OpenBot",
         "D4Vinci/Scrapling",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "JCodesMore/ai-website-cloner-template",
         "koala73/worldmonitor",
         "laramies/theHarvester",
         "NanmiCoder/MediaCrawler",
         "Panniantong/Agent-Reach",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "unclecode/crawl4ai"
@@ -1006,6 +1011,7 @@
       "design-prototyping": [
         "bryanyzhu/agentic-ai-system-course",
         "cathrynlavery/diagram-design",
+        "debpalash/VoiceStudio",
         "emilkowalski/skills",
         "Fincept-Corporation/FinceptTerminal",
         "frank890417/WebToe",
@@ -1256,6 +1262,7 @@
         "chaitin/SafeLine",
         "cloudflare/security-audit-skill",
         "dongmingxuan2012-crypto/ai-copyright-self-check-skill",
+        "flowsint/flowsint",
         "GoogleChrome/lighthouse",
         "GyulyVGC/sniffnet",
         "koala73/worldmonitor",
@@ -1265,7 +1272,6 @@
         "nczz/freego-wp",
         "nerfstudio-project/nerfstudio",
         "pbakaus/impeccable",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "VAST-AI-Research/TripoSR",
@@ -1278,6 +1284,7 @@
         "averygan/reclip",
         "chaitin/SafeLine",
         "cloudflare/agentic-inbox",
+        "debpalash/VoiceStudio",
         "kdsz001/OpenWiki",
         "LibreChat-AI/LibreChat",
         "monoscope-tech/monoscope",
@@ -1319,6 +1326,7 @@
         "averygan/reclip",
         "browser-use/video-use",
         "cclank/lanshu-create-ai-presenter-video",
+        "debpalash/VoiceStudio",
         "dexhunter/seedance2-skill",
         "duixcom/Duix-Avatar",
         "Hao0321/video-autopilot-kit",
@@ -1344,6 +1352,7 @@
         "composio-community/awesome-codex-skills",
         "CopilotKit/OpenBot",
         "D4Vinci/Scrapling",
+        "debpalash/VoiceStudio",
         "DeusData/codebase-memory-mcp",
         "eyaltoledano/claude-task-master",
         "freestylefly/awesome-gpt-image-2",
@@ -1478,6 +1487,7 @@
         "D4Vinci/Scrapling",
         "daman-ovo-0404/tarot-skill",
         "DavidBB-L/cinema-manager",
+        "debpalash/VoiceStudio",
         "Diolinux/PhotoGIMP",
         "dontbesilent2025/dbskill",
         "Evolink-AI/awesome-gpt-image-2-API-Prompts",
@@ -1584,6 +1594,7 @@
         "evex-dev/linejs",
         "excalidraw/excalidraw",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "frank890417/WebToe",
         "garrytan/gstack",
         "GoogleCloudPlatform/knowledge-catalog",
@@ -1615,7 +1626,6 @@
         "pingdotgg/t3code",
         "pmndrs/react-three-fiber",
         "presenton/presenton",
-        "reconurge/flowsint",
         "Renhuai123/ziwei-doushu",
         "stablyai/orca",
         "Stirling-Tools/Stirling-PDF",
@@ -1701,6 +1711,7 @@
         "daman-ovo-0404/tarot-skill",
         "DavidBB-L/cinema-manager",
         "DayuanJiang/next-ai-draw-io",
+        "debpalash/VoiceStudio",
         "DeusData/codebase-memory-mcp",
         "dexhunter/seedance2-skill",
         "DietrichGebert/ponytail",
@@ -1719,6 +1730,7 @@
         "Felo-Inc/felo-skills",
         "Fincept-Corporation/FinceptTerminal",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "frank890417/WebToe",
         "freestylefly/awesome-gpt-image-2",
         "garrytan/gstack",
@@ -1828,7 +1840,6 @@
         "presenton/presenton",
         "punkpeye/awesome-mcp-servers",
         "qiayue/Twitter-Trend-Radar",
-        "reconurge/flowsint",
         "Renhuai123/ziwei-doushu",
         "rustdesk/rustdesk",
         "Sac-Y/Jev-cu",
@@ -1919,6 +1930,7 @@
         "cloudflare/agentic-inbox",
         "Comfy-Org/ComfyUI",
         "Fincept-Corporation/FinceptTerminal",
+        "flowsint/flowsint",
         "GyulyVGC/sniffnet",
         "k2-fsa/OmniVoice",
         "kdsz001/OpenWiki",
@@ -1931,7 +1943,6 @@
         "nerfstudio-project/nerfstudio",
         "open-webui/open-webui",
         "OpenBMB/VoxCPM",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "TauricResearch/TradingAgents",
@@ -1959,6 +1970,7 @@
         "cloudflare/security-audit-skill",
         "crewAIInc/crewAI",
         "DayuanJiang/next-ai-draw-io",
+        "debpalash/VoiceStudio",
         "dexhunter/seedance2-skill",
         "Diolinux/PhotoGIMP",
         "dongmingxuan2012-crypto/ai-copyright-self-check-skill",
@@ -2178,8 +2190,10 @@
         "cloudflare/security-audit-skill",
         "Comfy-Org/ComfyUI",
         "D4Vinci/Scrapling",
+        "debpalash/VoiceStudio",
         "Fincept-Corporation/FinceptTerminal",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "GoogleChrome/lighthouse",
         "GyulyVGC/sniffnet",
         "Hao0321/claude-skill-social-post",
@@ -2203,7 +2217,6 @@
         "OpenBMB/VoxCPM",
         "Panniantong/Agent-Reach",
         "pbakaus/impeccable",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "TauricResearch/TradingAgents",
@@ -2542,6 +2555,7 @@
       ],
       "capability:audio-speech": [
         "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio",
         "Hao0321/claude-skill-social-post",
         "harry0703/MoneyPrinterTurbo",
         "hugohe3/ppt-master",
@@ -2561,12 +2575,12 @@
         "CopilotKit/OpenBot",
         "D4Vinci/Scrapling",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "JCodesMore/ai-website-cloner-template",
         "koala73/worldmonitor",
         "laramies/theHarvester",
         "NanmiCoder/MediaCrawler",
         "Panniantong/Agent-Reach",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "unclecode/crawl4ai"
@@ -2642,6 +2656,7 @@
       "capability:design-prototyping": [
         "bryanyzhu/agentic-ai-system-course",
         "cathrynlavery/diagram-design",
+        "debpalash/VoiceStudio",
         "emilkowalski/skills",
         "Fincept-Corporation/FinceptTerminal",
         "frank890417/WebToe",
@@ -2892,6 +2907,7 @@
         "chaitin/SafeLine",
         "cloudflare/security-audit-skill",
         "dongmingxuan2012-crypto/ai-copyright-self-check-skill",
+        "flowsint/flowsint",
         "GoogleChrome/lighthouse",
         "GyulyVGC/sniffnet",
         "koala73/worldmonitor",
@@ -2901,7 +2917,6 @@
         "nczz/freego-wp",
         "nerfstudio-project/nerfstudio",
         "pbakaus/impeccable",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "VAST-AI-Research/TripoSR",
@@ -2914,6 +2929,7 @@
         "averygan/reclip",
         "chaitin/SafeLine",
         "cloudflare/agentic-inbox",
+        "debpalash/VoiceStudio",
         "kdsz001/OpenWiki",
         "LibreChat-AI/LibreChat",
         "monoscope-tech/monoscope",
@@ -2955,6 +2971,7 @@
         "averygan/reclip",
         "browser-use/video-use",
         "cclank/lanshu-create-ai-presenter-video",
+        "debpalash/VoiceStudio",
         "dexhunter/seedance2-skill",
         "duixcom/Duix-Avatar",
         "Hao0321/video-autopilot-kit",
@@ -2980,6 +2997,7 @@
         "composio-community/awesome-codex-skills",
         "CopilotKit/OpenBot",
         "D4Vinci/Scrapling",
+        "debpalash/VoiceStudio",
         "DeusData/codebase-memory-mcp",
         "eyaltoledano/claude-task-master",
         "freestylefly/awesome-gpt-image-2",
@@ -3150,6 +3168,7 @@
       ],
       "category:audio-speech": [
         "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio",
         "Hao0321/claude-skill-social-post",
         "harry0703/MoneyPrinterTurbo",
         "hugohe3/ppt-master",
@@ -3172,6 +3191,7 @@
         "composio-community/awesome-codex-skills",
         "CopilotKit/OpenBot",
         "D4Vinci/Scrapling",
+        "debpalash/VoiceStudio",
         "DeusData/codebase-memory-mcp",
         "Evolink-AI/awesome-gpt-image-2-API-Prompts",
         "firecrawl/firecrawl",
@@ -3224,6 +3244,7 @@
         "f/prompts.chat",
         "Fincept-Corporation/FinceptTerminal",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "frank890417/WebToe",
         "google-research/timesfm",
         "Graphify-Labs/graphify",
@@ -3240,7 +3261,6 @@
         "openclaw/openclaw",
         "opengeos/GeoLibre",
         "photoprism/photoprism",
-        "reconurge/flowsint",
         "supabase/supabase",
         "unclecode/crawl4ai",
         "VAST-AI-Research/ShaderAgent",
@@ -3250,6 +3270,7 @@
       "category:design-ui": [
         "bryanyzhu/agentic-ai-system-course",
         "cathrynlavery/diagram-design",
+        "debpalash/VoiceStudio",
         "emilkowalski/skills",
         "Fincept-Corporation/FinceptTerminal",
         "frank890417/WebToe",
@@ -3505,6 +3526,7 @@
         "cloudflare/security-audit-skill",
         "dongmingxuan2012-crypto/ai-copyright-self-check-skill",
         "f/prompts.chat",
+        "flowsint/flowsint",
         "GoogleChrome/lighthouse",
         "GyulyVGC/sniffnet",
         "koala73/worldmonitor",
@@ -3514,7 +3536,6 @@
         "nczz/freego-wp",
         "nerfstudio-project/nerfstudio",
         "pbakaus/impeccable",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "VAST-AI-Research/TripoSR",
@@ -3581,6 +3602,7 @@
         "averygan/reclip",
         "browser-use/video-use",
         "cclank/lanshu-create-ai-presenter-video",
+        "debpalash/VoiceStudio",
         "dexhunter/seedance2-skill",
         "duixcom/Duix-Avatar",
         "Hao0321/video-autopilot-kit",
@@ -3775,6 +3797,7 @@
         "D4Vinci/Scrapling",
         "daman-ovo-0404/tarot-skill",
         "DavidBB-L/cinema-manager",
+        "debpalash/VoiceStudio",
         "Diolinux/PhotoGIMP",
         "dontbesilent2025/dbskill",
         "Evolink-AI/awesome-gpt-image-2-API-Prompts",
@@ -3881,6 +3904,7 @@
         "evex-dev/linejs",
         "excalidraw/excalidraw",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "frank890417/WebToe",
         "garrytan/gstack",
         "GoogleCloudPlatform/knowledge-catalog",
@@ -3912,7 +3936,6 @@
         "pingdotgg/t3code",
         "pmndrs/react-three-fiber",
         "presenton/presenton",
-        "reconurge/flowsint",
         "Renhuai123/ziwei-doushu",
         "stablyai/orca",
         "Stirling-Tools/Stirling-PDF",
@@ -3974,6 +3997,7 @@
         "daman-ovo-0404/tarot-skill",
         "DavidBB-L/cinema-manager",
         "DayuanJiang/next-ai-draw-io",
+        "debpalash/VoiceStudio",
         "DeusData/codebase-memory-mcp",
         "dexhunter/seedance2-skill",
         "DietrichGebert/ponytail",
@@ -3992,6 +4016,7 @@
         "Felo-Inc/felo-skills",
         "Fincept-Corporation/FinceptTerminal",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "frank890417/WebToe",
         "freestylefly/awesome-gpt-image-2",
         "garrytan/gstack",
@@ -4101,7 +4126,6 @@
         "presenton/presenton",
         "punkpeye/awesome-mcp-servers",
         "qiayue/Twitter-Trend-Radar",
-        "reconurge/flowsint",
         "Renhuai123/ziwei-doushu",
         "rustdesk/rustdesk",
         "Sac-Y/Jev-cu",
@@ -4197,8 +4221,10 @@
         "cloudflare/security-audit-skill",
         "Comfy-Org/ComfyUI",
         "D4Vinci/Scrapling",
+        "debpalash/VoiceStudio",
         "Fincept-Corporation/FinceptTerminal",
         "firecrawl/firecrawl",
+        "flowsint/flowsint",
         "GoogleChrome/lighthouse",
         "GyulyVGC/sniffnet",
         "Hao0321/claude-skill-social-post",
@@ -4222,7 +4248,6 @@
         "OpenBMB/VoxCPM",
         "Panniantong/Agent-Reach",
         "pbakaus/impeccable",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret",
         "TauricResearch/TradingAgents",
@@ -4611,6 +4636,7 @@
         "crewAIInc/crewAI",
         "D4Vinci/Scrapling",
         "DayuanJiang/next-ai-draw-io",
+        "debpalash/VoiceStudio",
         "eyaltoledano/claude-task-master",
         "f/prompts.chat",
         "firecrawl/firecrawl",
@@ -4929,7 +4955,8 @@
         "OpenBMB/VoxCPM"
       ],
       "topic:audiobook": [
-        "abus-aikorea/voice-pro"
+        "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio"
       ],
       "topic:audit": [
         "GoogleChrome/lighthouse"
@@ -5527,6 +5554,9 @@
       "topic:cti": [
         "smicallef/spiderfoot"
       ],
+      "topic:cuda": [
+        "debpalash/VoiceStudio"
+      ],
       "topic:cursor": [
         "addyosmani/agent-skills",
         "DeusData/codebase-memory-mcp",
@@ -5760,6 +5790,9 @@
       "topic:dsl": [
         "hypit-ai/hypit"
       ],
+      "topic:dubbing": [
+        "debpalash/VoiceStudio"
+      ],
       "topic:duckdb": [
         "opengeos/GeoLibre"
       ],
@@ -5796,6 +5829,9 @@
       ],
       "topic:elevenlabs": [
         "OpenMontageInc/OpenMontage"
+      ],
+      "topic:elevenlabs-alternative": [
+        "debpalash/VoiceStudio"
       ],
       "topic:emails": [
         "laramies/theHarvester"
@@ -6231,6 +6267,9 @@
       "topic:http-flood": [
         "chaitin/SafeLine"
       ],
+      "topic:huggingface": [
+        "debpalash/VoiceStudio"
+      ],
       "topic:hunyuan3d": [
         "Tencent-Hunyuan/Hunyuan3D-2"
       ],
@@ -6315,7 +6354,7 @@
         "ai-job-search-dev/ai-job-search"
       ],
       "topic:investigation": [
-        "reconurge/flowsint",
+        "flowsint/flowsint",
         "soxoj/maigret"
       ],
       "topic:investment": [
@@ -6504,6 +6543,7 @@
         "Shubhamsaboo/awesome-llm-apps"
       ],
       "topic:local-first": [
+        "debpalash/VoiceStudio",
         "nexu-io/open-design"
       ],
       "topic:logs": [
@@ -6678,6 +6718,9 @@
       ],
       "topic:mistral": [
         "ollama/ollama"
+      ],
+      "topic:mlx": [
+        "debpalash/VoiceStudio"
       ],
       "topic:mobile-app": [
         "stablyai/orca"
@@ -6872,6 +6915,9 @@
       "topic:ollama-webui": [
         "open-webui/open-webui"
       ],
+      "topic:omnivoice-studio": [
+        "debpalash/VoiceStudio"
+      ],
       "topic:open-design": [
         "nexu-io/codex-slides",
         "nexu-io/html-video"
@@ -6959,9 +7005,9 @@
       "topic:osint": [
         "antoniaci/blackbird",
         "arxhr007/Aliens_eye",
+        "flowsint/flowsint",
         "koala73/worldmonitor",
         "laramies/theHarvester",
-        "reconurge/flowsint",
         "smicallef/spiderfoot",
         "soxoj/maigret"
       ],
@@ -7236,6 +7282,7 @@
         "browser-use/browser-use",
         "Comfy-Org/ComfyUI",
         "D4Vinci/Scrapling",
+        "flowsint/flowsint",
         "Hao0321/video-autopilot-kit",
         "harry0703/MoneyPrinterTurbo",
         "langchain-ai/langgraph",
@@ -7247,7 +7294,6 @@
         "OpenBMB/VoxCPM",
         "OpenMontageInc/OpenMontage",
         "Panniantong/Agent-Reach",
-        "reconurge/flowsint",
         "shareAI-lab/learn-claude-code",
         "shefq/blendrelay-mcp",
         "Shubhamsaboo/awesome-llm-apps",
@@ -7330,8 +7376,8 @@
         "supabase/supabase"
       ],
       "topic:recon": [
+        "flowsint/flowsint",
         "laramies/theHarvester",
-        "reconurge/flowsint",
         "smicallef/spiderfoot"
       ],
       "topic:reconnaissance": [
@@ -7605,7 +7651,8 @@
         "OpenBMB/VoxCPM"
       ],
       "topic:speech-to-text": [
-        "abus-aikorea/voice-pro"
+        "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio"
       ],
       "topic:sql-injection": [
         "chaitin/SafeLine"
@@ -7765,6 +7812,7 @@
       ],
       "topic:text-to-speech": [
         "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio",
         "harry0703/MoneyPrinterTurbo",
         "OpenBMB/VoxCPM",
         "OpenMontageInc/OpenMontage"
@@ -7848,7 +7896,11 @@
         "nextlevelbuilder/ui-ux-pro-max-skill"
       ],
       "topic:transcription": [
-        "abus-aikorea/voice-pro"
+        "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio"
+      ],
+      "topic:translate": [
+        "debpalash/VoiceStudio"
       ],
       "topic:translator": [
         "abus-aikorea/voice-pro"
@@ -7862,6 +7914,7 @@
       ],
       "topic:tts": [
         "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio",
         "OpenBMB/VoxCPM"
       ],
       "topic:tts-model": [
@@ -8038,8 +8091,12 @@
       "topic:vnc": [
         "rustdesk/rustdesk"
       ],
+      "topic:voice-ai": [
+        "debpalash/VoiceStudio"
+      ],
       "topic:voice-cloning": [
         "abus-aikorea/voice-pro",
+        "debpalash/VoiceStudio",
         "OpenBMB/VoxCPM"
       ],
       "topic:voice-conversion": [
@@ -8047,6 +8104,12 @@
       ],
       "topic:voice-design": [
         "OpenBMB/VoxCPM"
+      ],
+      "topic:voice-generation": [
+        "debpalash/VoiceStudio"
+      ],
+      "topic:voicestudio": [
+        "debpalash/VoiceStudio"
       ],
       "topic:voxcpm": [
         "OpenBMB/VoxCPM"
@@ -8178,6 +8241,7 @@
         "wpscanteam/wpscan"
       ],
       "topic:workflow": [
+        "debpalash/VoiceStudio",
         "n8n-io/n8n"
       ],
       "topic:workflow-automation": [
@@ -8269,7 +8333,7 @@
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-02T22:05:24Z",
-      "updated_at": "2026-12-07T09:17:18Z",
+      "updated_at": "2026-12-08T11:02:46Z",
       "pushed_at": "2026-12-07T05:23:37Z",
       "archived": false,
       "disabled": false,
@@ -8367,8 +8431,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -8428,12 +8492,12 @@
         "cursor",
         "skills"
       ],
-      "stars": 123199,
-      "forks": 12811,
+      "stars": 123481,
+      "forks": 12839,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-08T16:31:39Z",
-      "updated_at": "2026-12-07T12:44:34Z",
+      "updated_at": "2026-12-08T14:08:52Z",
       "pushed_at": "2026-12-03T05:46:19Z",
       "archived": false,
       "disabled": false,
@@ -8529,8 +8593,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 4,
-        "reason": "距離最近 push 約 4 天。"
+        "days_since_push": 5,
+        "reason": "距離最近 push 約 5 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -8577,12 +8641,12 @@
       "topics": [
         "agent-skills"
       ],
-      "stars": 205362,
-      "forks": 24069,
+      "stars": 205771,
+      "forks": 24108,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-06-16T07:18:42Z",
-      "updated_at": "2026-12-07T13:07:21Z",
+      "updated_at": "2026-12-08T14:10:38Z",
       "pushed_at": "2026-12-04T17:29:03Z",
       "archived": false,
       "disabled": false,
@@ -8658,8 +8722,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 3,
+        "reason": "距離最近 push 約 3 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -8703,12 +8767,12 @@
       "description": "Codex++ tweak system for the Codex desktop app",
       "language": "JavaScript",
       "topics": [],
-      "stars": 3772,
+      "stars": 3773,
       "forks": 215,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-20T17:47:20Z",
-      "updated_at": "2026-12-07T06:05:36Z",
+      "updated_at": "2026-12-08T10:34:47Z",
       "pushed_at": "2026-10-15T18:50:49Z",
       "archived": false,
       "disabled": false,
@@ -8767,8 +8831,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 52,
-        "reason": "距離最近 push 約 52 天。"
+        "days_since_push": 53,
+        "reason": "距離最近 push 約 53 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -8792,12 +8856,12 @@
       "description": "Codex-integrated infinite canvas for AI image generation, annotation, and iterative editing.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 239,
+      "stars": 240,
       "forks": 33,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-21T16:25:20Z",
-      "updated_at": "2026-12-06T00:39:18Z",
+      "updated_at": "2026-12-08T05:45:10Z",
       "pushed_at": "2026-06-24T16:36:28Z",
       "archived": false,
       "disabled": false,
@@ -8856,8 +8920,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 165,
-        "reason": "距離最近 push 約 165 天。"
+        "days_since_push": 166,
+        "reason": "距離最近 push 約 166 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -8906,13 +8970,13 @@
         "web-automation",
         "web-scraping"
       ],
-      "stars": 122952,
-      "forks": 13777,
+      "stars": 123037,
+      "forks": 13788,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:47:11Z",
-      "updated_at": "2026-12-07T13:02:59Z",
-      "pushed_at": "2026-12-07T11:28:10Z",
+      "updated_at": "2026-12-08T13:57:20Z",
+      "pushed_at": "2026-12-07T17:30:46Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -9118,12 +9182,12 @@
         "vision",
         "vlm"
       ],
-      "stars": 39608,
-      "forks": 4074,
+      "stars": 39610,
+      "forks": 4077,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-16T18:20:12Z",
-      "updated_at": "2026-12-07T07:22:10Z",
+      "updated_at": "2026-12-08T13:35:29Z",
       "pushed_at": "2026-10-09T01:29:53Z",
       "archived": true,
       "disabled": false,
@@ -9282,13 +9346,13 @@
         "generative-ui",
         "mcp"
       ],
-      "stars": 14832,
-      "forks": 1884,
+      "stars": 14902,
+      "forks": 1895,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-22T21:38:04Z",
-      "updated_at": "2026-12-07T12:52:28Z",
-      "pushed_at": "2026-12-07T11:29:28Z",
+      "updated_at": "2026-12-08T14:09:35Z",
+      "pushed_at": "2026-12-08T13:09:55Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -9525,8 +9589,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 179,
-        "reason": "距離最近 push 約 179 天。"
+        "days_since_push": 180,
+        "reason": "距離最近 push 約 180 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -9580,13 +9644,13 @@
         "mcp-server",
         "nextjs"
       ],
-      "stars": 37409,
-      "forks": 3856,
+      "stars": 37445,
+      "forks": 3860,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:23:08Z",
-      "updated_at": "2026-12-07T13:01:40Z",
-      "pushed_at": "2026-12-06T17:58:59Z",
+      "updated_at": "2026-12-08T13:37:23Z",
+      "pushed_at": "2026-12-08T06:52:47Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -9734,12 +9798,12 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 206326,
-      "forks": 11912,
+      "stars": 207012,
+      "forks": 11965,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-17T17:45:03Z",
-      "updated_at": "2026-12-07T13:04:11Z",
+      "updated_at": "2026-12-08T14:14:58Z",
       "pushed_at": "2026-11-22T02:31:58Z",
       "archived": false,
       "disabled": false,
@@ -9849,8 +9913,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 15,
-        "reason": "距離最近 push 約 15 天。"
+        "days_since_push": 16,
+        "reason": "距離最近 push 約 16 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -9974,8 +10038,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 252,
-        "reason": "距離最近 push 約 252 天。"
+        "days_since_push": 253,
+        "reason": "距離最近 push 約 253 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -9999,12 +10063,12 @@
       "description": "dontbesilent 的商业诊断 Skills",
       "language": "Python",
       "topics": [],
-      "stars": 11681,
-      "forks": 1352,
+      "stars": 11697,
+      "forks": 1354,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-06-07T10:15:42Z",
-      "updated_at": "2026-12-07T09:47:48Z",
+      "updated_at": "2026-12-08T13:47:48Z",
       "pushed_at": "2026-12-05T04:43:50Z",
       "archived": false,
       "disabled": false,
@@ -10071,8 +10135,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 3,
+        "reason": "距離最近 push 約 3 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -10103,12 +10167,12 @@
       "description": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
       "language": "JavaScript",
       "topics": [],
-      "stars": 7536,
-      "forks": 1071,
+      "stars": 7575,
+      "forks": 1076,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-09-06T06:21:35Z",
-      "updated_at": "2026-12-07T12:57:39Z",
+      "updated_at": "2026-12-08T13:57:45Z",
       "pushed_at": "2026-11-09T14:58:55Z",
       "archived": false,
       "disabled": false,
@@ -10180,8 +10244,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 27,
-        "reason": "距離最近 push 約 27 天。"
+        "days_since_push": 28,
+        "reason": "距離最近 push 約 28 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -10290,8 +10354,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 138,
-        "reason": "距離最近 push 約 138 天。"
+        "days_since_push": 139,
+        "reason": "距離最近 push 約 139 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -10334,13 +10398,13 @@
         "code-review",
         "codex"
       ],
-      "stars": 142784,
-      "forks": 21258,
+      "stars": 142895,
+      "forks": 21269,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-10T06:48:41Z",
-      "updated_at": "2026-12-07T12:44:47Z",
-      "pushed_at": "2026-12-07T12:31:42Z",
+      "updated_at": "2026-12-08T14:05:08Z",
+      "pushed_at": "2026-12-08T14:15:10Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -10501,13 +10565,13 @@
         "googlecloud",
         "skills"
       ],
-      "stars": 25727,
-      "forks": 2126,
+      "stars": 25798,
+      "forks": 2131,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T20:34:56Z",
-      "updated_at": "2026-12-07T12:51:22Z",
-      "pushed_at": "2026-12-07T10:28:52Z",
+      "updated_at": "2026-12-08T14:12:10Z",
+      "pushed_at": "2026-12-08T07:28:03Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -10632,13 +10696,13 @@
         "technical-debt",
         "test-quality"
       ],
-      "stars": 1605,
+      "stars": 1607,
       "forks": 77,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-07T10:22:24Z",
-      "updated_at": "2026-12-07T05:22:38Z",
-      "pushed_at": "2026-12-05T02:54:02Z",
+      "updated_at": "2026-12-08T02:31:19Z",
+      "pushed_at": "2026-12-07T13:30:27Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -10747,8 +10811,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -10872,8 +10936,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 90,
-        "reason": "距離最近 push 約 90 天。"
+        "days_since_push": 91,
+        "reason": "距離最近 push 約 91 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -10909,12 +10973,12 @@
         "codex-skills",
         "openclaw-skills"
       ],
-      "stars": 28272,
-      "forks": 3061,
+      "stars": 28301,
+      "forks": 3065,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-06T06:41:16Z",
-      "updated_at": "2026-12-07T12:07:07Z",
+      "updated_at": "2026-12-08T14:09:25Z",
       "pushed_at": "2026-11-20T05:47:41Z",
       "archived": false,
       "disabled": false,
@@ -10990,8 +11054,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 17,
-        "reason": "距離最近 push 約 17 天。"
+        "days_since_push": 18,
+        "reason": "距離最近 push 約 18 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -11110,8 +11174,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 93,
-        "reason": "距離最近 push 約 93 天。"
+        "days_since_push": 94,
+        "reason": "距離最近 push 約 94 天。"
       },
       "risks": {
         "highest_level": "low",
@@ -11146,12 +11210,12 @@
         "ai",
         "skills"
       ],
-      "stars": 2277,
+      "stars": 2287,
       "forks": 244,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-10T19:20:11Z",
-      "updated_at": "2026-12-07T11:52:53Z",
+      "updated_at": "2026-12-08T13:36:54Z",
       "pushed_at": "2026-11-24T10:49:52Z",
       "archived": false,
       "disabled": false,
@@ -11221,8 +11285,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 13,
-        "reason": "距離最近 push 約 13 天。"
+        "days_since_push": 14,
+        "reason": "距離最近 push 約 14 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -11266,13 +11330,13 @@
         "skill",
         "tokens"
       ],
-      "stars": 125362,
-      "forks": 7360,
+      "stars": 125562,
+      "forks": 7367,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-07-10T06:49:22Z",
-      "updated_at": "2026-12-07T13:03:11Z",
-      "pushed_at": "2026-12-07T01:26:02Z",
+      "updated_at": "2026-12-08T14:10:54Z",
+      "pushed_at": "2026-12-08T11:03:34Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -11394,13 +11458,13 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 341695,
-      "forks": 29006,
+      "stars": 342589,
+      "forks": 29093,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-10T06:47:47Z",
-      "updated_at": "2026-12-07T13:08:02Z",
-      "pushed_at": "2026-12-07T11:12:22Z",
+      "updated_at": "2026-12-08T14:13:24Z",
+      "pushed_at": "2026-12-08T09:20:06Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -11570,8 +11634,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 168,
-        "reason": "距離最近 push 約 168 天。"
+        "days_since_push": 169,
+        "reason": "距離最近 push 約 169 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -11602,12 +11666,12 @@
       "description": "yinyuan-skills",
       "language": null,
       "topics": [],
-      "stars": 671,
-      "forks": 122,
+      "stars": 672,
+      "forks": 123,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-08-25T06:27:55Z",
-      "updated_at": "2026-12-06T05:35:44Z",
+      "updated_at": "2026-12-07T15:56:54Z",
       "pushed_at": "2026-04-05T08:09:38Z",
       "archived": false,
       "disabled": false,
@@ -11669,8 +11733,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 246,
-        "reason": "距離最近 push 約 246 天。"
+        "days_since_push": 247,
+        "reason": "距離最近 push 約 247 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -11700,12 +11764,12 @@
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": null,
       "topics": [],
-      "stars": 239117,
-      "forks": 23750,
+      "stars": 239396,
+      "forks": 23788,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-06-17T07:24:39Z",
-      "updated_at": "2026-12-07T13:08:08Z",
+      "updated_at": "2026-12-08T14:14:43Z",
       "pushed_at": "2026-04-20T10:05:04Z",
       "archived": false,
       "disabled": false,
@@ -11788,8 +11852,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 231,
-        "reason": "距離最近 push 約 231 天。"
+        "days_since_push": 232,
+        "reason": "距離最近 push 約 232 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -11842,13 +11906,13 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "stars": 334226,
-      "forks": 29944,
+      "stars": 334803,
+      "forks": 29910,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-08T04:11:27Z",
-      "updated_at": "2026-12-07T13:08:07Z",
-      "pushed_at": "2026-11-28T05:13:56Z",
+      "updated_at": "2026-12-08T14:14:35Z",
+      "pushed_at": "2026-12-08T04:44:40Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -11947,8 +12011,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 9,
-        "reason": "距離最近 push 約 9 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -12005,13 +12069,13 @@
         "ollama",
         "qwen"
       ],
-      "stars": 189461,
-      "forks": 19450,
+      "stars": 189589,
+      "forks": 19469,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-15T21:18:03Z",
-      "updated_at": "2026-12-07T13:08:39Z",
-      "pushed_at": "2026-12-07T05:28:56Z",
+      "updated_at": "2026-12-08T13:59:11Z",
+      "pushed_at": "2026-12-08T04:56:14Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -12115,12 +12179,12 @@
       "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
       "language": "Python",
       "topics": [],
-      "stars": 24519,
-      "forks": 1504,
+      "stars": 24578,
+      "forks": 1509,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-07T10:15:33Z",
-      "updated_at": "2026-12-07T12:48:30Z",
+      "updated_at": "2026-12-08T14:14:39Z",
       "pushed_at": "2026-09-23T02:24:28Z",
       "archived": false,
       "disabled": false,
@@ -12187,8 +12251,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 75,
-        "reason": "距離最近 push 約 75 天。"
+        "days_since_push": 76,
+        "reason": "距離最近 push 約 76 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -12234,13 +12298,13 @@
         "code",
         "vibe-coding"
       ],
-      "stars": 91853,
-      "forks": 15766,
+      "stars": 93143,
+      "forks": 15936,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-11-17T19:39:37Z",
-      "updated_at": "2026-12-07T13:09:06Z",
-      "pushed_at": "2026-12-07T13:08:57Z",
+      "updated_at": "2026-12-08T14:14:52Z",
+      "pushed_at": "2026-12-08T14:10:09Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -12391,13 +12455,13 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 162222,
-      "forks": 10423,
+      "stars": 165642,
+      "forks": 10638,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-07T20:13:43Z",
-      "updated_at": "2026-12-07T13:09:19Z",
-      "pushed_at": "2026-12-07T13:06:49Z",
+      "updated_at": "2026-12-08T14:14:46Z",
+      "pushed_at": "2026-12-08T14:13:44Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -12618,8 +12682,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 77,
-        "reason": "距離最近 push 約 77 天。"
+        "days_since_push": 78,
+        "reason": "距離最近 push 約 78 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -12651,13 +12715,13 @@
         "python",
         "webhook"
       ],
-      "stars": 15763,
-      "forks": 2302,
+      "stars": 15785,
+      "forks": 2306,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-13T13:51:56Z",
-      "updated_at": "2026-12-07T12:39:20Z",
-      "pushed_at": "2026-12-07T07:16:19Z",
+      "updated_at": "2026-12-08T13:29:16Z",
+      "pushed_at": "2026-12-08T08:11:03Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -12799,12 +12863,12 @@
       "description": "Agent skills for building with TypeSafe's System One API",
       "language": null,
       "topics": [],
-      "stars": 2940,
+      "stars": 2941,
       "forks": 194,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-22T21:37:10Z",
-      "updated_at": "2026-12-07T09:21:47Z",
+      "updated_at": "2026-12-08T07:06:31Z",
       "pushed_at": "2026-10-23T21:40:54Z",
       "archived": false,
       "disabled": false,
@@ -12877,8 +12941,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 44,
-        "reason": "距離最近 push 約 44 天。"
+        "days_since_push": 45,
+        "reason": "距離最近 push 約 45 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -12920,12 +12984,12 @@
         "vibe-coding",
         "vibe-motion"
       ],
-      "stars": 2530,
-      "forks": 150,
+      "stars": 2577,
+      "forks": 151,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-09-15T21:11:49Z",
-      "updated_at": "2026-12-07T12:50:08Z",
+      "updated_at": "2026-12-08T13:23:13Z",
       "pushed_at": "2026-11-11T05:40:34Z",
       "archived": false,
       "disabled": false,
@@ -13022,8 +13086,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 26,
-        "reason": "距離最近 push 約 26 天。"
+        "days_since_push": 27,
+        "reason": "距離最近 push 約 27 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -13067,12 +13131,12 @@
       "description": null,
       "language": "Python",
       "topics": [],
-      "stars": 907,
+      "stars": 908,
       "forks": 144,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-06-10T16:51:09Z",
-      "updated_at": "2026-12-06T04:17:43Z",
+      "updated_at": "2026-12-07T17:32:09Z",
       "pushed_at": "2026-09-11T15:17:19Z",
       "archived": false,
       "disabled": false,
@@ -13139,8 +13203,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 86,
-        "reason": "距離最近 push 約 86 天。"
+        "days_since_push": 87,
+        "reason": "距離最近 push 約 87 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -13177,12 +13241,12 @@
       "description": "堪舆子 · 传统风水顾问 Claude Code Skill —— 三元玄空飞星、八宅明镜、择日学",
       "language": "Python",
       "topics": [],
-      "stars": 650,
-      "forks": 102,
+      "stars": 652,
+      "forks": 103,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-11-18T18:57:15Z",
-      "updated_at": "2026-12-07T06:58:32Z",
+      "updated_at": "2026-12-07T19:14:51Z",
       "pushed_at": "2026-11-24T05:17:22Z",
       "archived": false,
       "disabled": false,
@@ -13241,8 +13305,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 13,
-        "reason": "距離最近 push 約 13 天。"
+        "days_since_push": 14,
+        "reason": "距離最近 push 約 14 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -13279,12 +13343,12 @@
       "description": "手绘风格编号画廊与双语提示词 Skill",
       "language": "HTML",
       "topics": [],
-      "stars": 8606,
-      "forks": 1015,
+      "stars": 8648,
+      "forks": 1019,
       "license": "NOASSERTION",
       "default_branch": "master",
       "starred_at": "2026-09-10T17:37:36Z",
-      "updated_at": "2026-12-07T12:59:47Z",
+      "updated_at": "2026-12-08T14:03:23Z",
       "pushed_at": "2026-12-01T13:56:01Z",
       "archived": false,
       "disabled": false,
@@ -13351,8 +13415,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 5,
-        "reason": "距離最近 push 約 5 天。"
+        "days_since_push": 7,
+        "reason": "距離最近 push 約 7 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -13393,12 +13457,12 @@
         "skill-engineering",
         "workflow-automation"
       ],
-      "stars": 2742,
+      "stars": 2743,
       "forks": 258,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-02T14:53:20Z",
-      "updated_at": "2026-12-07T06:55:16Z",
+      "updated_at": "2026-12-07T19:11:58Z",
       "pushed_at": "2026-11-09T13:15:28Z",
       "archived": false,
       "disabled": false,
@@ -13511,8 +13575,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 27,
-        "reason": "距離最近 push 約 27 天。"
+        "days_since_push": 29,
+        "reason": "距離最近 push 約 29 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -13574,13 +13638,13 @@
         "whisperx",
         "yt-dlp"
       ],
-      "stars": 13513,
-      "forks": 1930,
+      "stars": 13514,
+      "forks": 1929,
       "license": "GPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-06-07T16:30:20Z",
-      "updated_at": "2026-12-07T08:29:20Z",
-      "pushed_at": "2026-07-13T01:28:10Z",
+      "updated_at": "2026-12-08T09:33:51Z",
+      "pushed_at": "2026-12-08T12:03:40Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -13705,8 +13769,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 147,
-        "reason": "距離最近 push 約 147 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -13772,6 +13836,249 @@
       "search_text": "abus-aikorea/voice-pro gradio webui for creators and developers, featuring key tts (edge-tts, kokoro) and zero-shot voice cloning (e2 & f5-tts, cosyvoice), with whisper audio processing, youtube download, demucs vocal isolation, and multilingual translation. python audiobook faster-whisper gradio karaoke podcasts speech-recognition speech-synthesis speech-to-text subtitles text-to-speech transcription translator tts voice-cloning voice-conversion webui whisper whisperx yt-dlp 語音、音訊與轉錄 影片與媒體製作 web、桌面與平台 語音生成、辨識與轉錄 影片生成、剪輯與轉檔 內容企劃與社群發布 本機或自架應用 進行語音合成或辨識 轉錄、翻譯或配音 產生、剪輯或轉檔影片 建立字幕與短影音流程 規劃與製作內容 建立社群發布流程 capability:audio-speech capability:content-publishing capability:self-hosted-app capability:video-production category:audio-speech category:video-media category:web-platform language:python maintenance:active risk:high topic:audiobook topic:faster-whisper topic:gradio topic:karaoke topic:podcasts topic:speech-recognition topic:speech-synthesis topic:speech-to-text topic:subtitles topic:text-to-speech topic:transcription topic:translator topic:tts topic:voice-cloning topic:voice-conversion topic:webui topic:whisper topic:whisperx topic:yt-dlp"
     },
     {
+      "full_name": "debpalash/VoiceStudio",
+      "name": "VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "homepage": "https://voicestudio.sh",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "stars": 124504,
+      "forks": 13976,
+      "license": "AGPL-3.0",
+      "default_branch": "main",
+      "starred_at": "2026-06-06T20:29:45Z",
+      "updated_at": "2026-12-08T14:10:29Z",
+      "pushed_at": "2026-12-06T23:20:41Z",
+      "archived": false,
+      "disabled": false,
+      "primary_category": {
+        "id": "audio-speech",
+        "label": "語音、音訊與轉錄",
+        "confidence": "high",
+        "evidence": [
+          "audio",
+          "voice",
+          "speech",
+          "tts",
+          "text-to-speech",
+          "speech-to-text"
+        ]
+      },
+      "categories": [
+        {
+          "id": "audio-speech",
+          "label": "語音、音訊與轉錄",
+          "confidence": "high",
+          "evidence": [
+            "audio",
+            "voice",
+            "speech",
+            "tts",
+            "text-to-speech",
+            "speech-to-text"
+          ]
+        },
+        {
+          "id": "automation-integration",
+          "label": "自動化與整合",
+          "confidence": "low",
+          "evidence": [
+            "workflow"
+          ]
+        },
+        {
+          "id": "design-ui",
+          "label": "設計、UI 與前端",
+          "confidence": "low",
+          "evidence": [
+            "design"
+          ]
+        },
+        {
+          "id": "video-media",
+          "label": "影片與媒體製作",
+          "confidence": "low",
+          "evidence": [
+            "video"
+          ]
+        }
+      ],
+      "capabilities": [
+        {
+          "id": "audio-speech",
+          "label": "語音生成、辨識與轉錄",
+          "confidence": "high",
+          "evidence": [
+            "audio",
+            "voice",
+            "speech",
+            "tts",
+            "text-to-speech",
+            "speech-to-text"
+          ]
+        },
+        {
+          "id": "workflow-automation",
+          "label": "工作流程自動化",
+          "confidence": "low",
+          "evidence": [
+            "workflow"
+          ]
+        },
+        {
+          "id": "design-prototyping",
+          "label": "設計系統與原型製作",
+          "confidence": "low",
+          "evidence": [
+            "design"
+          ]
+        },
+        {
+          "id": "video-production",
+          "label": "影片生成、剪輯與轉檔",
+          "confidence": "low",
+          "evidence": [
+            "video"
+          ]
+        },
+        {
+          "id": "self-hosted-app",
+          "label": "本機或自架應用",
+          "confidence": "low",
+          "evidence": [
+            "local-first"
+          ]
+        }
+      ],
+      "capability_summary": "主要能力：語音生成、辨識與轉錄、工作流程自動化、設計系統與原型製作。依專案描述：VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "suitable_for": [
+        "進行語音合成或辨識",
+        "轉錄、翻譯或配音",
+        "串接服務與自動化重複工作",
+        "規劃可重跑的工作流程",
+        "設計 UI 或視覺系統",
+        "製作網站與產品原型"
+      ],
+      "installation": {
+        "confidence": "estimated",
+        "methods": [
+          {
+            "kind": "python",
+            "label": "Python 環境",
+            "guidance": "檢查 pyproject.toml、requirements.txt 或 README；建議使用隔離的虛擬環境。"
+          }
+        ],
+        "note": "僅依 GitHub metadata 推定，未讀取各 repository 的安裝文件；執行前必須核對 README 與 Releases。"
+      },
+      "chatgpt_assistance": {
+        "score": 3,
+        "max_score": 5,
+        "level": "中等",
+        "can_help_with": [
+          "規劃轉錄、TTS、翻譯與音訊處理",
+          "拆解流程、撰寫自動化設定與除錯",
+          "產生設計規格、元件與原型程式碼",
+          "規劃腳本、剪輯與轉檔自動化",
+          "解讀部署需求、產生設定與排錯步驟"
+        ],
+        "limitations": [
+          "ChatGPT 未自動讀取該 repository 的 README、程式碼或最新 issues。",
+          "高風險用途仍需人工授權、專業判斷或獨立驗證。"
+        ]
+      },
+      "maintenance": {
+        "status": "active",
+        "label": "活躍",
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
+      },
+      "risks": {
+        "highest_level": "high",
+        "highest_label": "高",
+        "items": [
+          {
+            "code": "sensitive-data",
+            "level": "high",
+            "label": "高",
+            "message": "可能接觸聲音、影像、信件或個人資料；需取得同意並保護憑證與輸出。"
+          },
+          {
+            "code": "compute",
+            "level": "medium",
+            "label": "中",
+            "message": "本機執行可能需要較多 GPU、記憶體、儲存空間或平台相依套件。"
+          },
+          {
+            "code": "external-service",
+            "level": "medium",
+            "label": "中",
+            "message": "部分功能可能需要第三方帳號、API key、付費額度或受服務條款限制。"
+          },
+          {
+            "code": "ai-accuracy",
+            "level": "info",
+            "label": "資訊",
+            "message": "AI 產出可能有幻覺、偏誤或不可重現結果，重要內容需人工驗證。"
+          }
+        ]
+      },
+      "tags": [
+        "capability:audio-speech",
+        "capability:design-prototyping",
+        "capability:self-hosted-app",
+        "capability:video-production",
+        "capability:workflow-automation",
+        "category:audio-speech",
+        "category:automation-integration",
+        "category:design-ui",
+        "category:video-media",
+        "language:python",
+        "maintenance:active",
+        "risk:high",
+        "topic:ai",
+        "topic:audiobook",
+        "topic:cuda",
+        "topic:dubbing",
+        "topic:elevenlabs-alternative",
+        "topic:huggingface",
+        "topic:local-first",
+        "topic:mlx",
+        "topic:omnivoice-studio",
+        "topic:speech-to-text",
+        "topic:text-to-speech",
+        "topic:transcription",
+        "topic:translate",
+        "topic:tts",
+        "topic:voice-ai",
+        "topic:voice-cloning",
+        "topic:voice-generation",
+        "topic:voicestudio",
+        "topic:workflow"
+      ],
+      "search_text": "debpalash/voicestudio voicestudio is the open-source, fully-local elevenlabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. python ai audiobook cuda dubbing elevenlabs-alternative huggingface local-first mlx omnivoice-studio speech-to-text text-to-speech transcription translate tts voice-ai voice-cloning voice-generation voicestudio workflow 語音、音訊與轉錄 自動化與整合 設計、ui 與前端 影片與媒體製作 語音生成、辨識與轉錄 工作流程自動化 設計系統與原型製作 影片生成、剪輯與轉檔 本機或自架應用 進行語音合成或辨識 轉錄、翻譯或配音 串接服務與自動化重複工作 規劃可重跑的工作流程 設計 ui 或視覺系統 製作網站與產品原型 capability:audio-speech capability:design-prototyping capability:self-hosted-app capability:video-production capability:workflow-automation category:audio-speech category:automation-integration category:design-ui category:video-media language:python maintenance:active risk:high topic:ai topic:audiobook topic:cuda topic:dubbing topic:elevenlabs-alternative topic:huggingface topic:local-first topic:mlx topic:omnivoice-studio topic:speech-to-text topic:text-to-speech topic:transcription topic:translate topic:tts topic:voice-ai topic:voice-cloning topic:voice-generation topic:voicestudio topic:workflow"
+    },
+    {
       "full_name": "k2-fsa/OmniVoice",
       "name": "OmniVoice",
       "url": "https://github.com/k2-fsa/OmniVoice",
@@ -13779,12 +14086,12 @@
       "description": "High-Quality Voice Cloning TTS for 600+ Languages",
       "language": "Python",
       "topics": [],
-      "stars": 17848,
-      "forks": 2616,
+      "stars": 17891,
+      "forks": 2622,
       "license": "Apache-2.0",
       "default_branch": "master",
       "starred_at": "2026-09-08T19:00:18Z",
-      "updated_at": "2026-12-07T13:02:37Z",
+      "updated_at": "2026-12-08T13:55:51Z",
       "pushed_at": "2026-11-23T23:08:52Z",
       "archived": false,
       "disabled": false,
@@ -13850,8 +14157,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 13,
-        "reason": "距離最近 push 約 13 天。"
+        "days_since_push": 14,
+        "reason": "距離最近 push 約 14 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -13882,12 +14189,12 @@
       "description": "Open-Source Frontier Voice AI",
       "language": "Python",
       "topics": [],
-      "stars": 57729,
-      "forks": 6519,
+      "stars": 57753,
+      "forks": 6524,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-28T16:53:38Z",
-      "updated_at": "2026-12-07T12:36:14Z",
+      "updated_at": "2026-12-08T13:45:26Z",
       "pushed_at": "2026-10-08T05:29:29Z",
       "archived": false,
       "disabled": false,
@@ -13949,8 +14256,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 60,
-        "reason": "距離最近 push 約 60 天。"
+        "days_since_push": 61,
+        "reason": "距離最近 push 約 61 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -13993,13 +14300,13 @@
         "vrm",
         "vtuber"
       ],
-      "stars": 52138,
-      "forks": 5258,
+      "stars": 52176,
+      "forks": 5269,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:35:16Z",
-      "updated_at": "2026-12-07T12:53:25Z",
-      "pushed_at": "2026-12-07T10:35:53Z",
+      "updated_at": "2026-12-08T14:09:03Z",
+      "pushed_at": "2026-12-08T09:38:03Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -14127,12 +14434,12 @@
         "voice-design",
         "voxcpm"
       ],
-      "stars": 43723,
-      "forks": 4986,
+      "stars": 43769,
+      "forks": 4990,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:05:27Z",
-      "updated_at": "2026-12-07T12:37:13Z",
+      "updated_at": "2026-12-08T13:22:42Z",
       "pushed_at": "2026-11-09T07:36:59Z",
       "archived": false,
       "disabled": false,
@@ -14245,8 +14552,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 28,
-        "reason": "距離最近 push 約 28 天。"
+        "days_since_push": 29,
+        "reason": "距離最近 push 約 29 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -14307,13 +14614,13 @@
         "durable-objects",
         "workflows"
       ],
-      "stars": 6244,
-      "forks": 897,
+      "stars": 6248,
+      "forks": 898,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-08T16:31:08Z",
-      "updated_at": "2026-12-07T12:14:44Z",
-      "pushed_at": "2026-12-07T13:07:28Z",
+      "updated_at": "2026-12-08T07:58:56Z",
+      "pushed_at": "2026-12-08T14:12:48Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -14444,13 +14751,13 @@
         "tool-calling-llm",
         "tool-calls"
       ],
-      "stars": 13397,
-      "forks": 1593,
+      "stars": 13405,
+      "forks": 1598,
       "license": "NOASSERTION",
       "default_branch": "master",
       "starred_at": "2026-06-08T16:32:02Z",
-      "updated_at": "2026-12-07T10:15:20Z",
-      "pushed_at": "2026-12-07T13:04:38Z",
+      "updated_at": "2026-12-08T10:37:34Z",
+      "pushed_at": "2026-12-08T13:47:46Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -14579,13 +14886,13 @@
       "description": "该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.",
       "language": null,
       "topics": [],
-      "stars": 72122,
+      "stars": 72098,
       "forks": 13571,
       "license": null,
       "default_branch": "deprecated",
       "starred_at": "2026-06-24T18:53:44Z",
-      "updated_at": "2026-12-07T12:48:47Z",
-      "pushed_at": "2026-12-07T07:42:15Z",
+      "updated_at": "2026-12-08T13:22:13Z",
+      "pushed_at": "2026-12-08T10:03:09Z",
       "archived": true,
       "disabled": false,
       "primary_category": {
@@ -14690,12 +14997,12 @@
       "description": "An opinionated workflow layer for building, shipping, and operating apps with Hermes Agent",
       "language": "Shell",
       "topics": [],
-      "stars": 901,
+      "stars": 909,
       "forks": 77,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-16T07:01:57Z",
-      "updated_at": "2026-12-06T18:54:10Z",
+      "updated_at": "2026-12-08T13:10:16Z",
       "pushed_at": "2026-11-29T00:59:10Z",
       "archived": false,
       "disabled": false,
@@ -14757,8 +15064,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 8,
-        "reason": "距離最近 push 約 8 天。"
+        "days_since_push": 9,
+        "reason": "距離最近 push 約 9 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -14790,7 +15097,7 @@
       "language": "TypeScript",
       "topics": [],
       "stars": 520,
-      "forks": 97,
+      "forks": 96,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-10-02T15:26:27Z",
@@ -14878,8 +15185,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 58,
-        "reason": "距離最近 push 約 58 天。"
+        "days_since_push": 59,
+        "reason": "距離最近 push 約 59 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -14912,12 +15219,12 @@
       "description": "AI 塔罗占卜 Agent Skill — 78 牌完整牌义、6 种牌阵、牌间关系理论体系、真随机抽牌脚本",
       "language": "Python",
       "topics": [],
-      "stars": 536,
-      "forks": 80,
+      "stars": 537,
+      "forks": 81,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-08-25T06:28:14Z",
-      "updated_at": "2026-12-07T13:06:20Z",
+      "updated_at": "2026-12-08T00:38:05Z",
       "pushed_at": "2026-12-07T00:22:55Z",
       "archived": false,
       "disabled": false,
@@ -15007,8 +15314,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -15055,12 +15362,12 @@
         "qimen-dunjia",
         "ziwei-doushu"
       ],
-      "stars": 2302,
-      "forks": 371,
+      "stars": 2306,
+      "forks": 372,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-08-25T06:27:36Z",
-      "updated_at": "2026-12-07T10:37:38Z",
+      "updated_at": "2026-12-08T12:01:13Z",
       "pushed_at": "2026-12-06T03:15:32Z",
       "archived": false,
       "disabled": false,
@@ -15159,8 +15466,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 1,
-        "reason": "距離最近 push 約 1 天。"
+        "days_since_push": 2,
+        "reason": "距離最近 push 約 2 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -15212,12 +15519,12 @@
       "description": "四柱八字命理分析",
       "language": "Python",
       "topics": [],
-      "stars": 4377,
-      "forks": 657,
+      "stars": 4384,
+      "forks": 658,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-08-25T06:27:47Z",
-      "updated_at": "2026-12-07T13:00:38Z",
+      "updated_at": "2026-12-08T12:44:02Z",
       "pushed_at": "2026-08-17T17:53:04Z",
       "archived": false,
       "disabled": false,
@@ -15293,8 +15600,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 111,
-        "reason": "距離最近 push 約 111 天。"
+        "days_since_push": 112,
+        "reason": "距離最近 push 約 112 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -15337,13 +15644,13 @@
         "zi-wei-dou-shu",
         "ziwei-doushu"
       ],
-      "stars": 20949,
-      "forks": 4079,
+      "stars": 21002,
+      "forks": 4090,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-07T07:26:14Z",
-      "updated_at": "2026-12-07T13:00:42Z",
-      "pushed_at": "2026-12-07T12:25:37Z",
+      "updated_at": "2026-12-08T13:57:04Z",
+      "pushed_at": "2026-12-08T14:07:45Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -15485,13 +15792,13 @@
         "mermaid",
         "svg"
       ],
-      "stars": 80171,
-      "forks": 5580,
+      "stars": 80683,
+      "forks": 5563,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-03T03:05:14Z",
-      "updated_at": "2026-12-07T13:08:42Z",
-      "pushed_at": "2026-12-06T17:35:54Z",
+      "updated_at": "2026-12-08T14:12:34Z",
+      "pushed_at": "2026-12-08T11:13:19Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -15670,13 +15977,13 @@
         "pytorch",
         "stable-diffusion"
       ],
-      "stars": 150330,
-      "forks": 18002,
+      "stars": 150483,
+      "forks": 18029,
       "license": "GPL-3.0",
       "default_branch": "master",
       "starred_at": "2026-09-15T21:17:27Z",
-      "updated_at": "2026-12-07T13:09:11Z",
-      "pushed_at": "2026-12-07T10:39:20Z",
+      "updated_at": "2026-12-08T14:14:15Z",
+      "pushed_at": "2026-12-08T13:19:19Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -15815,13 +16122,13 @@
         "webscraping",
         "xpath"
       ],
-      "stars": 108382,
-      "forks": 11419,
+      "stars": 108511,
+      "forks": 11429,
       "license": "BSD-3-Clause",
       "default_branch": "main",
       "starred_at": "2026-10-02T15:27:15Z",
-      "updated_at": "2026-12-07T13:03:36Z",
-      "pushed_at": "2026-12-07T10:06:06Z",
+      "updated_at": "2026-12-08T14:04:35Z",
+      "pushed_at": "2026-12-08T12:34:31Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -16008,12 +16315,12 @@
       "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
       "language": "Python",
       "topics": [],
-      "stars": 36061,
-      "forks": 3566,
+      "stars": 36080,
+      "forks": 3570,
       "license": "Apache-2.0",
       "default_branch": "master",
       "starred_at": "2026-06-16T18:45:07Z",
-      "updated_at": "2026-12-07T12:25:30Z",
+      "updated_at": "2026-12-08T11:08:54Z",
       "pushed_at": "2026-11-13T04:53:12Z",
       "archived": false,
       "disabled": false,
@@ -16097,8 +16404,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 24,
-        "reason": "距離最近 push 約 24 天。"
+        "days_since_push": 25,
+        "reason": "距離最近 push 約 25 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -16152,13 +16459,13 @@
         "workflow",
         "workflow-automation"
       ],
-      "stars": 213364,
-      "forks": 61774,
+      "stars": 213477,
+      "forks": 61779,
       "license": "NOASSERTION",
       "default_branch": "master",
       "starred_at": "2026-06-16T06:47:04Z",
-      "updated_at": "2026-12-07T12:58:07Z",
-      "pushed_at": "2026-12-07T13:09:23Z",
+      "updated_at": "2026-12-08T14:10:56Z",
+      "pushed_at": "2026-12-08T14:15:00Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -16373,12 +16680,12 @@
         "photogrammetry",
         "pytorch"
       ],
-      "stars": 12316,
+      "stars": 12318,
       "forks": 1700,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-11-29T11:29:20Z",
-      "updated_at": "2026-12-07T12:24:58Z",
+      "updated_at": "2026-12-08T11:18:57Z",
       "pushed_at": "2025-07-29T02:30:55Z",
       "archived": false,
       "disabled": false,
@@ -16517,8 +16824,8 @@
       "maintenance": {
         "status": "stale",
         "label": "較久未更新",
-        "days_since_push": 496,
-        "reason": "距離最近 push 約 496 天。"
+        "days_since_push": 497,
+        "reason": "距離最近 push 約 497 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -16593,13 +16900,13 @@
         "own-your-data",
         "personal"
       ],
-      "stars": 395768,
-      "forks": 83108,
+      "stars": 395850,
+      "forks": 83120,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-17T07:24:57Z",
-      "updated_at": "2026-12-07T13:05:33Z",
-      "pushed_at": "2026-12-07T13:09:10Z",
+      "updated_at": "2026-12-08T14:14:53Z",
+      "pushed_at": "2026-12-08T14:15:10Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -16710,13 +17017,13 @@
         "maplibre-gl-js",
         "tauri-app"
       ],
-      "stars": 9264,
+      "stars": 9279,
       "forks": 1068,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-07T15:52:20Z",
-      "updated_at": "2026-12-07T13:05:54Z",
-      "pushed_at": "2026-12-07T12:35:42Z",
+      "updated_at": "2026-12-08T13:23:01Z",
+      "pushed_at": "2026-12-08T14:09:18Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -16840,13 +17147,13 @@
         "vectors",
         "websockets"
       ],
-      "stars": 115949,
+      "stars": 116003,
       "forks": 15142,
       "license": "Apache-2.0",
       "default_branch": "master",
       "starred_at": "2026-09-15T21:20:18Z",
-      "updated_at": "2026-12-07T12:39:45Z",
-      "pushed_at": "2026-12-07T13:07:32Z",
+      "updated_at": "2026-12-08T14:13:02Z",
+      "pushed_at": "2026-12-08T14:12:16Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -17076,8 +17383,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 56,
-        "reason": "距離最近 push 約 56 天。"
+        "days_since_push": 57,
+        "reason": "距離最近 push 約 57 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -17127,12 +17434,12 @@
         "diagrams",
         "svg"
       ],
-      "stars": 12142,
+      "stars": 12151,
       "forks": 947,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-15T07:23:07Z",
-      "updated_at": "2026-12-07T13:09:02Z",
+      "updated_at": "2026-12-08T13:55:03Z",
       "pushed_at": "2026-11-26T07:37:08Z",
       "archived": false,
       "disabled": false,
@@ -17229,8 +17536,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 11,
-        "reason": "距離最近 push 約 11 天。"
+        "days_since_push": 12,
+        "reason": "距離最近 push 約 12 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -17284,12 +17591,12 @@
         "cursor",
         "design-engineering"
       ],
-      "stars": 63422,
-      "forks": 3814,
+      "stars": 63694,
+      "forks": 3827,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-04T02:19:55Z",
-      "updated_at": "2026-12-07T13:06:26Z",
+      "updated_at": "2026-12-08T14:12:11Z",
       "pushed_at": "2026-12-02T15:34:18Z",
       "archived": false,
       "disabled": false,
@@ -17381,8 +17688,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 4,
-        "reason": "距離最近 push 約 4 天。"
+        "days_since_push": 5,
+        "reason": "距離最近 push 約 5 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -17572,8 +17879,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 64,
-        "reason": "距離最近 push 約 64 天。"
+        "days_since_push": 65,
+        "reason": "距離最近 push 約 65 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -17640,13 +17947,13 @@
         "web-scraping",
         "website-clone"
       ],
-      "stars": 40822,
-      "forks": 6053,
+      "stars": 40880,
+      "forks": 6056,
       "license": "MIT",
       "default_branch": "master",
       "starred_at": "2026-06-25T13:45:06Z",
-      "updated_at": "2026-12-07T12:55:18Z",
-      "pushed_at": "2026-12-07T07:29:32Z",
+      "updated_at": "2026-12-08T14:08:52Z",
+      "pushed_at": "2026-12-08T07:27:44Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -17957,8 +18264,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 252,
-        "reason": "距離最近 push 約 252 天。"
+        "days_since_push": 253,
+        "reason": "距離最近 push 約 253 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -18009,12 +18316,12 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 126624,
-      "forks": 8598,
+      "stars": 127023,
+      "forks": 8623,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T13:59:35Z",
-      "updated_at": "2026-12-07T13:06:29Z",
+      "updated_at": "2026-12-08T14:14:57Z",
       "pushed_at": "2026-12-04T13:41:16Z",
       "archived": false,
       "disabled": false,
@@ -18178,8 +18485,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 4,
+        "reason": "距離最近 push 約 4 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -18244,12 +18551,12 @@
         "react",
         "vibe-coding"
       ],
-      "stars": 11125,
+      "stars": 11137,
       "forks": 1250,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-05T19:47:07Z",
-      "updated_at": "2026-12-07T12:43:59Z",
+      "updated_at": "2026-12-08T13:20:51Z",
       "pushed_at": "2026-12-01T11:21:59Z",
       "archived": false,
       "disabled": false,
@@ -18340,8 +18647,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 6,
-        "reason": "距離最近 push 約 6 天。"
+        "days_since_push": 7,
+        "reason": "距離最近 push 約 7 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -18383,12 +18690,12 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "topics": [],
-      "stars": 173472,
-      "forks": 28385,
+      "stars": 173621,
+      "forks": 28422,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-08T09:19:33Z",
-      "updated_at": "2026-12-07T13:08:50Z",
+      "updated_at": "2026-12-08T14:14:15Z",
       "pushed_at": "2026-12-03T17:06:38Z",
       "archived": false,
       "disabled": false,
@@ -18450,8 +18757,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 3,
-        "reason": "距離最近 push 約 3 天。"
+        "days_since_push": 4,
+        "reason": "距離最近 push 約 4 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -18494,12 +18801,12 @@
         "visual-design",
         "web-design"
       ],
-      "stars": 927,
+      "stars": 928,
       "forks": 104,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-06-17T05:19:34Z",
-      "updated_at": "2026-12-06T08:30:34Z",
+      "updated_at": "2026-12-08T03:48:09Z",
       "pushed_at": "2026-11-28T23:35:40Z",
       "archived": false,
       "disabled": false,
@@ -18640,8 +18947,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 8,
-        "reason": "距離最近 push 約 8 天。"
+        "days_since_push": 9,
+        "reason": "距離最近 push 約 9 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -18801,8 +19108,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 3,
+        "reason": "距離最近 push 約 3 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -18859,13 +19166,13 @@
         "uikit",
         "windsurf-ai"
       ],
-      "stars": 160212,
-      "forks": 16856,
+      "stars": 161013,
+      "forks": 16912,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-10T06:48:53Z",
-      "updated_at": "2026-12-07T13:07:48Z",
-      "pushed_at": "2026-12-07T13:04:45Z",
+      "updated_at": "2026-12-08T14:15:04Z",
+      "pushed_at": "2026-12-08T13:04:42Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -19053,13 +19360,13 @@
         "ui-generator",
         "vibe-coding"
       ],
-      "stars": 111387,
-      "forks": 12547,
+      "stars": 111516,
+      "forks": 12564,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-16T17:33:45Z",
-      "updated_at": "2026-12-07T13:02:10Z",
-      "pushed_at": "2026-12-07T09:25:38Z",
+      "updated_at": "2026-12-08T14:14:41Z",
+      "pushed_at": "2026-12-08T13:25:13Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -19317,12 +19624,12 @@
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
       "topics": [],
-      "stars": 68083,
-      "forks": 3806,
+      "stars": 68506,
+      "forks": 3840,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-11-17T19:39:56Z",
-      "updated_at": "2026-12-07T13:06:00Z",
+      "updated_at": "2026-12-08T14:13:24Z",
       "pushed_at": "2026-11-11T11:56:16Z",
       "archived": false,
       "disabled": false,
@@ -19393,8 +19700,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 26,
-        "reason": "距離最近 push 約 26 天。"
+        "days_since_push": 27,
+        "reason": "距離最近 push 約 27 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -19526,8 +19833,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 149,
-        "reason": "距離最近 push 約 149 天。"
+        "days_since_push": 150,
+        "reason": "距離最近 push 約 150 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -19566,12 +19873,12 @@
       "description": "Convert any official website to design.md document",
       "language": "JavaScript",
       "topics": [],
-      "stars": 448,
+      "stars": 450,
       "forks": 36,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-07-04T18:54:00Z",
-      "updated_at": "2026-12-04T01:20:20Z",
+      "updated_at": "2026-12-08T06:48:32Z",
       "pushed_at": "2026-04-18T13:09:31Z",
       "archived": false,
       "disabled": false,
@@ -19660,8 +19967,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 232,
-        "reason": "距離最近 push 約 232 天。"
+        "days_since_push": 234,
+        "reason": "距離最近 push 約 234 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -19707,13 +20014,13 @@
         "design",
         "slop"
       ],
-      "stars": 123301,
-      "forks": 7525,
+      "stars": 123910,
+      "forks": 7555,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-11-17T19:38:11Z",
-      "updated_at": "2026-12-07T13:07:09Z",
-      "pushed_at": "2026-12-07T13:05:29Z",
+      "updated_at": "2026-12-08T14:13:15Z",
+      "pushed_at": "2026-12-08T13:57:20Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -19908,13 +20215,13 @@
         "wayland",
         "windows"
       ],
-      "stars": 133746,
-      "forks": 21840,
+      "stars": 134000,
+      "forks": 21925,
       "license": "AGPL-3.0",
       "default_branch": "master",
       "starred_at": "2026-09-15T21:18:51Z",
-      "updated_at": "2026-12-07T12:58:33Z",
-      "pushed_at": "2026-12-07T12:08:16Z",
+      "updated_at": "2026-12-08T14:07:22Z",
+      "pushed_at": "2026-12-08T13:58:57Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -20029,12 +20336,12 @@
         "vibe-design",
         "vibecoding"
       ],
-      "stars": 136438,
-      "forks": 14956,
+      "stars": 137263,
+      "forks": 15009,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-07T20:05:59Z",
-      "updated_at": "2026-12-07T13:08:20Z",
+      "updated_at": "2026-12-08T14:12:50Z",
       "pushed_at": "2026-12-06T17:23:54Z",
       "archived": false,
       "disabled": false,
@@ -20145,8 +20452,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -20203,12 +20510,12 @@
         "openai",
         "sonnet"
       ],
-      "stars": 50387,
-      "forks": 5166,
+      "stars": 50401,
+      "forks": 5169,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:47:02Z",
-      "updated_at": "2026-12-07T12:16:08Z",
+      "updated_at": "2026-12-08T13:52:26Z",
       "pushed_at": "2026-05-22T14:02:20Z",
       "archived": false,
       "disabled": false,
@@ -20271,8 +20578,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 198,
-        "reason": "距離最近 push 約 198 天。"
+        "days_since_push": 200,
+        "reason": "距離最近 push 約 200 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -20332,13 +20639,13 @@
         "llm",
         "openai"
       ],
-      "stars": 95051,
-      "forks": 12771,
+      "stars": 95139,
+      "forks": 12777,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:46:56Z",
-      "updated_at": "2026-12-07T12:42:22Z",
-      "pushed_at": "2026-12-07T12:02:37Z",
+      "updated_at": "2026-12-08T13:58:27Z",
+      "pushed_at": "2026-12-08T14:12:06Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -20598,8 +20905,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 168,
-        "reason": "距離最近 push 約 168 天。"
+        "days_since_push": 169,
+        "reason": "距離最近 push 約 169 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -20654,13 +20961,13 @@
         "microsoft-foundry",
         "semantic-kernel"
       ],
-      "stars": 82292,
-      "forks": 26885,
+      "stars": 82478,
+      "forks": 26947,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-17T07:25:26Z",
-      "updated_at": "2026-12-07T13:02:47Z",
-      "pushed_at": "2026-12-07T12:59:41Z",
+      "updated_at": "2026-12-08T14:08:21Z",
+      "pushed_at": "2026-12-08T14:00:09Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -20802,12 +21109,12 @@
         "teaching",
         "tutorial"
       ],
-      "stars": 81391,
-      "forks": 12960,
+      "stars": 81437,
+      "forks": 12972,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:57:58Z",
-      "updated_at": "2026-12-07T12:50:52Z",
+      "updated_at": "2026-12-08T14:11:35Z",
       "pushed_at": "2026-11-15T13:41:46Z",
       "archived": false,
       "disabled": false,
@@ -20895,8 +21202,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 21,
-        "reason": "距離最近 push 約 21 天。"
+        "days_since_push": 23,
+        "reason": "距離最近 push 約 23 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -20945,12 +21252,12 @@
       "description": null,
       "language": "Python",
       "topics": [],
-      "stars": 41726,
-      "forks": 5826,
+      "stars": 41741,
+      "forks": 5831,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T13:59:44Z",
-      "updated_at": "2026-12-07T11:41:43Z",
+      "updated_at": "2026-12-08T08:15:55Z",
       "pushed_at": "2026-11-30T17:11:37Z",
       "archived": false,
       "disabled": false,
@@ -21013,8 +21320,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 6,
-        "reason": "距離最近 push 約 6 天。"
+        "days_since_push": 7,
+        "reason": "距離最近 push 約 7 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -21075,12 +21382,12 @@
         "stock-market",
         "trading"
       ],
-      "stars": 34582,
-      "forks": 4939,
+      "stars": 34609,
+      "forks": 4943,
       "license": "AGPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:04:35Z",
-      "updated_at": "2026-12-07T12:37:34Z",
+      "updated_at": "2026-12-08T13:28:45Z",
       "pushed_at": "2026-11-19T10:39:29Z",
       "archived": false,
       "disabled": false,
@@ -21252,8 +21559,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 18,
-        "reason": "距離最近 push 約 18 天。"
+        "days_since_push": 19,
+        "reason": "距離最近 push 約 19 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -21337,13 +21644,13 @@
         "palantir",
         "situation"
       ],
-      "stars": 91580,
-      "forks": 14244,
+      "stars": 91661,
+      "forks": 14324,
       "license": "AGPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-06-24T17:31:42Z",
-      "updated_at": "2026-12-07T12:21:58Z",
-      "pushed_at": "2026-12-07T13:07:57Z",
+      "updated_at": "2026-12-08T14:00:07Z",
+      "pushed_at": "2026-12-08T14:11:15Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -21550,12 +21857,12 @@
         "research-paper",
         "stock-data"
       ],
-      "stars": 50909,
+      "stars": 50926,
       "forks": 8036,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-17T07:25:57Z",
-      "updated_at": "2026-12-07T11:48:50Z",
+      "updated_at": "2026-12-08T14:10:25Z",
       "pushed_at": "2026-12-07T05:08:49Z",
       "archived": false,
       "disabled": false,
@@ -21683,8 +21990,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -21756,12 +22063,12 @@
         "multiagent",
         "trading"
       ],
-      "stars": 125681,
-      "forks": 24048,
+      "stars": 125784,
+      "forks": 24063,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:03:37Z",
-      "updated_at": "2026-12-07T12:47:47Z",
+      "updated_at": "2026-12-08T14:13:38Z",
       "pushed_at": "2026-12-04T19:03:17Z",
       "archived": false,
       "disabled": false,
@@ -21875,8 +22182,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 3,
+        "reason": "距離最近 push 約 3 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -21936,13 +22243,13 @@
         "rtsp",
         "tensorflow"
       ],
-      "stars": 38287,
-      "forks": 3981,
+      "stars": 38324,
+      "forks": 3985,
       "license": "MIT",
       "default_branch": "dev",
       "starred_at": "2026-06-06T17:35:34Z",
-      "updated_at": "2026-12-07T12:36:57Z",
-      "pushed_at": "2026-12-07T05:02:35Z",
+      "updated_at": "2026-12-08T13:22:35Z",
+      "pushed_at": "2026-12-07T18:33:42Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -22073,12 +22380,12 @@
       "description": "Take a photo of real objects, and paste them in Blender",
       "language": "JavaScript",
       "topics": [],
-      "stars": 1519,
+      "stars": 1522,
       "forks": 184,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-07T15:44:28Z",
-      "updated_at": "2026-12-07T07:36:20Z",
+      "updated_at": "2026-12-08T10:51:39Z",
       "pushed_at": "2026-09-05T15:20:13Z",
       "archived": false,
       "disabled": false,
@@ -22149,8 +22456,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 92,
-        "reason": "距離最近 push 約 92 天。"
+        "days_since_push": 93,
+        "reason": "距離最近 push 約 93 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -22191,13 +22498,13 @@
         "pose-reference",
         "qwen-image"
       ],
-      "stars": 5350,
-      "forks": 919,
+      "stars": 5394,
+      "forks": 924,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-10-15T03:13:00Z",
-      "updated_at": "2026-12-07T13:01:01Z",
-      "pushed_at": "2026-12-05T09:49:19Z",
+      "updated_at": "2026-12-08T13:21:22Z",
+      "pushed_at": "2026-12-08T05:11:38Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -22324,8 +22631,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -22370,12 +22677,12 @@
       "description": "A Patch for GIMP 3+ for Photoshop Users",
       "language": "Python",
       "topics": [],
-      "stars": 18611,
+      "stars": 18617,
       "forks": 754,
       "license": "GPL-3.0",
       "default_branch": "master",
       "starred_at": "2026-09-14T20:37:52Z",
-      "updated_at": "2026-12-07T08:34:14Z",
+      "updated_at": "2026-12-08T12:19:55Z",
       "pushed_at": "2026-10-25T02:10:03Z",
       "archived": false,
       "disabled": false,
@@ -22437,8 +22744,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 43,
-        "reason": "距離最近 push 約 43 天。"
+        "days_since_push": 44,
+        "reason": "距離最近 push 約 44 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -22483,12 +22790,12 @@
         "text-to-image",
         "visual-ai"
       ],
-      "stars": 17451,
-      "forks": 1757,
+      "stars": 17458,
+      "forks": 1755,
       "license": "CC0-1.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T14:00:32Z",
-      "updated_at": "2026-12-07T11:58:06Z",
+      "updated_at": "2026-12-08T12:01:02Z",
       "pushed_at": "2026-07-18T06:23:28Z",
       "archived": false,
       "disabled": false,
@@ -22598,8 +22905,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 142,
-        "reason": "距離最近 push 約 142 天。"
+        "days_since_push": 143,
+        "reason": "距離最近 push 約 143 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -22670,12 +22977,12 @@
         "skills",
         "workflow-automation"
       ],
-      "stars": 36460,
+      "stars": 36493,
       "forks": 3448,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-08T05:59:58Z",
-      "updated_at": "2026-12-07T12:37:21Z",
+      "updated_at": "2026-12-08T13:17:25Z",
       "pushed_at": "2026-12-07T03:32:05Z",
       "archived": false,
       "disabled": false,
@@ -22807,8 +23114,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -22954,8 +23261,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 44,
-        "reason": "距離最近 push 約 44 天。"
+        "days_since_push": 45,
+        "reason": "距離最近 push 約 45 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -23007,12 +23314,12 @@
         "open-source",
         "prompt-engineering"
       ],
-      "stars": 1823,
+      "stars": 1827,
       "forks": 231,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-09T19:02:54Z",
-      "updated_at": "2026-12-07T11:34:05Z",
+      "updated_at": "2026-12-08T12:03:04Z",
       "pushed_at": "2026-07-15T13:22:05Z",
       "archived": false,
       "disabled": false,
@@ -23095,8 +23402,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 144,
-        "reason": "距離最近 push 約 144 天。"
+        "days_since_push": 146,
+        "reason": "距離最近 push 約 146 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -23152,12 +23459,12 @@
         "skill",
         "social-media"
       ],
-      "stars": 1301,
+      "stars": 1303,
       "forks": 122,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-07-09T03:58:38Z",
-      "updated_at": "2026-12-07T12:55:24Z",
+      "updated_at": "2026-12-08T07:29:05Z",
       "pushed_at": "2026-07-07T18:13:06Z",
       "archived": false,
       "disabled": false,
@@ -23272,8 +23579,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 152,
-        "reason": "距離最近 push 約 152 天。"
+        "days_since_push": 153,
+        "reason": "距離最近 push 約 153 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -23346,8 +23653,8 @@
       "license": "NOASSERTION",
       "default_branch": "develop",
       "starred_at": "2026-06-06T17:36:22Z",
-      "updated_at": "2026-12-07T12:43:52Z",
-      "pushed_at": "2026-12-07T12:40:40Z",
+      "updated_at": "2026-12-08T08:54:14Z",
+      "pushed_at": "2026-12-08T13:45:57Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -23548,12 +23855,12 @@
         "research-figures",
         "text-to-image"
       ],
-      "stars": 6303,
-      "forks": 501,
+      "stars": 6312,
+      "forks": 502,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-10T17:01:32Z",
-      "updated_at": "2026-12-07T12:30:35Z",
+      "updated_at": "2026-12-08T14:13:11Z",
       "pushed_at": "2026-11-08T22:34:08Z",
       "archived": false,
       "disabled": false,
@@ -23717,8 +24024,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 28,
-        "reason": "距離最近 push 約 28 天。"
+        "days_since_push": 29,
+        "reason": "距離最近 push 約 29 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -23855,8 +24162,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 146,
-        "reason": "距離最近 push 約 146 天。"
+        "days_since_push": 147,
+        "reason": "距離最近 push 約 147 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -23898,12 +24205,12 @@
         "prompts",
         "text-rendering"
       ],
-      "stars": 10369,
+      "stars": 10374,
       "forks": 906,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-06-06T14:00:41Z",
-      "updated_at": "2026-12-07T07:02:25Z",
+      "updated_at": "2026-12-08T10:14:41Z",
       "pushed_at": "2026-11-28T05:25:10Z",
       "archived": false,
       "disabled": false,
@@ -23996,8 +24303,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 9,
-        "reason": "距離最近 push 約 9 天。"
+        "days_since_push": 10,
+        "reason": "距離最近 push 約 10 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -24152,8 +24459,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 190,
-        "reason": "距離最近 push 約 190 天。"
+        "days_since_push": 191,
+        "reason": "距離最近 push 約 191 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -24197,12 +24504,12 @@
         "nous-research",
         "skills"
       ],
-      "stars": 6132,
-      "forks": 459,
+      "stars": 6143,
+      "forks": 460,
       "license": "CC-BY-4.0",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:52:14Z",
-      "updated_at": "2026-12-07T07:05:53Z",
+      "updated_at": "2026-12-08T08:45:09Z",
       "pushed_at": "2026-12-07T09:17:48Z",
       "archived": false,
       "disabled": false,
@@ -24350,8 +24657,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -24533,8 +24840,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 25,
-        "reason": "距離最近 push 約 25 天。"
+        "days_since_push": 27,
+        "reason": "距離最近 push 約 27 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -24601,13 +24908,13 @@
         "mcp",
         "productivity"
       ],
-      "stars": 317975,
-      "forks": 46554,
+      "stars": 319106,
+      "forks": 46735,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-10T06:47:34Z",
-      "updated_at": "2026-12-07T13:03:35Z",
-      "pushed_at": "2026-12-07T04:56:18Z",
+      "updated_at": "2026-12-08T14:13:23Z",
+      "pushed_at": "2026-12-07T20:54:38Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -24904,8 +25211,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 222,
-        "reason": "距離最近 push 約 222 天。"
+        "days_since_push": 223,
+        "reason": "距離最近 push 約 223 天。"
       },
       "risks": {
         "highest_level": "low",
@@ -24955,13 +25262,13 @@
         "second-brain",
         "wiki"
       ],
-      "stars": 3868,
-      "forks": 381,
+      "stars": 3871,
+      "forks": 384,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:54:14Z",
-      "updated_at": "2026-12-07T12:22:47Z",
-      "pushed_at": "2026-12-06T14:55:31Z",
+      "updated_at": "2026-12-08T08:19:24Z",
+      "pushed_at": "2026-12-08T12:46:03Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -25170,12 +25477,12 @@
         "typescript",
         "visualization"
       ],
-      "stars": 1186,
+      "stars": 1187,
       "forks": 143,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:42:48Z",
-      "updated_at": "2026-12-06T15:51:36Z",
+      "updated_at": "2026-12-07T17:48:48Z",
       "pushed_at": "2026-06-29T11:08:10Z",
       "archived": false,
       "disabled": false,
@@ -25319,8 +25626,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 161,
-        "reason": "距離最近 push 約 161 天。"
+        "days_since_push": 162,
+        "reason": "距離最近 push 約 162 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -25406,13 +25713,13 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 49734,
-      "forks": 4170,
+      "stars": 49802,
+      "forks": 4164,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-07T20:12:47Z",
-      "updated_at": "2026-12-07T13:07:58Z",
-      "pushed_at": "2026-12-07T02:38:26Z",
+      "updated_at": "2026-12-08T13:02:12Z",
+      "pushed_at": "2026-12-08T00:34:01Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -25656,13 +25963,13 @@
         "understandcode",
         "vibe-coding"
       ],
-      "stars": 95738,
-      "forks": 8142,
+      "stars": 95886,
+      "forks": 8153,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-15T18:08:34Z",
-      "updated_at": "2026-12-07T13:04:20Z",
-      "pushed_at": "2026-11-25T06:30:57Z",
+      "updated_at": "2026-12-08T14:14:19Z",
+      "pushed_at": "2026-12-08T08:00:12Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -25801,8 +26108,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 12,
-        "reason": "距離最近 push 約 12 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -25882,13 +26189,13 @@
         "web-search",
         "webscraping"
       ],
-      "stars": 217818,
-      "forks": 11619,
+      "stars": 218240,
+      "forks": 11552,
       "license": "AGPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-09-06T07:10:44Z",
-      "updated_at": "2026-12-07T13:08:55Z",
-      "pushed_at": "2026-12-06T23:37:49Z",
+      "updated_at": "2026-12-08T14:11:09Z",
+      "pushed_at": "2026-12-08T12:39:27Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -26080,13 +26387,13 @@
       "description": "Google Cloud Knowledge Catalog Tools and Samples",
       "language": "TypeScript",
       "topics": [],
-      "stars": 9792,
+      "stars": 9793,
       "forks": 821,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-21T21:50:09Z",
-      "updated_at": "2026-12-07T07:59:42Z",
-      "pushed_at": "2026-12-04T19:43:10Z",
+      "updated_at": "2026-12-08T10:09:21Z",
+      "pushed_at": "2026-12-08T09:36:38Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -26171,8 +26478,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -26226,13 +26533,13 @@
         "skills",
         "tree-sitter"
       ],
-      "stars": 158025,
-      "forks": 15203,
+      "stars": 158433,
+      "forks": 15249,
       "license": "Apache-2.0",
       "default_branch": "v8",
       "starred_at": "2026-07-10T06:49:34Z",
-      "updated_at": "2026-12-07T13:00:47Z",
-      "pushed_at": "2026-12-06T12:16:56Z",
+      "updated_at": "2026-12-08T14:14:51Z",
+      "pushed_at": "2026-12-07T23:15:23Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -26388,8 +26695,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 1,
-        "reason": "距離最近 push 約 1 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -26560,8 +26867,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 90,
-        "reason": "距離最近 push 約 90 天。"
+        "days_since_push": 91,
+        "reason": "距離最近 push 約 91 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -26605,12 +26912,12 @@
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "language": "Python",
       "topics": [],
-      "stars": 101566,
-      "forks": 13896,
+      "stars": 101654,
+      "forks": 13906,
       "license": null,
       "default_branch": "master",
       "starred_at": "2026-06-17T07:25:07Z",
-      "updated_at": "2026-12-07T13:00:27Z",
+      "updated_at": "2026-12-08T14:00:40Z",
       "pushed_at": "2026-03-26T00:07:37Z",
       "archived": false,
       "disabled": false,
@@ -26672,8 +26979,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 256,
-        "reason": "距離最近 push 約 256 天。"
+        "days_since_push": 257,
+        "reason": "距離最近 push 約 257 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -26826,8 +27133,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 17,
-        "reason": "距離最近 push 約 17 天。"
+        "days_since_push": 18,
+        "reason": "距離最近 push 約 18 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -26876,12 +27183,12 @@
       "description": "Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Claude Code and Codex)",
       "language": "Python",
       "topics": [],
-      "stars": 1383,
-      "forks": 131,
+      "stars": 1387,
+      "forks": 132,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-22T21:36:59Z",
-      "updated_at": "2026-12-07T10:15:21Z",
+      "updated_at": "2026-12-08T06:02:29Z",
       "pushed_at": "2026-11-29T16:52:59Z",
       "archived": false,
       "disabled": false,
@@ -26976,8 +27283,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 7,
-        "reason": "距離最近 push 約 7 天。"
+        "days_since_push": 8,
+        "reason": "距離最近 push 約 8 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -27020,12 +27327,12 @@
         "agents",
         "memory"
       ],
-      "stars": 2468,
+      "stars": 2472,
       "forks": 468,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-03T05:09:13Z",
-      "updated_at": "2026-12-06T05:14:41Z",
+      "updated_at": "2026-12-08T11:45:28Z",
       "pushed_at": "2026-08-11T15:37:42Z",
       "archived": false,
       "disabled": false,
@@ -27096,8 +27403,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 117,
-        "reason": "距離最近 push 約 117 天。"
+        "days_since_push": 118,
+        "reason": "距離最近 push 約 118 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -27156,13 +27463,13 @@
         "python",
         "rag"
       ],
-      "stars": 45948,
-      "forks": 7967,
+      "stars": 45995,
+      "forks": 7980,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:47:06Z",
-      "updated_at": "2026-12-07T12:50:50Z",
-      "pushed_at": "2026-12-07T02:00:56Z",
+      "updated_at": "2026-12-08T12:47:08Z",
+      "pushed_at": "2026-12-08T13:37:47Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -27335,13 +27642,13 @@
         "self-hosted",
         "skills"
       ],
-      "stars": 47917,
-      "forks": 9877,
+      "stars": 47975,
+      "forks": 9884,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:03:57Z",
-      "updated_at": "2026-12-07T12:16:00Z",
-      "pushed_at": "2026-12-07T13:09:09Z",
+      "updated_at": "2026-12-08T13:39:52Z",
+      "pushed_at": "2026-12-08T14:11:29Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -27684,8 +27991,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 175,
-        "reason": "距離最近 push 約 175 天。"
+        "days_since_push": 176,
+        "reason": "距離最近 push 約 176 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -27734,13 +28041,13 @@
         "sqlite",
         "vector-search"
       ],
-      "stars": 370,
+      "stars": 371,
       "forks": 51,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-20T14:12:12Z",
-      "updated_at": "2026-12-06T18:48:25Z",
-      "pushed_at": "2026-12-04T17:08:19Z",
+      "updated_at": "2026-12-08T04:06:51Z",
+      "pushed_at": "2026-12-07T16:21:21Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -27834,8 +28141,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -27900,12 +28207,12 @@
         "memory",
         "python"
       ],
-      "stars": 60861,
-      "forks": 7687,
+      "stars": 60877,
+      "forks": 7692,
       "license": "MIT",
       "default_branch": "develop",
       "starred_at": "2026-06-17T07:24:47Z",
-      "updated_at": "2026-12-07T12:03:18Z",
+      "updated_at": "2026-12-08T12:24:17Z",
       "pushed_at": "2026-12-06T20:08:05Z",
       "archived": false,
       "disabled": false,
@@ -27992,8 +28299,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -28046,13 +28353,13 @@
         "semantic-memory",
         "stateful-ai"
       ],
-      "stars": 2509,
-      "forks": 741,
+      "stars": 2511,
+      "forks": 739,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-15T18:12:25Z",
-      "updated_at": "2026-12-07T12:47:17Z",
-      "pushed_at": "2026-12-07T11:36:22Z",
+      "updated_at": "2026-12-08T05:25:50Z",
+      "pushed_at": "2026-12-07T21:24:53Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -28188,13 +28495,13 @@
         "hermes-agent",
         "nous-research"
       ],
-      "stars": 19748,
-      "forks": 2889,
+      "stars": 19760,
+      "forks": 2892,
       "license": "MIT",
       "default_branch": "master",
       "starred_at": "2026-06-16T06:52:16Z",
-      "updated_at": "2026-12-07T12:24:24Z",
-      "pushed_at": "2026-12-07T12:01:47Z",
+      "updated_at": "2026-12-08T13:58:50Z",
+      "pushed_at": "2026-12-08T13:31:54Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -28351,13 +28658,13 @@
         "nous-research",
         "openai"
       ],
-      "stars": 268904,
-      "forks": 61326,
-      "license": "MIT",
+      "stars": 269181,
+      "forks": 61406,
+      "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:46:58Z",
-      "updated_at": "2026-12-07T13:08:02Z",
-      "pushed_at": "2026-12-07T13:06:32Z",
+      "updated_at": "2026-12-08T14:11:07Z",
+      "pushed_at": "2026-12-08T14:09:03Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -28456,6 +28763,12 @@
             "message": "部分功能可能需要第三方帳號、API key、付費額度或受服務條款限制。"
           },
           {
+            "code": "license-unknown",
+            "level": "medium",
+            "label": "中",
+            "message": "GitHub metadata 未提供明確授權；使用、修改或商用前需核對 LICENSE。"
+          },
+          {
             "code": "ai-accuracy",
             "level": "info",
             "label": "資訊",
@@ -28516,12 +28829,12 @@
         "opencode",
         "skills"
       ],
-      "stars": 56984,
-      "forks": 4014,
+      "stars": 57305,
+      "forks": 4023,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-24T18:43:28Z",
-      "updated_at": "2026-12-07T13:05:54Z",
+      "updated_at": "2026-12-08T14:08:16Z",
       "pushed_at": "2026-11-26T17:50:16Z",
       "archived": false,
       "disabled": false,
@@ -28617,8 +28930,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 10,
-        "reason": "距離最近 push 約 10 天。"
+        "days_since_push": 11,
+        "reason": "距離最近 push 約 11 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -28689,12 +29002,12 @@
         "documentation",
         "mermaid"
       ],
-      "stars": 3422,
-      "forks": 271,
+      "stars": 3442,
+      "forks": 272,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-10T14:59:45Z",
-      "updated_at": "2026-12-07T11:28:17Z",
+      "updated_at": "2026-12-08T13:09:19Z",
       "pushed_at": "2026-11-29T09:03:25Z",
       "archived": false,
       "disabled": false,
@@ -28830,8 +29143,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 8,
-        "reason": "距離最近 push 約 8 天。"
+        "days_since_push": 9,
+        "reason": "距離最近 push 約 9 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -28901,13 +29214,13 @@
         "ui",
         "webui"
       ],
-      "stars": 160441,
-      "forks": 23282,
+      "stars": 160527,
+      "forks": 23289,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-09-15T21:18:18Z",
-      "updated_at": "2026-12-07T13:01:01Z",
-      "pushed_at": "2026-12-07T09:35:48Z",
+      "updated_at": "2026-12-08T14:10:10Z",
+      "pushed_at": "2026-12-08T03:10:25Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -29098,12 +29411,12 @@
         "python",
         "rag"
       ],
-      "stars": 147127,
-      "forks": 21734,
+      "stars": 147219,
+      "forks": 21742,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-17T07:25:36Z",
-      "updated_at": "2026-12-07T12:53:13Z",
+      "updated_at": "2026-12-08T14:06:53Z",
       "pushed_at": "2026-12-05T06:13:02Z",
       "archived": false,
       "disabled": false,
@@ -29215,8 +29528,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 3,
+        "reason": "距離最近 push 約 3 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -29276,13 +29589,13 @@
         "sqlite",
         "supermemory"
       ],
-      "stars": 122095,
-      "forks": 10660,
+      "stars": 122215,
+      "forks": 10665,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-09-05T20:09:27Z",
-      "updated_at": "2026-12-07T13:02:32Z",
-      "pushed_at": "2026-12-07T12:43:11Z",
+      "updated_at": "2026-12-08T14:08:30Z",
+      "pushed_at": "2026-12-08T05:32:22Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -29464,12 +29777,12 @@
         "web-crawling",
         "web-scraping"
       ],
-      "stars": 88602,
-      "forks": 9253,
+      "stars": 88641,
+      "forks": 9257,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-09-05T19:41:47Z",
-      "updated_at": "2026-12-07T13:08:58Z",
+      "updated_at": "2026-12-08T14:10:26Z",
       "pushed_at": "2026-11-30T11:27:36Z",
       "archived": false,
       "disabled": false,
@@ -29608,8 +29921,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 7,
-        "reason": "距離最近 push 約 7 天。"
+        "days_since_push": 8,
+        "reason": "距離最近 push 約 8 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -29780,8 +30093,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 74,
-        "reason": "距離最近 push 約 74 天。"
+        "days_since_push": 75,
+        "reason": "距離最近 push 約 75 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -29833,12 +30146,12 @@
         "generative-3d",
         "tripo"
       ],
-      "stars": 7616,
-      "forks": 988,
+      "stars": 7623,
+      "forks": 989,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-11-29T11:29:00Z",
-      "updated_at": "2026-12-07T11:35:55Z",
+      "updated_at": "2026-12-08T14:11:42Z",
       "pushed_at": "2026-06-04T07:11:09Z",
       "archived": false,
       "disabled": false,
@@ -29939,8 +30252,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 186,
-        "reason": "距離最近 push 約 186 天。"
+        "days_since_push": 187,
+        "reason": "距離最近 push 約 187 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -30004,12 +30317,12 @@
         "theravada",
         "tibetan-buddhism"
       ],
-      "stars": 616,
-      "forks": 111,
+      "stars": 617,
+      "forks": 112,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-08-25T06:28:04Z",
-      "updated_at": "2026-12-06T05:38:04Z",
+      "updated_at": "2026-12-07T15:57:02Z",
       "pushed_at": "2026-12-07T00:12:56Z",
       "archived": false,
       "disabled": false,
@@ -30145,8 +30458,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -30217,7 +30530,7 @@
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-23T16:22:53Z",
-      "updated_at": "2026-12-07T05:44:13Z",
+      "updated_at": "2026-12-08T08:34:05Z",
       "pushed_at": "2026-08-14T15:37:20Z",
       "archived": false,
       "disabled": false,
@@ -30303,8 +30616,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 114,
-        "reason": "距離最近 push 約 114 天。"
+        "days_since_push": 115,
+        "reason": "距離最近 push 約 115 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -30346,12 +30659,12 @@
         "slide-generator",
         "slides"
       ],
-      "stars": 11608,
-      "forks": 958,
+      "stars": 11659,
+      "forks": 960,
       "license": "AGPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-07-08T21:04:35Z",
-      "updated_at": "2026-12-07T12:52:50Z",
+      "updated_at": "2026-12-08T13:50:19Z",
       "pushed_at": "2026-11-06T08:26:30Z",
       "archived": false,
       "disabled": false,
@@ -30482,8 +30795,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 31,
-        "reason": "距離最近 push 約 31 天。"
+        "days_since_push": 32,
+        "reason": "距離最近 push 約 32 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -30544,7 +30857,7 @@
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-09-06T06:41:45Z",
-      "updated_at": "2026-12-07T02:15:17Z",
+      "updated_at": "2026-12-08T08:56:08Z",
       "pushed_at": "2026-06-07T16:26:51Z",
       "archived": false,
       "disabled": false,
@@ -30633,8 +30946,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 182,
-        "reason": "距離最近 push 約 182 天。"
+        "days_since_push": 183,
+        "reason": "距離最近 push 約 183 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -30684,12 +30997,12 @@
         "slide",
         "slides"
       ],
-      "stars": 82987,
-      "forks": 6440,
+      "stars": 83246,
+      "forks": 6454,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T13:57:47Z",
-      "updated_at": "2026-12-07T13:08:02Z",
+      "updated_at": "2026-12-08T14:08:23Z",
       "pushed_at": "2026-12-07T09:01:30Z",
       "archived": false,
       "disabled": false,
@@ -30850,8 +31163,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -30909,12 +31222,12 @@
         "presentation",
         "slide"
       ],
-      "stars": 5302,
+      "stars": 5306,
       "forks": 629,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-06T06:41:34Z",
-      "updated_at": "2026-12-07T03:07:02Z",
+      "updated_at": "2026-12-08T10:15:41Z",
       "pushed_at": "2026-11-23T21:37:49Z",
       "archived": false,
       "disabled": false,
@@ -31016,8 +31329,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 13,
-        "reason": "距離最近 push 約 13 天。"
+        "days_since_push": 14,
+        "reason": "距離最近 push 約 14 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -31064,12 +31377,12 @@
         "notebooklm",
         "skill"
       ],
-      "stars": 6647,
+      "stars": 6653,
       "forks": 711,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:07:40Z",
-      "updated_at": "2026-12-07T08:45:42Z",
+      "updated_at": "2026-12-08T11:51:26Z",
       "pushed_at": "2026-10-22T16:49:15Z",
       "archived": false,
       "disabled": false,
@@ -31229,8 +31542,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 45,
-        "reason": "距離最近 push 約 45 天。"
+        "days_since_push": 46,
+        "reason": "距離最近 push 約 46 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -31282,12 +31595,12 @@
       "description": "HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations",
       "language": "HTML",
       "topics": [],
-      "stars": 9359,
-      "forks": 781,
+      "stars": 9377,
+      "forks": 782,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T14:00:04Z",
-      "updated_at": "2026-12-07T12:01:41Z",
+      "updated_at": "2026-12-08T13:12:35Z",
       "pushed_at": "2026-09-14T07:36:59Z",
       "archived": false,
       "disabled": false,
@@ -31368,8 +31681,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 84,
-        "reason": "距離最近 push 約 84 天。"
+        "days_since_push": 85,
+        "reason": "距離最近 push 約 85 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -31529,8 +31842,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 151,
-        "reason": "距離最近 push 約 151 天。"
+        "days_since_push": 153,
+        "reason": "距離最近 push 約 153 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -31670,8 +31983,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 89,
-        "reason": "距離最近 push 約 89 天。"
+        "days_since_push": 90,
+        "reason": "距離最近 push 約 90 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -31718,12 +32031,12 @@
         "openai",
         "pdf"
       ],
-      "stars": 200197,
-      "forks": 15275,
+      "stars": 200366,
+      "forks": 15301,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-08T16:42:51Z",
-      "updated_at": "2026-12-07T13:09:20Z",
+      "updated_at": "2026-12-08T14:04:57Z",
       "pushed_at": "2026-12-03T04:59:30Z",
       "archived": false,
       "disabled": false,
@@ -31800,8 +32113,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 4,
-        "reason": "距離最近 push 約 4 天。"
+        "days_since_push": 5,
+        "reason": "距離最近 push 約 5 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -31867,12 +32180,12 @@
         "slides",
         "typescript"
       ],
-      "stars": 1011,
+      "stars": 1012,
       "forks": 88,
       "license": "MIT",
       "default_branch": "master",
       "starred_at": "2026-09-06T06:42:07Z",
-      "updated_at": "2026-12-06T02:31:44Z",
+      "updated_at": "2026-12-08T07:22:45Z",
       "pushed_at": "2026-07-21T08:59:12Z",
       "archived": false,
       "disabled": false,
@@ -32077,8 +32390,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 139,
-        "reason": "距離最近 push 約 139 天。"
+        "days_since_push": 140,
+        "reason": "距離最近 push 約 140 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -32160,12 +32473,12 @@
         "swiss-design",
         "web-ppt"
       ],
-      "stars": 31002,
-      "forks": 2122,
+      "stars": 31073,
+      "forks": 2124,
       "license": "AGPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T14:02:37Z",
-      "updated_at": "2026-12-07T13:08:21Z",
+      "updated_at": "2026-12-08T14:08:12Z",
       "pushed_at": "2026-10-30T12:45:28Z",
       "archived": false,
       "disabled": false,
@@ -32328,8 +32641,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 38,
-        "reason": "距離最近 push 約 38 天。"
+        "days_since_push": 39,
+        "reason": "距離最近 push 約 39 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -32397,12 +32710,12 @@
         "presentation",
         "presentation-agent"
       ],
-      "stars": 12197,
-      "forks": 1837,
+      "stars": 12205,
+      "forks": 1838,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-09-06T06:42:18Z",
-      "updated_at": "2026-12-07T12:05:05Z",
+      "updated_at": "2026-12-08T13:14:19Z",
       "pushed_at": "2026-12-03T06:58:56Z",
       "archived": false,
       "disabled": false,
@@ -32494,8 +32807,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 4,
-        "reason": "距離最近 push 約 4 天。"
+        "days_since_push": 5,
+        "reason": "距離最近 push 約 5 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -32558,13 +32871,13 @@
         "pdfmerger",
         "self-hosted"
       ],
-      "stars": 98310,
-      "forks": 9361,
+      "stars": 98394,
+      "forks": 9357,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-09-14T20:37:23Z",
-      "updated_at": "2026-12-07T13:03:00Z",
-      "pushed_at": "2026-12-07T13:07:16Z",
+      "updated_at": "2026-12-08T14:11:44Z",
+      "pushed_at": "2026-12-08T14:14:14Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -32716,12 +33029,12 @@
         "slides",
         "vibe-coding"
       ],
-      "stars": 33989,
-      "forks": 2573,
+      "stars": 34083,
+      "forks": 2583,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-06T06:40:48Z",
-      "updated_at": "2026-12-07T13:04:58Z",
+      "updated_at": "2026-12-08T14:07:42Z",
       "pushed_at": "2026-06-23T20:08:19Z",
       "archived": false,
       "disabled": false,
@@ -32856,8 +33169,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 166,
-        "reason": "距離最近 push 約 166 天。"
+        "days_since_push": 167,
+        "reason": "距離最近 push 約 167 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -32911,12 +33224,12 @@
       "description": "本仓库包含三个面向学术科研人员的Skills，覆盖从文献阅读、论文写作到科学计算的完整研究工作流。office-academic-skill 负责论文阅读报告与学术 PPT/Word 文档生成；research-writing-skill 提供论文写作、润色与审稿回复辅助；scientific-toolkit-skill 整合 MATLAB/Python 科学计算与期刊级图表生成。三个 Skill 专为中文科研用户设计，可在 Claude Code 和 codex 中一键调用。",
       "language": "Python",
       "topics": [],
-      "stars": 6556,
-      "forks": 336,
+      "stars": 6588,
+      "forks": 338,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:11:23Z",
-      "updated_at": "2026-12-07T10:12:54Z",
+      "updated_at": "2026-12-08T13:17:04Z",
       "pushed_at": "2026-05-14T09:08:48Z",
       "archived": false,
       "disabled": false,
@@ -33027,8 +33340,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 207,
-        "reason": "距離最近 push 約 207 天。"
+        "days_since_push": 208,
+        "reason": "距離最近 push 約 208 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -33082,13 +33395,13 @@
         "latex",
         "resume"
       ],
-      "stars": 74889,
-      "forks": 23792,
+      "stars": 75043,
+      "forks": 23827,
       "license": "MIT",
       "default_branch": "master",
       "starred_at": "2026-07-10T19:31:19Z",
-      "updated_at": "2026-12-07T13:05:32Z",
-      "pushed_at": "2026-12-07T09:40:08Z",
+      "updated_at": "2026-12-08T14:04:37Z",
+      "pushed_at": "2026-12-07T19:36:46Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -33215,12 +33528,12 @@
       "description": "A self-hosted email client with an AI agent, running entirely on Cloudflare Workers",
       "language": "TypeScript",
       "topics": [],
-      "stars": 8961,
-      "forks": 1178,
+      "stars": 8966,
+      "forks": 1179,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:04:49Z",
-      "updated_at": "2026-12-07T11:02:04Z",
+      "updated_at": "2026-12-08T12:03:10Z",
       "pushed_at": "2026-04-23T21:04:17Z",
       "archived": false,
       "disabled": false,
@@ -33316,8 +33629,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 227,
-        "reason": "距離最近 push 約 227 天。"
+        "days_since_push": 228,
+        "reason": "距離最近 push 約 228 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -33369,13 +33682,13 @@
         "aiagentframework",
         "llms"
       ],
-      "stars": 61603,
-      "forks": 9417,
+      "stars": 61630,
+      "forks": 9431,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:46:59Z",
-      "updated_at": "2026-12-07T13:05:58Z",
-      "pushed_at": "2026-12-07T11:11:18Z",
+      "updated_at": "2026-12-08T13:59:35Z",
+      "pushed_at": "2026-12-08T08:35:31Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -33493,13 +33806,13 @@
         "productivity",
         "whiteboard"
       ],
-      "stars": 137038,
-      "forks": 16519,
+      "stars": 137108,
+      "forks": 16530,
       "license": "MIT",
       "default_branch": "master",
       "starred_at": "2026-09-14T20:39:10Z",
-      "updated_at": "2026-12-07T13:07:36Z",
-      "pushed_at": "2026-12-07T12:40:12Z",
+      "updated_at": "2026-12-08T14:11:01Z",
+      "pushed_at": "2026-12-08T14:07:43Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -33602,12 +33915,12 @@
         "windsurf",
         "windsurf-ai"
       ],
-      "stars": 28603,
-      "forks": 2640,
+      "stars": 28607,
+      "forks": 2641,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:47:33Z",
-      "updated_at": "2026-12-07T04:08:14Z",
+      "updated_at": "2026-12-08T14:09:39Z",
       "pushed_at": "2026-12-02T00:17:04Z",
       "archived": false,
       "disabled": false,
@@ -33671,8 +33984,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 5,
-        "reason": "距離最近 push 約 5 天。"
+        "days_since_push": 6,
+        "reason": "距離最近 push 約 6 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -33734,12 +34047,12 @@
         "notes-app",
         "self-learning"
       ],
-      "stars": 42564,
-      "forks": 4901,
+      "stars": 42604,
+      "forks": 4905,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-14T20:38:01Z",
-      "updated_at": "2026-12-07T13:06:11Z",
+      "updated_at": "2026-12-08T12:52:46Z",
       "pushed_at": "2026-12-06T21:42:23Z",
       "archived": false,
       "disabled": false,
@@ -33809,8 +34122,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -33908,8 +34221,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 173,
-        "reason": "距離最近 push 約 173 天。"
+        "days_since_push": 174,
+        "reason": "距離最近 push 約 174 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -33946,12 +34259,12 @@
       "description": "Self-hosted AI workspace. ",
       "language": "Python",
       "topics": [],
-      "stars": 96180,
-      "forks": 2088,
+      "stars": 96196,
+      "forks": 2090,
       "license": "AGPL-3.0",
       "default_branch": "dev",
       "starred_at": "2026-06-08T04:28:29Z",
-      "updated_at": "2026-12-07T12:44:19Z",
+      "updated_at": "2026-12-08T13:35:15Z",
       "pushed_at": "2026-12-02T13:57:59Z",
       "archived": false,
       "disabled": false,
@@ -34026,8 +34339,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 4,
-        "reason": "距離最近 push 約 4 天。"
+        "days_since_push": 6,
+        "reason": "距離最近 push 約 6 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -34059,13 +34372,13 @@
       "description": "Task-oriented AI Agent productivity platform",
       "language": "TypeScript",
       "topics": [],
-      "stars": 5058,
+      "stars": 5059,
       "forks": 576,
       "license": "AGPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-06-17T07:24:30Z",
-      "updated_at": "2026-12-07T06:56:45Z",
-      "pushed_at": "2026-12-03T20:00:18Z",
+      "updated_at": "2026-12-08T11:46:34Z",
+      "pushed_at": "2026-12-08T11:42:44Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -34123,8 +34436,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 3,
-        "reason": "距離最近 push 約 3 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -34168,12 +34481,12 @@
         "gamedev",
         "list"
       ],
-      "stars": 7884,
-      "forks": 506,
+      "stars": 7891,
+      "forks": 507,
       "license": "CC0-1.0",
       "default_branch": "master",
       "starred_at": "2026-09-06T06:28:59Z",
-      "updated_at": "2026-12-07T12:24:24Z",
+      "updated_at": "2026-12-08T10:15:44Z",
       "pushed_at": "2026-12-06T10:05:59Z",
       "archived": false,
       "disabled": false,
@@ -34302,8 +34615,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 1,
-        "reason": "距離最近 push 約 1 天。"
+        "days_since_push": 2,
+        "reason": "距離最近 push 約 2 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -34352,12 +34665,12 @@
       "description": "AI CMO Prompts Collection and Knowledge Base",
       "language": null,
       "topics": [],
-      "stars": 242,
+      "stars": 243,
       "forks": 56,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:53:38Z",
-      "updated_at": "2026-11-27T14:47:03Z",
+      "updated_at": "2026-12-08T13:12:49Z",
       "pushed_at": "2026-09-16T12:42:03Z",
       "archived": false,
       "disabled": false,
@@ -34468,8 +34781,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 82,
-        "reason": "距離最近 push 約 82 天。"
+        "days_since_push": 83,
+        "reason": "距離最近 push 約 83 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -34513,12 +34826,12 @@
         "reference-images",
         "static-site"
       ],
-      "stars": 10277,
-      "forks": 2660,
+      "stars": 10321,
+      "forks": 2673,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-10-31T16:23:06Z",
-      "updated_at": "2026-12-07T12:51:05Z",
+      "updated_at": "2026-12-08T13:39:43Z",
       "pushed_at": "2026-11-25T09:31:15Z",
       "archived": false,
       "disabled": false,
@@ -34593,8 +34906,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 12,
-        "reason": "距離最近 push 約 12 天。"
+        "days_since_push": 13,
+        "reason": "距離最近 push 約 13 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -34646,12 +34959,12 @@
       "description": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 55795,
-      "forks": 6820,
+      "stars": 55836,
+      "forks": 6823,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T13:59:51Z",
-      "updated_at": "2026-12-07T12:32:53Z",
+      "updated_at": "2026-12-08T13:52:28Z",
       "pushed_at": "2026-11-20T22:16:45Z",
       "archived": false,
       "disabled": false,
@@ -34721,8 +35034,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 16,
-        "reason": "距離最近 push 約 16 天。"
+        "days_since_push": 17,
+        "reason": "距離最近 push 約 17 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -34772,12 +35085,12 @@
         "llm",
         "skills"
       ],
-      "stars": 17536,
-      "forks": 1824,
+      "stars": 17547,
+      "forks": 1822,
       "license": null,
       "default_branch": "master",
       "starred_at": "2026-06-06T13:58:18Z",
-      "updated_at": "2026-12-07T12:53:47Z",
+      "updated_at": "2026-12-08T13:10:03Z",
       "pushed_at": "2026-07-26T01:14:54Z",
       "archived": false,
       "disabled": false,
@@ -34914,8 +35227,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 134,
-        "reason": "距離最近 push 約 134 天。"
+        "days_since_push": 135,
+        "reason": "距離最近 push 約 135 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -34995,13 +35308,13 @@
         "prompts-chat",
         "typescript"
       ],
-      "stars": 179407,
-      "forks": 22805,
+      "stars": 179519,
+      "forks": 22813,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-09-07T22:52:14Z",
-      "updated_at": "2026-12-07T13:09:14Z",
-      "pushed_at": "2026-12-07T07:01:52Z",
+      "updated_at": "2026-12-08T14:13:51Z",
+      "pushed_at": "2026-12-08T07:19:57Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -35208,12 +35521,12 @@
         "jev",
         "typesafe"
       ],
-      "stars": 1118,
+      "stars": 1121,
       "forks": 86,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-22T22:15:39Z",
-      "updated_at": "2026-12-07T08:00:17Z",
+      "updated_at": "2026-12-08T12:36:08Z",
       "pushed_at": "2026-11-12T03:39:59Z",
       "archived": false,
       "disabled": false,
@@ -35280,8 +35593,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 25,
-        "reason": "距離最近 push 約 25 天。"
+        "days_since_push": 26,
+        "reason": "距離最近 push 約 26 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -35318,12 +35631,12 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "topics": [],
-      "stars": 29359,
+      "stars": 29386,
       "forks": 2097,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-06-16T07:03:34Z",
-      "updated_at": "2026-12-07T13:05:38Z",
+      "updated_at": "2026-12-08T13:59:56Z",
       "pushed_at": "2026-10-28T17:31:41Z",
       "archived": false,
       "disabled": false,
@@ -35415,8 +35728,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 39,
-        "reason": "距離最近 push 約 39 天。"
+        "days_since_push": 40,
+        "reason": "距離最近 push 約 40 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -35464,13 +35777,13 @@
         "ai",
         "mcp"
       ],
-      "stars": 98903,
-      "forks": 21923,
+      "stars": 98939,
+      "forks": 22019,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-16T06:47:21Z",
-      "updated_at": "2026-12-07T12:27:52Z",
-      "pushed_at": "2026-12-07T08:43:07Z",
+      "updated_at": "2026-12-08T14:12:23Z",
+      "pushed_at": "2026-12-08T03:59:54Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -35714,8 +36027,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 5,
-        "reason": "距離最近 push 約 5 天。"
+        "days_since_push": 6,
+        "reason": "距離最近 push 約 6 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -35755,12 +36068,12 @@
         "pentesting",
         "python"
       ],
-      "stars": 10428,
+      "stars": 10436,
       "forks": 1533,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-09-25T20:51:44Z",
-      "updated_at": "2026-12-07T12:14:38Z",
+      "updated_at": "2026-12-08T13:54:41Z",
       "pushed_at": "2026-11-03T19:14:38Z",
       "archived": false,
       "disabled": false,
@@ -35848,8 +36161,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 33,
-        "reason": "距離最近 push 約 33 天。"
+        "days_since_push": 34,
+        "reason": "距離最近 push 約 34 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -35919,12 +36232,12 @@
         "username-lookup",
         "username-search"
       ],
-      "stars": 5128,
-      "forks": 606,
+      "stars": 5137,
+      "forks": 607,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-25T20:51:13Z",
-      "updated_at": "2026-12-07T12:12:47Z",
+      "updated_at": "2026-12-08T13:36:31Z",
       "pushed_at": "2026-11-26T21:04:17Z",
       "archived": false,
       "disabled": false,
@@ -36083,8 +36396,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 10,
-        "reason": "距離最近 push 約 10 天。"
+        "days_since_push": 11,
+        "reason": "距離最近 push 約 11 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -36172,12 +36485,12 @@
         "websecurity",
         "xss"
       ],
-      "stars": 23553,
-      "forks": 1644,
+      "stars": 23566,
+      "forks": 1643,
       "license": "GPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-11-20T07:31:36Z",
-      "updated_at": "2026-12-07T10:04:01Z",
+      "updated_at": "2026-12-08T13:40:28Z",
       "pushed_at": "2026-11-23T02:06:28Z",
       "archived": false,
       "disabled": false,
@@ -36265,8 +36578,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 14,
-        "reason": "距離最近 push 約 14 天。"
+        "days_since_push": 15,
+        "reason": "距離最近 push 約 15 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -36331,12 +36644,12 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "topics": [],
-      "stars": 82951,
-      "forks": 5660,
+      "stars": 83257,
+      "forks": 5697,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-29T19:34:23Z",
-      "updated_at": "2026-12-07T13:06:45Z",
+      "updated_at": "2026-12-08T14:13:39Z",
       "pushed_at": "2026-09-14T19:29:02Z",
       "archived": false,
       "disabled": false,
@@ -36454,8 +36767,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 83,
-        "reason": "距離最近 push 約 83 天。"
+        "days_since_push": 84,
+        "reason": "距離最近 push 約 84 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -36578,8 +36891,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 166,
-        "reason": "距離最近 push 約 166 天。"
+        "days_since_push": 167,
+        "reason": "距離最近 push 約 167 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -36616,6 +36929,142 @@
       "search_text": "dongmingxuan2012-crypto/ai-copyright-self-check-skill shell ai agent 與 agent skills 資安、隱私與稽核 安全檢查與調查 執行授權範圍內的安全檢查 進行稽核與調查 capability:security-audit category:ai-agents category:security-privacy language:shell maintenance:active risk:medium"
     },
     {
+      "full_name": "flowsint/flowsint",
+      "name": "flowsint",
+      "url": "https://github.com/flowsint/flowsint",
+      "homepage": "https://flowsint.io",
+      "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
+      "language": "TypeScript",
+      "topics": [
+        "investigation",
+        "osint",
+        "python",
+        "recon"
+      ],
+      "stars": 10317,
+      "forks": 1270,
+      "license": "Apache-2.0",
+      "default_branch": "main",
+      "starred_at": "2026-06-06T17:05:44Z",
+      "updated_at": "2026-12-08T13:31:14Z",
+      "pushed_at": "2026-12-07T21:22:39Z",
+      "archived": false,
+      "disabled": false,
+      "primary_category": {
+        "id": "security-privacy",
+        "label": "資安、隱私與稽核",
+        "confidence": "high",
+        "evidence": [
+          "security",
+          "osint",
+          "recon"
+        ]
+      },
+      "categories": [
+        {
+          "id": "security-privacy",
+          "label": "資安、隱私與稽核",
+          "confidence": "high",
+          "evidence": [
+            "security",
+            "osint",
+            "recon"
+          ]
+        },
+        {
+          "id": "data-ai",
+          "label": "資料、機器學習與分析",
+          "confidence": "low",
+          "evidence": [
+            "graph"
+          ]
+        }
+      ],
+      "capabilities": [
+        {
+          "id": "security-audit",
+          "label": "安全檢查與調查",
+          "confidence": "high",
+          "evidence": [
+            "security",
+            "recon",
+            "osint"
+          ]
+        },
+        {
+          "id": "browser-data-collection",
+          "label": "瀏覽器操作與資料蒐集",
+          "confidence": "low",
+          "evidence": [
+            "osint"
+          ]
+        }
+      ],
+      "capability_summary": "主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
+      "suitable_for": [
+        "執行授權範圍內的安全檢查",
+        "進行稽核與調查",
+        "蒐集公開網頁資料",
+        "自動化瀏覽器操作"
+      ],
+      "installation": {
+        "confidence": "estimated",
+        "methods": [
+          {
+            "kind": "node",
+            "label": "Node.js／TypeScript",
+            "guidance": "檢查 package.json 與鎖定檔，再依 README 選用 npm、pnpm、yarn 或 bun。"
+          }
+        ],
+        "note": "僅依 GitHub metadata 推定，未讀取各 repository 的安裝文件；執行前必須核對 README 與 Releases。"
+      },
+      "chatgpt_assistance": {
+        "score": 2,
+        "max_score": 5,
+        "level": "有限",
+        "can_help_with": [
+          "在授權範圍內規劃檢查、修復與報告",
+          "設計合規的蒐集流程與資料清理"
+        ],
+        "limitations": [
+          "ChatGPT 未自動讀取該 repository 的 README、程式碼或最新 issues。",
+          "高風險用途仍需人工授權、專業判斷或獨立驗證。"
+        ]
+      },
+      "maintenance": {
+        "status": "active",
+        "label": "活躍",
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
+      },
+      "risks": {
+        "highest_level": "high",
+        "highest_label": "高",
+        "items": [
+          {
+            "code": "authorized-use",
+            "level": "high",
+            "label": "高",
+            "message": "安全與調查功能只能用於自有或明確授權的系統與資料。"
+          }
+        ]
+      },
+      "tags": [
+        "capability:browser-data-collection",
+        "capability:security-audit",
+        "category:data-ai",
+        "category:security-privacy",
+        "language:typescript",
+        "maintenance:active",
+        "risk:high",
+        "topic:investigation",
+        "topic:osint",
+        "topic:python",
+        "topic:recon"
+      ],
+      "search_text": "flowsint/flowsint a modern platform for visual, flexible, and extensible graph-based investigations. for cybersecurity analysts and investigators. typescript investigation osint python recon 資安、隱私與稽核 資料、機器學習與分析 安全檢查與調查 瀏覽器操作與資料蒐集 執行授權範圍內的安全檢查 進行稽核與調查 蒐集公開網頁資料 自動化瀏覽器操作 capability:browser-data-collection capability:security-audit category:data-ai category:security-privacy language:typescript maintenance:active risk:high topic:investigation topic:osint topic:python topic:recon"
+    },
+    {
       "full_name": "GoogleChrome/lighthouse",
       "name": "lighthouse",
       "url": "https://github.com/GoogleChrome/lighthouse",
@@ -36632,13 +37081,13 @@
         "pwa",
         "web"
       ],
-      "stars": 31326,
-      "forks": 9813,
+      "stars": 31337,
+      "forks": 9815,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-09-06T07:09:19Z",
-      "updated_at": "2026-12-07T13:04:37Z",
-      "pushed_at": "2026-12-04T22:29:50Z",
+      "updated_at": "2026-12-08T13:04:20Z",
+      "pushed_at": "2026-12-08T00:40:37Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -36738,8 +37187,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -36803,12 +37252,12 @@
         "utility",
         "windows"
       ],
-      "stars": 43664,
-      "forks": 2044,
+      "stars": 43718,
+      "forks": 2045,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-08T04:12:45Z",
-      "updated_at": "2026-12-07T12:37:50Z",
+      "updated_at": "2026-12-08T13:28:57Z",
       "pushed_at": "2026-12-05T03:13:22Z",
       "archived": false,
       "disabled": false,
@@ -36888,8 +37337,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
+        "days_since_push": 3,
+        "reason": "距離最近 push 約 3 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -36952,13 +37401,13 @@
         "redteam",
         "subdomain-enumeration"
       ],
-      "stars": 18560,
-      "forks": 2782,
+      "stars": 18570,
+      "forks": 2785,
       "license": "GPL-2.0",
       "default_branch": "master",
       "starred_at": "2026-09-25T20:52:53Z",
-      "updated_at": "2026-12-07T09:03:12Z",
-      "pushed_at": "2026-12-04T00:42:05Z",
+      "updated_at": "2026-12-08T12:55:56Z",
+      "pushed_at": "2026-12-08T11:59:41Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -37042,8 +37491,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 3,
-        "reason": "距離最近 push 約 3 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -37119,13 +37568,13 @@
         "touhou",
         "typescript"
       ],
-      "stars": 492063,
-      "forks": 118716,
+      "stars": 493264,
+      "forks": 118903,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-10-13T19:28:43Z",
-      "updated_at": "2026-12-07T13:09:22Z",
-      "pushed_at": "2026-12-07T13:08:06Z",
+      "updated_at": "2026-12-08T14:14:42Z",
+      "pushed_at": "2026-12-08T14:08:21Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -37409,8 +37858,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 205,
-        "reason": "距離最近 push 約 205 天。"
+        "days_since_push": 206,
+        "reason": "距離最近 push 約 206 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -37448,142 +37897,6 @@
       "search_text": "nczz/freego-wp wordpress accessibility assistant aligned with freego checks, with repair, audit workflow, aaa targets, and github updates. php 資安、隱私與稽核 自動化與整合 安全檢查與調查 工作流程自動化 執行授權範圍內的安全檢查 進行稽核與調查 串接服務與自動化重複工作 規劃可重跑的工作流程 capability:security-audit capability:workflow-automation category:automation-integration category:security-privacy language:php maintenance:maintained risk:high"
     },
     {
-      "full_name": "reconurge/flowsint",
-      "name": "flowsint",
-      "url": "https://github.com/reconurge/flowsint",
-      "homepage": "https://flowsint.io",
-      "description": "A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
-      "language": "TypeScript",
-      "topics": [
-        "investigation",
-        "osint",
-        "python",
-        "recon"
-      ],
-      "stars": 10311,
-      "forks": 1270,
-      "license": "Apache-2.0",
-      "default_branch": "main",
-      "starred_at": "2026-06-06T17:05:44Z",
-      "updated_at": "2026-12-07T12:26:01Z",
-      "pushed_at": "2026-12-05T11:19:57Z",
-      "archived": false,
-      "disabled": false,
-      "primary_category": {
-        "id": "security-privacy",
-        "label": "資安、隱私與稽核",
-        "confidence": "high",
-        "evidence": [
-          "security",
-          "osint",
-          "recon"
-        ]
-      },
-      "categories": [
-        {
-          "id": "security-privacy",
-          "label": "資安、隱私與稽核",
-          "confidence": "high",
-          "evidence": [
-            "security",
-            "osint",
-            "recon"
-          ]
-        },
-        {
-          "id": "data-ai",
-          "label": "資料、機器學習與分析",
-          "confidence": "low",
-          "evidence": [
-            "graph"
-          ]
-        }
-      ],
-      "capabilities": [
-        {
-          "id": "security-audit",
-          "label": "安全檢查與調查",
-          "confidence": "high",
-          "evidence": [
-            "security",
-            "recon",
-            "osint"
-          ]
-        },
-        {
-          "id": "browser-data-collection",
-          "label": "瀏覽器操作與資料蒐集",
-          "confidence": "low",
-          "evidence": [
-            "osint"
-          ]
-        }
-      ],
-      "capability_summary": "主要能力：安全檢查與調查、瀏覽器操作與資料蒐集。依專案描述：A modern platform for visual, flexible, and extensible graph-based investigations. For cybersecurity analysts and investigators.",
-      "suitable_for": [
-        "執行授權範圍內的安全檢查",
-        "進行稽核與調查",
-        "蒐集公開網頁資料",
-        "自動化瀏覽器操作"
-      ],
-      "installation": {
-        "confidence": "estimated",
-        "methods": [
-          {
-            "kind": "node",
-            "label": "Node.js／TypeScript",
-            "guidance": "檢查 package.json 與鎖定檔，再依 README 選用 npm、pnpm、yarn 或 bun。"
-          }
-        ],
-        "note": "僅依 GitHub metadata 推定，未讀取各 repository 的安裝文件；執行前必須核對 README 與 Releases。"
-      },
-      "chatgpt_assistance": {
-        "score": 2,
-        "max_score": 5,
-        "level": "有限",
-        "can_help_with": [
-          "在授權範圍內規劃檢查、修復與報告",
-          "設計合規的蒐集流程與資料清理"
-        ],
-        "limitations": [
-          "ChatGPT 未自動讀取該 repository 的 README、程式碼或最新 issues。",
-          "高風險用途仍需人工授權、專業判斷或獨立驗證。"
-        ]
-      },
-      "maintenance": {
-        "status": "active",
-        "label": "活躍",
-        "days_since_push": 2,
-        "reason": "距離最近 push 約 2 天。"
-      },
-      "risks": {
-        "highest_level": "high",
-        "highest_label": "高",
-        "items": [
-          {
-            "code": "authorized-use",
-            "level": "high",
-            "label": "高",
-            "message": "安全與調查功能只能用於自有或明確授權的系統與資料。"
-          }
-        ]
-      },
-      "tags": [
-        "capability:browser-data-collection",
-        "capability:security-audit",
-        "category:data-ai",
-        "category:security-privacy",
-        "language:typescript",
-        "maintenance:active",
-        "risk:high",
-        "topic:investigation",
-        "topic:osint",
-        "topic:python",
-        "topic:recon"
-      ],
-      "search_text": "reconurge/flowsint a modern platform for visual, flexible, and extensible graph-based investigations. for cybersecurity analysts and investigators. typescript investigation osint python recon 資安、隱私與稽核 資料、機器學習與分析 安全檢查與調查 瀏覽器操作與資料蒐集 執行授權範圍內的安全檢查 進行稽核與調查 蒐集公開網頁資料 自動化瀏覽器操作 capability:browser-data-collection capability:security-audit category:data-ai category:security-privacy language:typescript maintenance:active risk:high topic:investigation topic:osint topic:python topic:recon"
-    },
-    {
       "full_name": "smicallef/spiderfoot",
       "name": "spiderfoot",
       "url": "https://github.com/smicallef/spiderfoot",
@@ -37611,12 +37924,12 @@
         "threat-intelligence",
         "threatintel"
       ],
-      "stars": 25312,
-      "forks": 4232,
+      "stars": 25338,
+      "forks": 4233,
       "license": "MIT",
       "default_branch": "master",
       "starred_at": "2026-09-25T20:52:33Z",
-      "updated_at": "2026-12-07T13:05:39Z",
+      "updated_at": "2026-12-08T14:14:42Z",
       "pushed_at": "2026-04-13T19:43:06Z",
       "archived": false,
       "disabled": false,
@@ -37696,8 +38009,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 237,
-        "reason": "距離最近 push 約 237 天。"
+        "days_since_push": 238,
+        "reason": "距離最近 push 約 238 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -37781,13 +38094,13 @@
         "socmint",
         "username"
       ],
-      "stars": 41668,
-      "forks": 3413,
+      "stars": 41708,
+      "forks": 3416,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-25T20:52:03Z",
-      "updated_at": "2026-12-07T12:54:43Z",
-      "pushed_at": "2026-12-07T11:49:49Z",
+      "updated_at": "2026-12-08T14:11:23Z",
+      "pushed_at": "2026-12-08T08:09:58Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -37956,13 +38269,13 @@
         "mcp",
         "rust"
       ],
-      "stars": 28372,
-      "forks": 2125,
+      "stars": 28481,
+      "forks": 2137,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-11-17T19:40:19Z",
-      "updated_at": "2026-12-07T12:55:26Z",
-      "pushed_at": "2026-12-07T12:54:04Z",
+      "updated_at": "2026-12-08T14:01:04Z",
+      "pushed_at": "2026-12-08T07:41:53Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -38151,12 +38464,12 @@
         "wpscan",
         "wpvulndb"
       ],
-      "stars": 9881,
+      "stars": 9880,
       "forks": 1354,
       "license": "NOASSERTION",
       "default_branch": "master",
       "starred_at": "2026-09-06T07:10:24Z",
-      "updated_at": "2026-12-07T04:57:58Z",
+      "updated_at": "2026-12-08T08:53:02Z",
       "pushed_at": "2026-12-07T10:42:08Z",
       "archived": false,
       "disabled": false,
@@ -38219,8 +38532,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -38271,12 +38584,12 @@
       "description": "Agent skill for impressive 3D visuals using Blender + image gen + subagent critic",
       "language": "JavaScript",
       "topics": [],
-      "stars": 2677,
-      "forks": 258,
+      "stars": 2688,
+      "forks": 259,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-15T20:38:04Z",
-      "updated_at": "2026-12-07T09:38:23Z",
+      "updated_at": "2026-12-08T13:29:52Z",
       "pushed_at": "2026-12-02T23:14:39Z",
       "archived": false,
       "disabled": false,
@@ -38363,8 +38676,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 4,
-        "reason": "距離最近 push 約 4 天。"
+        "days_since_push": 5,
+        "reason": "距離最近 push 約 5 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -38409,13 +38722,13 @@
         "model-context-protocol",
         "python"
       ],
-      "stars": 37706,
-      "forks": 3478,
+      "stars": 37877,
+      "forks": 3499,
       "license": "GPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-11-29T11:28:21Z",
-      "updated_at": "2026-12-07T13:04:39Z",
-      "pushed_at": "2026-12-04T11:48:29Z",
+      "updated_at": "2026-12-08T14:11:00Z",
+      "pushed_at": "2026-12-08T05:45:54Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -38502,8 +38815,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 3,
-        "reason": "距離最近 push 約 3 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -38553,13 +38866,13 @@
       "description": "Simulation platform for general-purpose robotics & embodied AI learning.",
       "language": "Python",
       "topics": [],
-      "stars": 30368,
-      "forks": 2950,
+      "stars": 30380,
+      "forks": 2953,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:35:51Z",
-      "updated_at": "2026-12-07T07:18:55Z",
-      "pushed_at": "2026-12-07T01:24:35Z",
+      "updated_at": "2026-12-08T12:07:50Z",
+      "pushed_at": "2026-12-07T18:00:19Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -38692,13 +39005,13 @@
         "multi-platform",
         "open-source"
       ],
-      "stars": 121666,
-      "forks": 27826,
+      "stars": 121761,
+      "forks": 27847,
       "license": "MIT",
       "default_branch": "master",
       "starred_at": "2026-09-15T21:19:43Z",
-      "updated_at": "2026-12-07T13:04:12Z",
-      "pushed_at": "2026-12-07T12:30:49Z",
+      "updated_at": "2026-12-08T14:12:42Z",
+      "pushed_at": "2026-12-08T03:37:55Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -38791,12 +39104,12 @@
       "description": "Native and Compact Structured Latents for 3D Generation",
       "language": "Python",
       "topics": [],
-      "stars": 13487,
-      "forks": 1632,
+      "stars": 13538,
+      "forks": 1630,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-11-29T11:28:42Z",
-      "updated_at": "2026-12-07T13:06:50Z",
+      "updated_at": "2026-12-08T14:06:07Z",
       "pushed_at": "2026-07-10T12:34:32Z",
       "archived": false,
       "disabled": false,
@@ -38858,8 +39171,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 150,
-        "reason": "距離最近 push 約 150 天。"
+        "days_since_push": 151,
+        "reason": "距離最近 push 約 151 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -38883,12 +39196,12 @@
       "description": "A skill that turn any brand into a scrollable 3D world landing page",
       "language": "JavaScript",
       "topics": [],
-      "stars": 11664,
-      "forks": 1241,
+      "stars": 11685,
+      "forks": 1245,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-08T08:18:54Z",
-      "updated_at": "2026-12-07T12:48:45Z",
+      "updated_at": "2026-12-08T14:12:53Z",
       "pushed_at": "2026-07-29T04:44:56Z",
       "archived": false,
       "disabled": false,
@@ -38958,8 +39271,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 131,
-        "reason": "距離最近 push 約 131 天。"
+        "days_since_push": 132,
+        "reason": "距離最近 push 約 132 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -38991,12 +39304,12 @@
         "renderer",
         "threejs"
       ],
-      "stars": 34196,
-      "forks": 2171,
+      "stars": 34218,
+      "forks": 2175,
       "license": "MIT",
       "default_branch": "master",
       "starred_at": "2026-09-06T07:10:31Z",
-      "updated_at": "2026-12-07T11:28:47Z",
+      "updated_at": "2026-12-08T14:00:19Z",
       "pushed_at": "2026-12-06T22:33:48Z",
       "archived": false,
       "disabled": false,
@@ -39066,8 +39379,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -39112,13 +39425,13 @@
         "model-context-protocol",
         "python"
       ],
-      "stars": 75,
+      "stars": 76,
       "forks": 8,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-11-29T11:28:31Z",
-      "updated_at": "2026-12-06T17:38:24Z",
-      "pushed_at": "2026-12-04T05:47:12Z",
+      "updated_at": "2026-12-08T08:16:14Z",
+      "pushed_at": "2026-12-08T04:51:27Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -39230,8 +39543,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 3,
-        "reason": "距離最近 push 約 3 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -39291,13 +39604,13 @@
         "physics",
         "simulation"
       ],
-      "stars": 4643,
-      "forks": 354,
+      "stars": 4647,
+      "forks": 355,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:36:10Z",
-      "updated_at": "2026-12-07T07:25:32Z",
-      "pushed_at": "2026-12-06T23:55:24Z",
+      "updated_at": "2026-12-08T13:48:31Z",
+      "pushed_at": "2026-12-08T09:38:05Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -39411,12 +39724,12 @@
         "text-to-3d",
         "texture-generation"
       ],
-      "stars": 15696,
-      "forks": 1641,
+      "stars": 15710,
+      "forks": 1644,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-11-29T11:28:51Z",
-      "updated_at": "2026-12-07T10:51:27Z",
+      "updated_at": "2026-12-08T13:02:27Z",
       "pushed_at": "2025-10-28T09:58:12Z",
       "archived": false,
       "disabled": false,
@@ -39478,8 +39791,8 @@
       "maintenance": {
         "status": "stale",
         "label": "較久未更新",
-        "days_since_push": 405,
-        "reason": "距離最近 push 約 405 天。"
+        "days_since_push": 406,
+        "reason": "距離最近 push 約 406 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -39532,12 +39845,12 @@
       "description": "Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural networks, and math viz",
       "language": "TypeScript",
       "topics": [],
-      "stars": 2851,
-      "forks": 155,
+      "stars": 2857,
+      "forks": 157,
       "license": "MIT",
       "default_branch": "canary",
       "starred_at": "2026-09-06T16:43:24Z",
-      "updated_at": "2026-12-07T12:41:59Z",
+      "updated_at": "2026-12-08T12:57:40Z",
       "pushed_at": "2026-12-05T16:49:33Z",
       "archived": false,
       "disabled": false,
@@ -39622,8 +39935,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 1,
-        "reason": "距離最近 push 約 1 天。"
+        "days_since_push": 2,
+        "reason": "距離最近 push 約 2 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -39667,12 +39980,12 @@
         "svg",
         "vizualization"
       ],
-      "stars": 30710,
-      "forks": 2637,
+      "stars": 30840,
+      "forks": 2646,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-10-17T20:09:22Z",
-      "updated_at": "2026-12-07T13:09:20Z",
+      "updated_at": "2026-12-08T14:12:25Z",
       "pushed_at": "2026-10-18T20:20:24Z",
       "archived": false,
       "disabled": false,
@@ -39783,8 +40096,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 49,
-        "reason": "距離最近 push 約 49 天。"
+        "days_since_push": 50,
+        "reason": "距離最近 push 約 50 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -39960,7 +40273,7 @@
         "viral-content"
       ],
       "stars": 923,
-      "forks": 192,
+      "forks": 193,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-26T19:52:55Z",
@@ -40106,8 +40419,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 13,
-        "reason": "距離最近 push 約 13 天。"
+        "days_since_push": 14,
+        "reason": "距離最近 push 約 14 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -40257,8 +40570,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 171,
-        "reason": "距離最近 push 約 171 天。"
+        "days_since_push": 172,
+        "reason": "距離最近 push 約 172 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -40285,7 +40598,7 @@
       "language": "Python",
       "topics": [],
       "stars": 3542,
-      "forks": 798,
+      "forks": 799,
       "license": "NOASSERTION",
       "default_branch": "master",
       "starred_at": "2026-09-25T20:53:35Z",
@@ -40344,8 +40657,8 @@
       "maintenance": {
         "status": "dormant",
         "label": "長期未更新",
-        "days_since_push": 853,
-        "reason": "距離最近 push 約 853 天。"
+        "days_since_push": 855,
+        "reason": "距離最近 push 約 855 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -40442,8 +40755,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 73,
-        "reason": "距離最近 push 約 73 天。"
+        "days_since_push": 74,
+        "reason": "距離最近 push 約 74 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -40540,8 +40853,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 182,
-        "reason": "距離最近 push 約 182 天。"
+        "days_since_push": 184,
+        "reason": "距離最近 push 約 184 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -40577,13 +40890,13 @@
       "description": "A hive mind communication platform",
       "language": "Rust",
       "topics": [],
-      "stars": 37949,
-      "forks": 4964,
+      "stars": 37992,
+      "forks": 4970,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-09-15T21:13:17Z",
-      "updated_at": "2026-12-07T11:29:19Z",
-      "pushed_at": "2026-12-07T12:50:27Z",
+      "updated_at": "2026-12-08T13:49:50Z",
+      "pushed_at": "2026-12-08T14:08:14Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -40667,13 +40980,13 @@
         "linejs",
         "selfbot-line"
       ],
-      "stars": 507,
+      "stars": 509,
       "forks": 113,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-11-29T22:28:13Z",
-      "updated_at": "2026-12-07T08:05:48Z",
-      "pushed_at": "2026-12-01T16:05:10Z",
+      "updated_at": "2026-12-08T13:08:56Z",
+      "pushed_at": "2026-12-08T05:15:15Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -40727,8 +41040,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 5,
-        "reason": "距離最近 push 約 5 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -40777,12 +41090,12 @@
         "xunlei-netdisk",
         "yidong-netdisk"
       ],
-      "stars": 42723,
-      "forks": 3060,
+      "stars": 42818,
+      "forks": 3067,
       "license": "AGPL-3.0",
       "default_branch": "dev",
       "starred_at": "2026-10-28T18:56:21Z",
-      "updated_at": "2026-12-07T12:54:27Z",
+      "updated_at": "2026-12-08T14:12:01Z",
       "pushed_at": "2026-11-28T12:48:27Z",
       "archived": false,
       "disabled": false,
@@ -40837,8 +41150,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 9,
-        "reason": "距離最近 push 約 9 天。"
+        "days_since_push": 10,
+        "reason": "距離最近 push 約 10 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -40949,8 +41262,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 195,
-        "reason": "距離最近 push 約 195 天。"
+        "days_since_push": 196,
+        "reason": "距離最近 push 約 196 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -41047,8 +41360,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 66,
-        "reason": "距離最近 push 約 66 天。"
+        "days_since_push": 67,
+        "reason": "距離最近 push 約 67 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -41138,8 +41451,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 228,
-        "reason": "距離最近 push 約 228 天。"
+        "days_since_push": 229,
+        "reason": "距離最近 push 約 229 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -41183,12 +41496,12 @@
         "reels",
         "windows"
       ],
-      "stars": 13414,
-      "forks": 9609,
+      "stars": 13488,
+      "forks": 9655,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-11-08T18:45:28Z",
-      "updated_at": "2026-12-07T13:00:10Z",
+      "updated_at": "2026-12-08T14:13:01Z",
       "pushed_at": "2026-12-07T05:36:55Z",
       "archived": false,
       "disabled": false,
@@ -41243,8 +41556,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -41341,8 +41654,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 35,
-        "reason": "距離最近 push 約 35 天。"
+        "days_since_push": 36,
+        "reason": "距離最近 push 約 36 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -41439,8 +41752,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 35,
-        "reason": "距離最近 push 約 35 天。"
+        "days_since_push": 36,
+        "reason": "距離最近 push 約 36 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -41477,12 +41790,12 @@
       "description": "A free + OSS logo generator powered by Flux on Together AI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 9015,
+      "stars": 9017,
       "forks": 846,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-09-17T05:46:16Z",
-      "updated_at": "2026-12-07T10:53:35Z",
+      "updated_at": "2026-12-08T06:38:21Z",
       "pushed_at": "2026-10-23T16:41:54Z",
       "archived": false,
       "disabled": false,
@@ -41537,8 +41850,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 44,
-        "reason": "距離最近 push 約 44 天。"
+        "days_since_push": 45,
+        "reason": "距離最近 push 約 45 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -41589,13 +41902,13 @@
         "universal",
         "vue"
       ],
-      "stars": 61205,
-      "forks": 5860,
+      "stars": 61212,
+      "forks": 5862,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-06T07:10:38Z",
-      "updated_at": "2026-12-07T12:27:47Z",
-      "pushed_at": "2026-12-07T13:06:00Z",
+      "updated_at": "2026-12-08T14:05:33Z",
+      "pushed_at": "2026-12-08T14:04:19Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -41687,12 +42000,12 @@
       "description": "A lightweight gallery of mathematical curve based loading animations with modal previews, formulas, and copyable code snippets.",
       "language": "JavaScript",
       "topics": [],
-      "stars": 2086,
+      "stars": 2084,
       "forks": 133,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-06-16T17:15:43Z",
-      "updated_at": "2026-12-06T09:19:39Z",
+      "updated_at": "2026-12-08T11:04:09Z",
       "pushed_at": "2026-04-04T08:18:14Z",
       "archived": false,
       "disabled": false,
@@ -41747,8 +42060,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 247,
-        "reason": "距離最近 push 約 247 天。"
+        "days_since_push": 248,
+        "reason": "距離最近 push 約 248 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -41845,8 +42158,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 76,
-        "reason": "距離最近 push 約 76 天。"
+        "days_since_push": 77,
+        "reason": "距離最近 push 約 77 天。"
       },
       "risks": {
         "highest_level": "low",
@@ -41877,12 +42190,12 @@
       "description": null,
       "language": "JavaScript",
       "topics": [],
-      "stars": 6092,
+      "stars": 6093,
       "forks": 452,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-21T05:28:52Z",
-      "updated_at": "2026-12-07T10:02:47Z",
+      "updated_at": "2026-12-08T05:05:16Z",
       "pushed_at": "2026-10-08T12:07:12Z",
       "archived": false,
       "disabled": false,
@@ -41937,8 +42250,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 60,
-        "reason": "距離最近 push 約 60 天。"
+        "days_since_push": 61,
+        "reason": "距離最近 push 約 61 天。"
       },
       "risks": {
         "highest_level": "low",
@@ -41969,12 +42282,12 @@
       "description": "用 Claude Code Skills 做的视频剪辑 Agent",
       "language": "JavaScript",
       "topics": [],
-      "stars": 3299,
+      "stars": 3305,
       "forks": 409,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-24T18:47:33Z",
-      "updated_at": "2026-12-07T09:15:36Z",
+      "updated_at": "2026-12-08T11:12:02Z",
       "pushed_at": "2026-10-10T11:04:24Z",
       "archived": false,
       "disabled": false,
@@ -42060,8 +42373,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 58,
-        "reason": "距離最近 push 約 58 天。"
+        "days_since_push": 59,
+        "reason": "距離最近 push 約 59 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -42100,12 +42413,12 @@
       "description": "Download videos from almost any website. Lightweight, self-hosted media downloader with a clean web UI.",
       "language": "HTML",
       "topics": [],
-      "stars": 11287,
-      "forks": 1663,
+      "stars": 11289,
+      "forks": 1662,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-06T07:45:37Z",
-      "updated_at": "2026-12-07T13:03:56Z",
+      "updated_at": "2026-12-08T08:52:44Z",
       "pushed_at": "2026-07-09T17:49:44Z",
       "archived": false,
       "disabled": false,
@@ -42194,8 +42507,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 150,
-        "reason": "距離最近 push 約 150 天。"
+        "days_since_push": 151,
+        "reason": "距離最近 push 約 151 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -42228,12 +42541,12 @@
       "description": "Edit videos with coding agents",
       "language": "Python",
       "topics": [],
-      "stars": 32000,
-      "forks": 3719,
+      "stars": 32039,
+      "forks": 3725,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-20T21:16:31Z",
-      "updated_at": "2026-12-07T12:47:25Z",
+      "updated_at": "2026-12-08T14:07:10Z",
       "pushed_at": "2026-10-08T22:17:01Z",
       "archived": false,
       "disabled": false,
@@ -42341,8 +42654,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 59,
-        "reason": "距離最近 push 約 59 天。"
+        "days_since_push": 60,
+        "reason": "距離最近 push 約 60 天。"
       },
       "risks": {
         "highest_level": "info",
@@ -42384,12 +42697,12 @@
         "digital-human",
         "video-generation"
       ],
-      "stars": 3111,
+      "stars": 3114,
       "forks": 462,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-27T20:08:53Z",
-      "updated_at": "2026-12-07T12:06:57Z",
+      "updated_at": "2026-12-08T07:57:16Z",
       "pushed_at": "2026-11-26T23:54:41Z",
       "archived": false,
       "disabled": false,
@@ -42487,8 +42800,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 10,
-        "reason": "距離最近 push 約 10 天。"
+        "days_since_push": 11,
+        "reason": "距離最近 push 約 11 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -42538,12 +42851,12 @@
         "seedance-2",
         "video-prompt"
       ],
-      "stars": 4649,
+      "stars": 4655,
       "forks": 390,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T13:55:51Z",
-      "updated_at": "2026-12-07T12:43:05Z",
+      "updated_at": "2026-12-08T08:50:57Z",
       "pushed_at": "2026-09-19T18:18:50Z",
       "archived": false,
       "disabled": false,
@@ -42613,8 +42926,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 78,
-        "reason": "距離最近 push 約 78 天。"
+        "days_since_push": 79,
+        "reason": "距離最近 push 約 79 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -42651,12 +42964,12 @@
         "video-generation",
         "video-synthesis"
       ],
-      "stars": 16660,
-      "forks": 2853,
+      "stars": 16698,
+      "forks": 2860,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-09-13T08:03:55Z",
-      "updated_at": "2026-12-07T12:50:53Z",
+      "updated_at": "2026-12-08T13:26:08Z",
       "pushed_at": "2026-04-21T07:06:36Z",
       "archived": false,
       "disabled": false,
@@ -42721,8 +43034,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 230,
-        "reason": "距離最近 push 約 230 天。"
+        "days_since_push": 231,
+        "reason": "距離最近 push 約 231 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -42782,12 +43095,12 @@
         "video-automation",
         "youtube"
       ],
-      "stars": 2404,
+      "stars": 2405,
       "forks": 392,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-07-10T11:05:49Z",
-      "updated_at": "2026-12-07T05:41:20Z",
+      "updated_at": "2026-12-07T15:01:19Z",
       "pushed_at": "2026-12-02T06:51:51Z",
       "archived": false,
       "disabled": false,
@@ -42899,8 +43212,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 5,
-        "reason": "距離最近 push 約 5 天。"
+        "days_since_push": 6,
+        "reason": "距離最近 push 約 6 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -42951,13 +43264,13 @@
         "workflow-automation",
         "youtube-shorts"
       ],
-      "stars": 148168,
-      "forks": 23943,
+      "stars": 148364,
+      "forks": 23980,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:04:18Z",
-      "updated_at": "2026-12-07T13:04:43Z",
-      "pushed_at": "2026-12-07T12:28:53Z",
+      "updated_at": "2026-12-08T14:10:07Z",
+      "pushed_at": "2026-12-08T05:11:58Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -43172,13 +43485,13 @@
         "video-editor",
         "video-generation"
       ],
-      "stars": 96924,
-      "forks": 9234,
+      "stars": 97388,
+      "forks": 9288,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T17:04:08Z",
-      "updated_at": "2026-12-07T13:07:43Z",
-      "pushed_at": "2026-12-07T13:08:59Z",
+      "updated_at": "2026-12-08T14:12:02Z",
+      "pushed_at": "2026-12-08T14:11:40Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -43394,12 +43707,12 @@
         "agentic-aigc",
         "video-generation"
       ],
-      "stars": 13194,
-      "forks": 1998,
+      "stars": 13365,
+      "forks": 2022,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-09T16:06:22Z",
-      "updated_at": "2026-12-07T13:08:54Z",
+      "updated_at": "2026-12-08T14:10:31Z",
       "pushed_at": "2026-12-06T15:15:38Z",
       "archived": false,
       "disabled": false,
@@ -43483,8 +43796,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 0,
-        "reason": "距離最近 push 約 0 天。"
+        "days_since_push": 1,
+        "reason": "距離最近 push 約 1 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -43546,13 +43859,13 @@
         "video-editing",
         "video-generation"
       ],
-      "stars": 32671,
-      "forks": 3873,
+      "stars": 32812,
+      "forks": 3881,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-09-15T07:25:08Z",
-      "updated_at": "2026-12-07T12:54:56Z",
-      "pushed_at": "2026-12-07T11:03:12Z",
+      "updated_at": "2026-12-08T14:04:39Z",
+      "pushed_at": "2026-12-08T11:09:05Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -43767,12 +44080,12 @@
         "video-narration",
         "windsurf"
       ],
-      "stars": 3421,
-      "forks": 454,
+      "stars": 3428,
+      "forks": 455,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-08T04:46:23Z",
-      "updated_at": "2026-12-07T05:48:07Z",
+      "updated_at": "2026-12-08T10:05:40Z",
       "pushed_at": "2026-07-05T14:10:21Z",
       "archived": false,
       "disabled": false,
@@ -43893,8 +44206,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 154,
-        "reason": "距離最近 push 約 154 天。"
+        "days_since_push": 156,
+        "reason": "距離最近 push 約 156 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -43966,12 +44279,12 @@
         "video-as-code",
         "video-generation"
       ],
-      "stars": 4995,
-      "forks": 606,
+      "stars": 5000,
+      "forks": 608,
       "license": "Apache-2.0",
       "default_branch": "main",
       "starred_at": "2026-06-06T22:08:26Z",
-      "updated_at": "2026-12-07T09:07:40Z",
+      "updated_at": "2026-12-08T09:55:48Z",
       "pushed_at": "2026-11-17T06:20:16Z",
       "archived": false,
       "disabled": false,
@@ -44135,8 +44448,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 20,
-        "reason": "距離最近 push 約 20 天。"
+        "days_since_push": 21,
+        "reason": "距離最近 push 約 21 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -44198,12 +44511,12 @@
       "description": "A Claude Code skill that turns one picture into a 3D object that takes itself apart: built in three.js from code, checked against the picture, filmed at 60 fps with a synced score.",
       "language": "JavaScript",
       "topics": [],
-      "stars": 606,
-      "forks": 93,
+      "stars": 609,
+      "forks": 94,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-11-20T18:38:36Z",
-      "updated_at": "2026-12-07T09:41:01Z",
+      "updated_at": "2026-12-08T09:18:02Z",
       "pushed_at": "2026-11-06T09:57:13Z",
       "archived": false,
       "disabled": false,
@@ -44292,8 +44605,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 31,
-        "reason": "距離最近 push 約 31 天。"
+        "days_since_push": 32,
+        "reason": "距離最近 push 約 32 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -44337,12 +44650,12 @@
         "oss",
         "videoeditor"
       ],
-      "stars": 100019,
-      "forks": 10039,
+      "stars": 100094,
+      "forks": 10051,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-09-20T21:10:19Z",
-      "updated_at": "2026-12-07T12:49:14Z",
+      "updated_at": "2026-12-08T13:55:32Z",
       "pushed_at": "2026-09-24T09:24:44Z",
       "archived": false,
       "disabled": false,
@@ -44407,8 +44720,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 74,
-        "reason": "距離最近 push 約 74 天。"
+        "days_since_push": 75,
+        "reason": "距離最近 push 約 75 天。"
       },
       "risks": {
         "highest_level": "none",
@@ -44455,12 +44768,12 @@
         "video-generation",
         "video-production"
       ],
-      "stars": 86062,
-      "forks": 11792,
+      "stars": 86333,
+      "forks": 11821,
       "license": "AGPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-07-07T20:13:04Z",
-      "updated_at": "2026-12-07T13:08:11Z",
+      "updated_at": "2026-12-08T14:15:01Z",
       "pushed_at": "2026-12-01T18:05:51Z",
       "archived": false,
       "disabled": false,
@@ -44633,8 +44946,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 5,
-        "reason": "距離最近 push 約 5 天。"
+        "days_since_push": 6,
+        "reason": "距離最近 push 約 6 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -44725,12 +45038,12 @@
         "xiaohongshu",
         "youtube-transcript"
       ],
-      "stars": 117785,
-      "forks": 10668,
+      "stars": 118611,
+      "forks": 10732,
       "license": "MIT",
       "default_branch": "main",
       "starred_at": "2026-06-13T13:39:45Z",
-      "updated_at": "2026-12-07T13:07:28Z",
+      "updated_at": "2026-12-08T14:14:50Z",
       "pushed_at": "2026-12-04T13:06:06Z",
       "archived": false,
       "disabled": false,
@@ -44875,8 +45188,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 3,
-        "reason": "距離最近 push 約 3 天。"
+        "days_since_push": 4,
+        "reason": "距離最近 push 約 4 天。"
       },
       "risks": {
         "highest_level": "high",
@@ -44953,13 +45266,13 @@
         "screen-studio",
         "windows"
       ],
-      "stars": 38090,
-      "forks": 3171,
+      "stars": 38158,
+      "forks": 3175,
       "license": "AGPL-3.0",
       "default_branch": "main",
       "starred_at": "2026-09-14T20:37:08Z",
-      "updated_at": "2026-12-07T13:09:13Z",
-      "pushed_at": "2026-12-07T06:08:52Z",
+      "updated_at": "2026-12-08T14:05:46Z",
+      "pushed_at": "2026-12-08T10:25:42Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -45154,8 +45467,8 @@
       "maintenance": {
         "status": "maintained",
         "label": "近期維護",
-        "days_since_push": 182,
-        "reason": "距離最近 push 約 182 天。"
+        "days_since_push": 183,
+        "reason": "距離最近 push 約 183 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -45193,12 +45506,12 @@
       "description": null,
       "language": "HTML",
       "topics": [],
-      "stars": 3927,
+      "stars": 3934,
       "forks": 633,
       "license": null,
       "default_branch": "main",
       "starred_at": "2026-06-06T22:10:25Z",
-      "updated_at": "2026-12-07T13:00:01Z",
+      "updated_at": "2026-12-08T10:21:39Z",
       "pushed_at": "2026-11-29T18:56:24Z",
       "archived": false,
       "disabled": false,
@@ -45257,8 +45570,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 7,
-        "reason": "距離最近 push 約 7 天。"
+        "days_since_push": 8,
+        "reason": "距離最近 push 約 8 天。"
       },
       "risks": {
         "highest_level": "medium",
@@ -45306,13 +45619,13 @@
         "timescaledb",
         "tracing"
       ],
-      "stars": 2178,
+      "stars": 2182,
       "forks": 92,
       "license": "AGPL-3.0",
       "default_branch": "master",
       "starred_at": "2026-06-16T18:33:42Z",
-      "updated_at": "2026-12-07T08:20:14Z",
-      "pushed_at": "2026-12-07T10:26:29Z",
+      "updated_at": "2026-12-08T12:43:12Z",
+      "pushed_at": "2026-12-08T11:47:57Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -45448,13 +45761,13 @@
         "static-site-generator",
         "universal"
       ],
-      "stars": 64587,
-      "forks": 3968,
+      "stars": 64624,
+      "forks": 3971,
       "license": "NOASSERTION",
       "default_branch": "main",
       "starred_at": "2026-09-06T07:09:49Z",
-      "updated_at": "2026-12-07T11:17:51Z",
-      "pushed_at": "2026-12-07T10:45:08Z",
+      "updated_at": "2026-12-08T13:50:11Z",
+      "pushed_at": "2026-12-08T12:40:19Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -45567,13 +45880,13 @@
         "react",
         "wordpress"
       ],
-      "stars": 1607,
+      "stars": 1608,
       "forks": 160,
       "license": "NOASSERTION",
       "default_branch": "canary",
       "starred_at": "2026-09-06T07:09:41Z",
-      "updated_at": "2026-12-03T13:59:04Z",
-      "pushed_at": "2026-12-03T01:48:38Z",
+      "updated_at": "2026-12-08T08:31:42Z",
+      "pushed_at": "2026-12-07T18:11:47Z",
       "archived": false,
       "disabled": false,
       "primary_category": {
@@ -45633,8 +45946,8 @@
       "maintenance": {
         "status": "active",
         "label": "活躍",
-        "days_since_push": 4,
-        "reason": "距離最近 push 約 4 天。"
+        "days_since_push": 0,
+        "reason": "距離最近 push 約 0 天。"
       },
       "risks": {
         "highest_level": "medium",
