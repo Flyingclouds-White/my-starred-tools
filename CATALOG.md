@@ -2,8 +2,8 @@
 
 這份目錄由 GitHub Stars 的公開 metadata 自動產生，**基礎版不使用 LLM，也不需要付費 API**。
 
-- Repository 數：**245**
-- 產生時間（UTC）：`2026-12-09T16:29:13.922206Z`
+- Repository 數：**246**
+- 產生時間（UTC）：`2026-12-10T17:59:52.561376Z`
 - 分類器：`metadata-rules-v1`
 - 判斷依據：name、description、topics、language、license、archived/disabled 與 pushed_at
 
@@ -29,7 +29,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 
 | 主分類 | Repository 數 |
 |---|---:|
-| [AI Agent 與 Agent Skills](#category-ai-agents) | 40 |
+| [AI Agent 與 Agent Skills](#category-ai-agents) | 41 |
 | [知識、研究與記憶](#category-knowledge-research) | 33 |
 | [影片與媒體製作](#category-video-media) | 19 |
 | [待分類](#category-uncategorized) | 17 |
@@ -38,14 +38,14 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [資安、隱私與稽核](#category-security-privacy) | 15 |
 | [影像與創意生成](#category-image-creative) | 13 |
 | [模擬、3D 與機器人](#category-simulation-robotics) | 13 |
-| [資料、機器學習與分析](#category-data-ai) | 11 |
+| [資料、機器學習與分析](#category-data-ai) | 12 |
 | [資源清單與參考素材](#category-reference-collection) | 10 |
 | [生產力與工作管理](#category-productivity) | 9 |
 | [語音、音訊與轉錄](#category-audio-speech) | 6 |
 | [自動化與整合](#category-automation-integration) | 5 |
 | [金融與交易](#category-finance) | 5 |
-| [Web、桌面與平台](#category-web-platform) | 4 |
 | [文化、命理與宗教](#category-culture-divination) | 4 |
+| [Web、桌面與平台](#category-web-platform) | 3 |
 | [學習與教學](#category-education) | 3 |
 | [社群、行銷與內容](#category-social-content) | 2 |
 | [開發與程式碼工具](#category-developer-tools) | 2 |
@@ -72,6 +72,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [eternityspring/shuohao-skills](https://github.com/eternityspring/shuohao-skills) | 主要能力：Agent Skill／提示工作流。依專案描述：AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 \| Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & c… | Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／JavaScript | 4/5（高） | 活躍 | 中 |
 | [Felo-Inc/felo-skills](https://github.com/Felo-Inc/felo-skills) | 主要能力：Agent Skill／提示工作流。metadata 描述不足，需閱讀 README 進一步確認。 | Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／JavaScript | 4/5（高） | 活躍 | 中 |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 主要能力：Agent Skill／提示工作流、AI Agent 建構與編排、程式開發、理解與審查。依專案描述：Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. | 開發與程式碼工具、Agent Skill／提示工作流、AI Agent 建構與編排、程式開發、理解與審查 | Agent Skill 安裝、Node.js／TypeScript | 4/5（高） | 活躍 | 中 |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 主要能力：Agent Skill／提示工作流。依專案描述：Skills, prompts, and scripts used to build and reproduce Gemini model demos | Agent Skill／提示工作流 | Agent Skill 安裝、Node.js／JavaScript | 4/5（高） | 活躍 | 無明顯提示 |
 | [google/skills](https://github.com/google/skills) | 主要能力：Agent Skill／提示工作流。依專案描述：Agent Skills for Google products and technologies | Agent Skill／提示工作流 | Agent Skill 安裝、Python 環境 | 4/5（高） | 活躍 | 資訊 |
 | [hyhmrright/brooks-lint](https://github.com/hyhmrright/brooks-lint) | 主要能力：Agent Skill／提示工作流、程式開發、理解與審查。依專案描述：Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and optional Lean 4 proofs a… | 開發與程式碼工具、Web、桌面與平台、Agent Skill／提示工作流、程式開發、理解與審查 | Agent Skill 安裝、靜態網頁／Web 專案 | 4/5（高） | 活躍 | 中 |
 | [icgma/slide-skill](https://github.com/icgma/slide-skill) | 主要能力：一般工具／待確認。依專案描述：SVG-first slide generation toolkit with intelligent content planning and domain-specific layouts | 一般工具／待確認 | Python 環境 | 3/5（中等） | 活躍 | 資訊 |
@@ -103,7 +104,6 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | Repository | 能力摘要 | 多標籤 | 安裝推定 | ChatGPT | 維護 | 最高風險 |
 |---|---|---|---|---:|---|---|
 | [baojie/shiji-kb](https://github.com/baojie/shiji-kb) | 主要能力：一般工具／待確認。metadata 描述不足，需閱讀 README 進一步確認。 | 一般工具／待確認 | 靜態網頁／Web 專案 | 3/5（中等） | 活躍 | 中 |
-| [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 主要能力：監控、可觀測性與情報、本機或自架應用。依專案描述：Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs. | 監控、可觀測性與情報、本機或自架應用 | 容器／自架部署、Haskell 專案 | 3/5（中等） | 活躍 | 資訊 |
 | [withastro/astro](https://github.com/withastro/astro) | 主要能力：一般工具／待確認。依專案描述：The web framework for content-driven websites. | 一般工具／待確認 | Node.js／TypeScript | 3/5（中等） | 活躍 | 中 |
 | [wpengine/faustjs](https://github.com/wpengine/faustjs) | 主要能力：一般工具／待確認。依專案描述：Faust.js™ - The Headless WordPress Toolkit | 一般工具／待確認 | Node.js／TypeScript | 3/5（中等） | 活躍 | 中 |
 
@@ -379,6 +379,7 @@ jq -r '.repositories[] | select(.risks.highest_level == "high") | [.full_name, .
 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) | 主要能力：一般工具／待確認。依專案描述：The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. | 自動化與整合、一般工具／待確認 | Python 環境 | 2/5（有限） | 活躍 | 高 |
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 主要能力：瀏覽器操作與資料蒐集、MCP／工具整合、工作流程自動化。依專案描述：🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for d… | 自動化與整合、AI Agent 與 Agent Skills、Web、桌面與平台、瀏覽器操作與資料蒐集、MCP／工具整合 | MCP server 設定、Python 環境 | 4/5（高） | 活躍 | 高 |
 | [google-research/timesfm](https://github.com/google-research/timesfm) | 主要能力：資料分析、視覺化與預測、研究、學習與教學。依專案描述：TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. | 知識、研究與記憶、資料分析、視覺化與預測、研究、學習與教學 | Python 環境 | 3/5（中等） | 活躍 | 資訊 |
+| [monoscope-tech/monoscope](https://github.com/monoscope-tech/monoscope) | 主要能力：監控、可觀測性與情報、MCP／工具整合、本機或自架應用。依專案描述：Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs. | AI Agent 與 Agent Skills、Web、桌面與平台、監控、可觀測性與情報、MCP／工具整合、本機或自架應用 | MCP server 設定、容器／自架部署 | 3/5（中等） | 活躍 | 資訊 |
 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 主要能力：工作流程自動化、MCP／工具整合、本機或自架應用。依專案描述：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. | 自動化與整合、AI Agent 與 Agent Skills、開發與程式碼工具、Web、桌面與平台、工作流程自動化 | MCP server 設定、容器／自架部署 | 4/5（高） | 活躍 | 中 |
 | [nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio) | 主要能力：圖片生成、編輯與參考、研究、學習與教學、資料分析、視覺化與預測。依專案描述：A collaboration friendly studio for NeRFs | 影像與創意生成、資安、隱私與稽核、學習與教學、模擬、3D 與機器人、圖片生成、編輯與參考 | Python 環境 | 2/5（有限） | 較久未更新 | 高 |
 | [openclaw/openclaw](https://github.com/openclaw/openclaw) | 主要能力：本機或自架應用。依專案描述：The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 | 本機或自架應用 | Node.js／TypeScript | 3/5（中等） | 活躍 | 資訊 |
