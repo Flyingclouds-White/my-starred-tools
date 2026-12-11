@@ -3,7 +3,7 @@
 這份目錄由 GitHub Stars 的公開 metadata 自動產生，**基礎版不使用 LLM，也不需要付費 API**。
 
 - Repository 數：**246**
-- 產生時間（UTC）：`2026-12-10T17:59:52.561376Z`
+- 產生時間（UTC）：`2026-12-11T19:22:51.592704Z`
 - 分類器：`metadata-rules-v1`
 - 判斷依據：name、description、topics、language、license、archived/disabled 與 pushed_at
 
